@@ -16,6 +16,7 @@ DOCK = MECH.parents[3] / "cad/evt1-assembly/evt1-wired/DockAssembly.FCStd"
 DEVICE = MECH / "compass-device.FCStd"
 MODEL = MECH / "CompactDockFit.FCStd"
 REPORT = MECH / "compact-dock-fit.json"
+EXCHANGE = BUILD / "compact-dock-exchange"
 
 Vector = App.Vector
 OVERLAP_MM3 = 1e-5
@@ -259,30 +260,56 @@ def analyze():
     REPORT.write_text(json.dumps(report, indent=2) + "\n")
 
 
+def prepare_export():
+    doc = App.openDocument(str(MODEL))
+    EXCHANGE.mkdir(parents=True, exist_ok=True)
+    scenarios = {}
+    for filename, group in (("CompactDockExistingCarrier", doc.ExistingCarrier), ("CompactDockFit", doc.RevisedRow)):
+        entries = []
+        for obj in doc.DockContext.Group + group.Group:
+            path = EXCHANGE / f"{obj.Name}.brep"
+            obj.Shape.exportBrep(str(path))
+            entries.append({"file": path.name, "label": obj.Label, "color": list(obj.ReviewColor[:3])})
+        scenarios[filename] = entries
+    (EXCHANGE / "manifest.json").write_text(json.dumps(scenarios, indent=2) + "\n")
+
+
 def export():
     import ImportGui
 
-    doc = App.openDocument(str(MODEL))
-    for obj in doc.Objects:
-        if "ReviewColor" in obj.PropertiesList:
-            obj.ViewObject.ShapeColor = obj.ReviewColor[:3]
-    for scenario, filename in ((doc.ExistingCarrier, "CompactDockExistingCarrier"), (doc.RevisedRow, "CompactDockFit")):
-        path = MECH / f"{filename}.step"
-        other = doc.RevisedRow if scenario == doc.ExistingCarrier else doc.ExistingCarrier
-        other.ViewObject.Visibility = False
-        scenario.ViewObject.Visibility = True
+    # A minimal document keeps the offscreen exporter independent of the
+    # native assembly view and its grouped view providers.
+    scenarios = json.loads((EXCHANGE / "manifest.json").read_text())
+    for filename, entries in scenarios.items():
+        doc = App.newDocument(filename)
+        objects = []
+        for entry in entries:
+            obj = doc.addObject("Part::Feature", "Geometry")
+            obj.Label = entry["label"]
+            obj.Shape = Part.read(str(EXCHANGE / entry["file"]))
+            obj.ViewObject.ShapeColor = tuple(entry["color"])
+            objects.append(obj)
         doc.recompute()
-        ImportGui.export(doc.DockContext.Group + scenario.Group, str(path))
-        shape = Part.read(str(path))
-        if shape.isNull() or not shape.isValid() or not shape.Solids:
-            raise ValueError(f"Invalid exported exchange model {path}")
-    doc.save()
+        preview = EXCHANGE / f"{filename}.step"
+        ImportGui.export(objects, str(preview))
+        shape = Part.read(str(preview))
+        original_solids = [solid for obj in objects for solid in obj.Shape.Solids]
+        original_volume = sum(solid.Volume for solid in original_solids)
+        imported_volume = sum(solid.Volume for solid in shape.Solids)
+        if (not shape.isValid() or len(shape.Solids) != len(original_solids)
+                or abs(imported_volume - original_volume) > original_volume * 1e-5):
+            raise ValueError(f"STEP readback differs from the native solids in {filename}")
+        os.replace(preview, MECH / preview.name)
+        App.closeDocument(doc.Name)
 
 
 BUILD.mkdir(parents=True, exist_ok=True)
 log = BUILD / "compact-dock-fit.log"
 try:
-    if os.environ.get("COMPASS_DOCK_EXPORT") == "1":
+    mode = os.environ.get("COMPASS_DOCK_EXPORT")
+    if mode == "prepare":
+        prepare_export()
+    elif mode == "1":
         export()
     else:
         analyze()

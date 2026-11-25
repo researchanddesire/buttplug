@@ -137,83 +137,78 @@
       }
     ]
   },
-  "centered_comparisons": {
-    "existing_body_position": {
-      "translation_xyz_mm": [
-        0.0,
-        53.2,
-        32.0
-      ],
-      "overlaps": [
-        {
-          "plug": "FlangeSkin",
-          "dock": "DeviceSeatingModuleInstance",
-          "volume_mm3": 11.29536
-        },
-        {
-          "plug": "FlangeSkin",
-          "dock": "LowerChamberInstance",
-          "volume_mm3": 323.50249
-        }
-      ]
+  "existing_body_overlaps": [
+    {
+      "plug": "FlangeSkin",
+      "dock": "DeviceSeatingModuleInstance",
+      "volume_mm3": 11.29536
     },
-    "existing_pin_plane": {
-      "translation_xyz_mm": [
-        0.0,
-        47.333,
-        32.0
-      ],
-      "overlaps": [
-        {
-          "plug": "FlangeSkin",
-          "dock": "ContactCarrierInstance",
-          "volume_mm3": 1396.4243
-        },
-        {
-          "plug": "FlangeSkin",
-          "dock": "DeviceSeatingModuleInstance",
-          "volume_mm3": 5.27826
-        },
-        {
-          "plug": "FlangeSkin",
-          "dock": "LowerChamberInstance",
-          "volume_mm3": 324.352
-        },
-        {
-          "plug": "RearCover",
-          "dock": "ContactCarrierInstance",
-          "volume_mm3": 375.53089
-        }
-      ]
+    {
+      "plug": "FlangeSkin",
+      "dock": "LowerChamberInstance",
+      "volume_mm3": 323.50249
     }
-  },
-  "revised_row_at_existing_body_position": {
+  ],
+  "revised_row": {
+    "plug_translation_xyz_mm": [
+      0.0,
+      53.2,
+      33.5
+    ],
+    "removed_from_fit_context": [
+      "ContactCarrierInstance",
+      "ContactRetainerInstance",
+      "DeviceSeatingModuleInstance"
+    ],
+    "retained_case_overlaps": [],
+    "selected_closed_clearances": [
+      {
+        "plug": "FlangeSkin",
+        "dock": "LowerChamberInstance",
+        "gap_mm": 0.849567
+      },
+      {
+        "plug": "FlangeSkin",
+        "dock": "UpperChamberInstance",
+        "gap_mm": 2.0
+      },
+      {
+        "plug": "MetalBody",
+        "dock": "UVLidBoardAssembly",
+        "gap_mm": 11.366167
+      },
+      {
+        "plug": "MotorThermistorCap",
+        "dock": "UVLidBoardAssembly",
+        "gap_mm": 5.099446
+      }
+    ],
     "target_faces_xyz_mm": [
       [
         2.0,
         29.067,
-        24.5
+        26.0
       ],
       [
         8.0,
         29.067,
-        24.5
+        26.0
       ],
       [
         14.0,
         29.067,
-        24.5
+        26.0
       ],
       [
         20.0,
         29.067,
-        24.5
+        26.0
       ]
     ],
     "loaded_pin_shift_xyz_mm": [
       18.0,
       5.867,
-      -17.5
+      -16.0
     ],
     "stop_od_mm": 2.4,
     "stop_id_mm": 1.8,
