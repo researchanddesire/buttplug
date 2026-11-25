@@ -4,7 +4,7 @@ Set COMPASS_MAG_DOCK_MECH to this directory. First run with freecadcmd and
 COMPASS_MAG_DOCK_PREPARE=1 to read the linked device model. Then run the same
 script with the FreeCAD GUI offscreen and COMPASS_MAG_DOCK_PREPARE unset.
 The native file opens with the lid raised.
-The supplier head, USB/UI components and keeper pockets are fit envelopes.
+The supplier head, UI, interlock and UV rail electronics use fit envelopes.
 """
 
 from hashlib import sha256
@@ -20,6 +20,7 @@ import Part
 MECH = Path(os.environ["COMPASS_MAG_DOCK_MECH"])
 sys.path.insert(0, str(MECH))
 from compass_datums import CONTACTS, CONTACT_SQ, COVER_OUT_Y, SKIN_T_FACE, box_xyz, cyl_y
+from compact_magnetic_dock_uv import add_uv_mounts, uv_hardware
 
 SOURCE = MECH / "compass-device.FCStd"
 BUILD = MECH.parent / "build" / "mech"
@@ -181,6 +182,7 @@ def horizontal_enclosure(flange_support_z, body_support_z):
     lid = lid.cut(bore).removeSplitter()
     cover = rounded_box(-half_w + 0.6, half_w - 0.6, FRONT_Y + 0.6, REAR_Y - 0.6,
                         0.0, 2.5, 11.6)
+    base, lid = add_uv_mounts(base, lid, FLOOR_Z, RIM_Z)
     return base, lid, cover
 
 
@@ -237,6 +239,11 @@ def main():
     body_support_z = support_height(plug["MetalBody"], -12, 12, 71, 82)
     progress("Building base and lid")
     base, lid, cover = horizontal_enclosure(flange_support_z, body_support_z)
+    fixed_uv, moving_uv, uv_source = uv_hardware(MECH.parents[1] / "dock-uv", FLOOR_Z)
+    uv_base_shapes = {name: shape for name, _, shape, _ in fixed_uv}
+    uv_lid_shapes = {name: shape for name, _, shape, _ in moving_uv}
+    uv_mount_hits = check_collisions(uv_base_shapes, {"base": base, "cover": cover})
+    uv_mount_hits += check_collisions(uv_lid_shapes, {"lid": lid})
     head = box_xyz(HEAD_X0, HEAD_X1, HEAD_REAR_Y, -HEAD_LAND_GAP, HEAD_Z0, HEAD_Z1)
     pin_centers = [(x, PLUG_AXIS_Z + z) for x, _, z in row]
     loaded_pins = [cyl_y(PIN_R, -HEAD_LAND_GAP, 0, x, z) for x, z in pin_centers]
@@ -248,11 +255,12 @@ def main():
     positions += [(slide, 0) for slide in (4, 3, 2, 1, 0.5, PIN_TRAVEL, 0.2, 0)]
     progress("Checking loading motion")
     load_hits = []
+    open_lid = turn(lid, LID_OPEN_DEG)
+    fixed = {"base": base, "open lid": open_lid, "head": head, **uv_base_shapes}
+    fixed.update({name: turn(shape, LID_OPEN_DEG) for name, shape in uv_lid_shapes.items()})
+    fixed.update({f"pin {i}": pin for i, pin in enumerate(free_pins, 1)})
     for advance, lift in positions:
         moving = {name: move(shape, V(0, advance, lift)) for name, shape in plug.items()}
-        fixed = {"base": base, "open lid": turn(lid, LID_OPEN_DEG), "head": head}
-        # Fixed pins may sweep across the skin if the head is poorly keyed.
-        fixed.update({f"pin {i}": pin for i, pin in enumerate(free_pins, 1)})
         for hit in check_collisions(moving, fixed):
             load_hits.append([advance, lift, *hit])
 
@@ -261,12 +269,15 @@ def main():
     progress("Checking hinge motion")
     hinge_hits = []
     for angle in hinge_samples:
-        for hit in check_collisions({"lid": turn(lid, angle)}, {"base": base, **plug}):
+        moving = {name: turn(shape, angle) for name, shape in {"lid": lid, **uv_lid_shapes}.items()}
+        for hit in check_collisions(moving, {"base": base, **plug, **uv_base_shapes}):
             hinge_hits.append([angle, *hit])
     head_hits = check_collisions({"head": head}, {"base": base, **plug})
     target_contacts = [round(cap.distToShape(pin)[0], 5) for cap, pin in zip(caps, loaded_pins)]
     seated_lid_gap = min(shape.distToShape(lid)[0] for shape in plug.values())
     closed = Part.makeCompound([base, lid, cover]).optimalBoundingBox(False, False)
+    uv_construction = Part.makeCompound(list(uv_base_shapes.values()))
+    uv_plug_gap = min(shape.distToShape(uv_construction)[0] for shape in plug.values())
     report = {
         "source": {"file": SOURCE.name, "sha256": sha256(SOURCE.read_bytes()).hexdigest()},
         "case_closed_width_depth_height_mm": [round(v, 2) for v in
@@ -279,10 +290,17 @@ def main():
         "minimum_closed_plug_to_lid_mm": round(seated_lid_gap, 3),
         "load_poses": len(positions), "lid_poses": len(hinge_samples),
         "load_overlaps": load_hits, "lid_overlaps": hinge_hits, "head_overlaps": head_hits,
-        "scope": "Nominal fit with source exterior and proposed contact envelopes. No physical fit, force, tolerance, USB, UV containment, or sealing result."
+        "uv_c": {
+            **uv_source, "fixed_rails": 2, "separate_hall_stations": 2,
+            "underfloor_free_height_mm": 4.1, "chamber_floor_over_bay_mm": 1.9,
+            "minimum_closed_plug_to_uv_hardware_mm": round(uv_plug_gap, 3),
+            "mount_overlaps": uv_mount_hits,
+            "scope": "Source Vishay geometry. Rail PCBs, thermal attachment, cable feedthroughs and Hall integration are packaging candidates."
+        },
+        "scope": "Nominal fit of the source plug exterior, contact interface and UV hardware. Physical fit, cutoff, thermal behavior, leakage and cleaning efficacy require measurement."
     }
     (BUILD / (NAME + "-attempt.json")).write_text(json.dumps(report, indent=2) + "\n")
-    assert not (load_hits or hinge_hits or head_hits), "Nominal interference; see attempt report"
+    assert not (load_hits or hinge_hits or head_hits or uv_mount_hits), "Nominal interference; see attempt report"
     assert target_contacts == [0.0] * 4 and seated_lid_gap > 1
     if not App.GuiUp:
         return
@@ -322,29 +340,41 @@ def main():
         switch = Part.makeCylinder(3.1, 2.5, V(x, -19, 32))
         hardware_objects.append(feature(doc, hardware, f"Button{i}", f"Button {i} envelope", switch, BLUE))
 
+    fixed_uv_group = doc.addObject("App::Part", "FixedUV")
+    fixed_uv_group.Label = "Four UV-C emitters and two fixed thermal cutoff rails"
+    fixed_uv_objects = [feature(doc, fixed_uv_group, *item) for item in fixed_uv]
+    lid_uv_group = doc.addObject("App::Part", "LidInterlockTargets")
+    lid_uv_group.Label = "Two passive lid interlock targets"
+    lid_uv_objects = [feature(doc, lid_uv_group, *item) for item in moving_uv]
+    for obj in lid_uv_objects:
+        obj.Placement = lid_obj.Placement
     doc.recompute()
     destination = MECH / (NAME + ".FCStd")
     if destination.exists():
         (BUILD / destination.name).write_bytes(destination.read_bytes())
     doc.saveAs(str(destination))
-    export = [base_obj, lid_obj, cover_obj, *plug_objects, *hardware_objects]
+    export = [base_obj, lid_obj, cover_obj, *plug_objects, *hardware_objects,
+              *fixed_uv_objects, *lid_uv_objects]
     ImportGui.export(export, str(MECH / (NAME + ".step")))
     lid_obj.Placement = App.Placement()
+    for obj in lid_uv_objects:
+        obj.Placement = App.Placement()
     doc.recompute()
     ImportGui.export(export, str(MECH / (NAME + "Closed.step")))
-    # Sample dismounted cable head at the same face. Readback of the CAD is separate from USB tests.
-    cable = doc.addObject("App::Part", "Cable")
-    cable.Label = "Standalone cable, shared magnetic head aligned"
-    cable_offset = V(0, -3, 0)
-    cable_objects = [feature(doc, cable, "CableHead", "Standalone magnetic head envelope",
-                             move(head, cable_offset), CREAM)]
-    for i, pin in enumerate(free_pins, 1):
-        cable_objects.append(feature(doc, cable, f"CablePin{i}", f"Cable pin {i}",
-                                     move(pin, cable_offset), GOLD))
-    tail = Part.makeCylinder(1.6, 22, V(HEAD_X1, -7, 24.5), V(1, 0, 0))
-    cable_objects.append(feature(doc, cable, "CableTail", "Cable exit envelope", tail, DARK))
-    doc.recompute()
-    ImportGui.export([*plug_objects, *cable_objects], str(MECH / "CompactMagneticCable.step"))
+    if os.environ.get("COMPASS_MAG_DOCK_EXPORT_CABLE"):
+        # Sample dismounted cable head at the same face. Readback of the CAD is separate from USB tests.
+        cable = doc.addObject("App::Part", "Cable")
+        cable.Label = "Standalone cable, shared magnetic head aligned"
+        cable_offset = V(0, -3, 0)
+        cable_objects = [feature(doc, cable, "CableHead", "Standalone magnetic head envelope",
+                                 move(head, cable_offset), CREAM)]
+        for i, pin in enumerate(free_pins, 1):
+            cable_objects.append(feature(doc, cable, f"CablePin{i}", f"Cable pin {i}",
+                                         move(pin, cable_offset), GOLD))
+        tail = Part.makeCylinder(1.6, 22, V(HEAD_X1, -7, 24.5), V(1, 0, 0))
+        cable_objects.append(feature(doc, cable, "CableTail", "Cable exit envelope", tail, DARK))
+        doc.recompute()
+        ImportGui.export([*plug_objects, *cable_objects], str(MECH / "CompactMagneticCable.step"))
     (MECH / "compact-magnetic-dock-fit.json").write_text(json.dumps(report, indent=2) + "\n")
     for backup in MECH.glob(NAME + "*.FCBak"):
         backup.replace(BUILD / backup.name)
