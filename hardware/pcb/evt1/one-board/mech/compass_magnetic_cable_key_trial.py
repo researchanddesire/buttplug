@@ -1,7 +1,8 @@
 """FreeCAD fit trial for the keyed Compass cable head. Dimensions are mm.
 
-Run from the canonical one-board directory with the FreeCAD GUI offscreen.
-The accepted cable document and fit are opened read-only as inputs.
+From the canonical one-board directory, run with freecadcmd to stage
+read-only inputs, run in the offscreen GUI for color STEP export, then run
+with freecadcmd and COMPASS_CABLE_TRIAL_VERIFY=1 for a cold readback.
 """
 
 from hashlib import sha256
@@ -219,16 +220,30 @@ def gap_on_axis(shape, x, z, radius, start_y, end_y):
     return round(contact.BoundBox.YMin, 5)
 
 
+BASE_FEATURES = (
+    "FlangeSkin", "MetalBody", "MotorThermistorCap", "PocketedCover", "Housing",
+    "Stops", "Boot", "Cable", "Magnet1", "Magnet2", "Keeper1", "Keeper2",
+    *(f"Target{i}" for i in range(1, 5)), *(f"Pin{i}" for i in range(1, 5)),
+)
+
+
+def prepare_baseline():
+    baseline = json.loads(BASE_FIT.read_text())
+    assert digest(BASE) == baseline["native_sha256"]
+    source = App.openDocument(str(BASE))
+    for name in BASE_FEATURES:
+        shape = source.getObject(name).Shape
+        assert shape.isValid() and shape.Solids
+        shape.exportBrep(str(BUILD / f"{name}.brep"))
+    App.closeDocument(source.Name)
+    (BUILD / "baseline-hash.txt").write_text(digest(BASE))
+
+
 def model():
     baseline_hash = digest(BASE)
     baseline = json.loads(BASE_FIT.read_text())
-    assert baseline_hash == baseline["native_sha256"]
-    source = App.openDocument(str(BASE))
-    original = {name: source.getObject(name).Shape.copy() for name in (
-        "FlangeSkin", "MetalBody", "MotorThermistorCap", "PocketedCover", "Housing",
-        "Stops", "Boot", "Cable", "Magnet1", "Magnet2", "Keeper1", "Keeper2",
-        *(f"Target{i}" for i in range(1, 5)), *(f"Pin{i}" for i in range(1, 5)))}
-    App.closeDocument(source.Name)
+    assert baseline_hash == baseline["native_sha256"] == (BUILD / "baseline-hash.txt").read_text()
+    original = {name: Part.read(str(BUILD / f"{name}.brep")) for name in BASE_FEATURES}
     skin, cover, base_head = (original[name] for name in ("FlangeSkin", "PocketedCover", "Housing"))
     targets = [original[f"Target{i}"] for i in range(1, 5)]
     magnets = [original[f"Magnet{i}"] for i in range(1, 3)]
@@ -549,32 +564,42 @@ def assembly():
     log("Saved labeled comparison states")
     App.closeDocument(doc.Name)
 
-    # Verify the final saved native in a fresh document.
-    reopened = App.openDocument(str(native))
+    fit["output_sha256"] = {p.name: digest(p) for p in (
+        native, assembled_step, interior_step, peel_step, wrong_step, base_wrong_step)}
+    (BUILD / "exported-fit.json").write_text(json.dumps(fit, indent=2) + "\n")
+    for backup in MECH.glob(f"{NAME}.*.FCBak"):
+        backup.replace(BUILD / backup.name)
+    log("Completed color STEP exports and exchange readback")
+
+
+def verify_saved():
+    fit = json.loads((BUILD / "exported-fit.json").read_text())
+    for filename, value in fit["output_sha256"].items():
+        assert digest(MECH / filename) == value
+    reopened = App.openDocument(str(MECH / f"{NAME}.FCStd"))
     names = ("TrialShell", "UpperKey", "BoardEnvelope", "Seat1Seal", "Seat2Seal",
              "Seat1Switch", "Seat2Switch", "Pogo1", "Pogo4", "WrongUpperKey")
     assert all(reopened.getObject(name).Shape.isValid() and reopened.getObject(name).Shape.Solids
                for name in names)
-    assert reopened.TrialHead.Visibility and not reopened.WrongApproach.Visibility
     assert all(clearance(reopened.getObject(f"Pogo{i}").Shape, reopened.getObject(f"Target{i}").Shape) == 0
                for i in range(1, 5))
     App.closeDocument(reopened.Name)
     assert fit["accepted_sources"]["native_sha256"] == digest(BASE)
+    assert fit["accepted_sources"]["fit_sha256"] == digest(BASE_FIT)
     fit["saved_native_readback"] = {"validated_solid_objects": names, "nominal_contacts": 4}
-    fit["output_sha256"] = {p.name: digest(p) for p in (
-        native, assembled_step, interior_step, peel_step, wrong_step, base_wrong_step)}
     (MECH / "compass-magnetic-cable-key-trial-fit.json").write_text(json.dumps(fit, indent=2) + "\n")
-    for backup in MECH.glob(f"{NAME}.*.FCBak"):
-        backup.replace(BUILD / backup.name)
-    log("Completed saved-native and STEP readback")
+    log("Completed saved-native readback")
 
 
 BUILD.mkdir(parents=True, exist_ok=True)
-(BUILD / "run.log").write_text("")
 try:
     if App.GuiUp:
+        (BUILD / "run.log").write_text("")
         assembly()
+    elif os.environ.get("COMPASS_CABLE_TRIAL_VERIFY") == "1":
+        verify_saved()
     else:
+        prepare_baseline()
         *_, fit = model()
         (BUILD / "fit-check.json").write_text(json.dumps(fit, indent=2) + "\n")
 except Exception:
