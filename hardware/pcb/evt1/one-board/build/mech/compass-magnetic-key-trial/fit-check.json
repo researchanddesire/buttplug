@@ -1,0 +1,675 @@
+{
+  "accepted_sources": {
+    "native_sha256": "0811d3a907bf3567da673ba9dfb28d99cee52560f09ebacd888d3b1e82a858f2",
+    "fit_sha256": "caea390439b6382ac16f8ddad1c6b46e1f8e2807e9730ba1f4797e871b2e5772"
+  },
+  "pcb": {
+    "component_face_y_mm": -31.0,
+    "thickness_mm": 0.8,
+    "perimeter_device_xz_mm": [
+      [
+        -16.5,
+        -18.5
+      ],
+      [
+        24.0,
+        -18.5
+      ],
+      [
+        24.0,
+        -5.2
+      ],
+      [
+        -2.5,
+        -5.2
+      ],
+      [
+        -2.5,
+        -6.4
+      ],
+      [
+        -16.5,
+        -6.4
+      ]
+    ],
+    "mapping": "x_PCB = 100 - X, y_PCB = 60 - Z",
+    "left_step_to_button_relief_z_mm": 0.75,
+    "nominal_side_clearance_mm": 0.25,
+    "pcb_rear_to_lid_mm": 1.05,
+    "bare_pcb_face_to_pocket_roof_mm": 3.85,
+    "pcb_face_to_left_magnet_cup_mm": 2.3,
+    "board_to_magnet_mm": [
+      2.7,
+      2.77714
+    ],
+    "switch_keepout_xz_mm": [
+      8.0,
+      7.0
+    ]
+  },
+  "switches": {
+    "mpn": "KMR711NG ULC LFS (Y78B71124FP)",
+    "source": "https://www.littelfuse.com/assetdocs/littelfuse-ck-tactile-kmr7-series-datasheet?assetguid=3f886e93-c59b-4ff0-b554-18b427e789cb",
+    "axes_device_xz_mm": [
+      [
+        -11.5,
+        -14
+      ],
+      [
+        16.5,
+        -14
+      ]
+    ],
+    "axes_pcb_xy_mm": [
+      [
+        111.5,
+        74
+      ],
+      [
+        83.5,
+        74
+      ]
+    ],
+    "drawing_free_height_mm": [
+      2.3,
+      2.7
+    ],
+    "drawing_lead_span_mm": 4.6,
+    "lead_span_fitted_reserve_mm": 4.9,
+    "max_depth_mm": 3.0,
+    "oval_button_xz_mm": [
+      2.11,
+      1.61
+    ],
+    "operating_force_n": [
+      0.9,
+      1.2,
+      1.5
+    ],
+    "electrical_make_travel_mm": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "min_reserve_to_magnets_mm": [
+      2.10411,
+      8.4276
+    ],
+    "reserve_to_general_pocket_roof_mm": 1.15,
+    "actuator_land_diameter_mm": 5.0,
+    "actuator_through_bore_diameter_mm": 3.2,
+    "actuator_bond_annulus_radial_width_mm": 0.9,
+    "diaphragm_thickness_mm": 0.3,
+    "free_diaphragm_tip_y_mm": -25.54,
+    "loaded_tip_y_mm": -25.9,
+    "nominal_pusher_lash_mm": 0.04,
+    "seated_input_after_lash_mm": 0.32,
+    "nominal_switch_depression_shown_mm": 0.3,
+    "free_height_compensation_needed": "Individually gauge/trim transfer stack to establish lash. Switch free height alone varies \u00b10.20 mm. Hard housing stops and compliant axial pads model the intent; compression, safe overtravel and held-load limits need measurement."
+  },
+  "contacts": {
+    "mpn": "Mill-Max 0900-3-15-20-75-14-11-0",
+    "source": "https://www.mill-max.com/sites/default/files/external/catalog/2021-02/023-028.pdf",
+    "base_y_mm": -31.0,
+    "base_to_head_face_mm": 4.6,
+    "base_to_own_target_mm": 5.1,
+    "free_height_mm": 5.5118,
+    "height_tolerance_mm": 0.1524,
+    "nominal_compression_mm": 0.4118,
+    "stroke_with_pin_length_tolerance_only_mm": [
+      0.2594,
+      0.5642
+    ],
+    "base_diameter_nominal_mm": 1.8287999999999998,
+    "max_base_diameter_mm": 1.8795999999999997,
+    "base_to_bore_min_radial_clearance_mm": 0.1602,
+    "seated_gaps_mm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "key": {
+    "toe_x_bounds_mm": [
+      19.5,
+      24.5
+    ],
+    "toe_z_bounds_mm": [
+      19.55,
+      21.5
+    ],
+    "toe_tip_y_mm": -23.1,
+    "root_interlock_volume_mm3": 36.2375,
+    "nominal_toe_to_skin_mm": 0.16214
+  },
+  "button_access": {
+    "axial_gauge_diameter_mm": 10,
+    "centers_device_xz_mm": [
+      [
+        -17,
+        0
+      ],
+      [
+        -9,
+        0
+      ]
+    ],
+    "clearance_mm": [
+      0.65,
+      0.65
+    ]
+  },
+  "seating_land_y_mm": [
+    -25.9,
+    -25.9
+  ],
+  "known_wrong_pose": {
+    "angle_deg": 270,
+    "offset_xz_mm": [
+      9.0,
+      9.0
+    ],
+    "baseline_wrong_net_pair": [
+      "head GND",
+      "plug 5 V"
+    ],
+    "baseline_free_tip_gap_at_first_touch_mm": 0.0,
+    "new_toe_overlap_at_nominal_first_metal_plane_mm3": 12.675,
+    "new_toe_overlap_with_rigid_cover_at_nominal_first_metal_plane_mm3": 10.60995,
+    "first_contact_retreat_skin_mm": 2.80029,
+    "first_contact_retreat_rigid_cover_mm": 1.50024,
+    "tip_gap_at_skin_stop_mm": 2.38849,
+    "tip_gap_at_rigid_backstop_mm": 1.08844,
+    "tip_gap_at_rigid_backstop_with_pogo_length_tolerance_only_mm": 0.93604,
+    "shown_retreat_mm": 2.82529
+  },
+  "nearby_wrong_pose_tests": {
+    "columns": [
+      "rotation_deg",
+      "X_mm",
+      "Z_mm",
+      "rigid_overlap_mm3"
+    ],
+    "tests_with_wrong_alignment": [
+      [
+        265,
+        8.5,
+        8.5,
+        9.12405
+      ],
+      [
+        265,
+        8.5,
+        9,
+        9.12405
+      ],
+      [
+        265,
+        8.5,
+        9.5,
+        9.12405
+      ],
+      [
+        265,
+        9,
+        8.5,
+        9.12405
+      ],
+      [
+        265,
+        9,
+        9,
+        9.12405
+      ],
+      [
+        265,
+        9,
+        9.5,
+        9.12405
+      ],
+      [
+        265,
+        9.5,
+        8.5,
+        9.12405
+      ],
+      [
+        265,
+        9.5,
+        9,
+        9.12405
+      ],
+      [
+        265,
+        9.5,
+        9.5,
+        9.12405
+      ],
+      [
+        270,
+        8.5,
+        8.5,
+        9.12405
+      ],
+      [
+        270,
+        8.5,
+        9,
+        9.12405
+      ],
+      [
+        270,
+        8.5,
+        9.5,
+        9.11284
+      ],
+      [
+        270,
+        9,
+        8.5,
+        9.12405
+      ],
+      [
+        270,
+        9,
+        9,
+        9.12405
+      ],
+      [
+        270,
+        9,
+        9.5,
+        9.11284
+      ],
+      [
+        270,
+        9.5,
+        8.5,
+        9.12405
+      ],
+      [
+        270,
+        9.5,
+        9,
+        9.12405
+      ],
+      [
+        270,
+        9.5,
+        9.5,
+        9.11284
+      ],
+      [
+        275,
+        8.5,
+        8.5,
+        7.22303
+      ],
+      [
+        275,
+        8.5,
+        9,
+        6.30714
+      ],
+      [
+        275,
+        8.5,
+        9.5,
+        5.39125
+      ],
+      [
+        275,
+        9,
+        8.5,
+        7.22303
+      ],
+      [
+        275,
+        9,
+        9,
+        6.30714
+      ],
+      [
+        275,
+        9,
+        9.5,
+        5.39125
+      ],
+      [
+        275,
+        9.5,
+        8.5,
+        7.22303
+      ],
+      [
+        275,
+        9.5,
+        9,
+        6.30714
+      ],
+      [
+        275,
+        9.5,
+        9.5,
+        5.39125
+      ]
+    ]
+  },
+  "baseline_guide_blocks_retained": 88,
+  "aligned_attach_samples": [
+    {
+      "retreat_mm": 10,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0,
+      "actuator_input_after_lash_mm": 0
+    },
+    {
+      "retreat_mm": 6,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0,
+      "actuator_input_after_lash_mm": 0
+    },
+    {
+      "retreat_mm": 3,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0,
+      "actuator_input_after_lash_mm": 0
+    },
+    {
+      "retreat_mm": 1,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0,
+      "actuator_input_after_lash_mm": 0
+    },
+    {
+      "retreat_mm": 0.55,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0,
+      "actuator_input_after_lash_mm": 0
+    },
+    {
+      "retreat_mm": 0.4118,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0,
+      "actuator_input_after_lash_mm": 0
+    },
+    {
+      "retreat_mm": 0.36,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0.0518,
+      "actuator_input_after_lash_mm": 0
+    },
+    {
+      "retreat_mm": 0.3,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0.1118,
+      "actuator_input_after_lash_mm": 0.02
+    },
+    {
+      "retreat_mm": 0.2,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0.2118,
+      "actuator_input_after_lash_mm": 0.12
+    },
+    {
+      "retreat_mm": 0.1,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0.3118,
+      "actuator_input_after_lash_mm": 0.22
+    },
+    {
+      "retreat_mm": 0.02,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0.3918,
+      "actuator_input_after_lash_mm": 0.3
+    },
+    {
+      "retreat_mm": 0,
+      "rigid_overlap_mm3": 0.0,
+      "pogo_compression_mm": 0.4118,
+      "actuator_input_after_lash_mm": 0.32
+    }
+  ],
+  "right_peel_samples": [
+    {
+      "degrees": 0,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "available_pusher_input_mm": [
+        0.32,
+        0.32
+      ]
+    },
+    {
+      "degrees": 0.1,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "available_pusher_input_mm": [
+        0.28925,
+        0.24038
+      ]
+    },
+    {
+      "degrees": 0.2,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "available_pusher_input_mm": [
+        0.25851,
+        0.16078
+      ]
+    },
+    {
+      "degrees": 0.25,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "available_pusher_input_mm": [
+        0.24315,
+        0.12098
+      ]
+    },
+    {
+      "degrees": 0.35,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "available_pusher_input_mm": [
+        0.21242,
+        0.04138
+      ]
+    },
+    {
+      "degrees": 0.45,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "available_pusher_input_mm": [
+        0.18171,
+        0
+      ]
+    },
+    {
+      "degrees": 0.5,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.01923
+      ],
+      "available_pusher_input_mm": [
+        0.16636,
+        0
+      ]
+    },
+    {
+      "degrees": 0.6,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.0,
+        0.0,
+        0.04258,
+        0.10541
+      ],
+      "available_pusher_input_mm": [
+        0.13566,
+        0
+      ]
+    },
+    {
+      "degrees": 0.75,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.0,
+        0.07757,
+        0.15611,
+        0.23465
+      ],
+      "available_pusher_input_mm": [
+        0.08963,
+        0
+      ]
+    },
+    {
+      "degrees": 1,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        0.13585,
+        0.24056,
+        0.34528,
+        0.44999
+      ],
+      "available_pusher_input_mm": [
+        0.01297,
+        0
+      ]
+    },
+    {
+      "degrees": 3,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        1.22766,
+        1.54168,
+        1.85569,
+        2.16971
+      ],
+      "available_pusher_input_mm": [
+        0,
+        0
+      ]
+    },
+    {
+      "degrees": 5,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        2.31371,
+        2.83665,
+        3.35958,
+        3.88252
+      ],
+      "available_pusher_input_mm": [
+        0,
+        0
+      ]
+    },
+    {
+      "degrees": 10,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        4.99498,
+        6.03708,
+        7.08018,
+        8.12398
+      ],
+      "available_pusher_input_mm": [
+        0,
+        0
+      ]
+    },
+    {
+      "degrees": 15,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        7.65514,
+        9.22108,
+        10.78712,
+        12.35323
+      ],
+      "available_pusher_input_mm": [
+        0,
+        0
+      ]
+    },
+    {
+      "degrees": 20,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        10.31936,
+        12.40304,
+        14.48675,
+        16.57048
+      ],
+      "available_pusher_input_mm": [
+        0,
+        0
+      ]
+    },
+    {
+      "degrees": 25,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        12.97115,
+        15.56741,
+        18.16396,
+        20.7607
+      ],
+      "available_pusher_input_mm": [
+        0,
+        0
+      ]
+    },
+    {
+      "degrees": 30,
+      "rigid_overlap_mm3": 0.0,
+      "free_pin_to_target_mm": [
+        15.60179,
+        18.70511,
+        21.80914,
+        24.91362
+      ],
+      "available_pusher_input_mm": [
+        0,
+        0
+      ]
+    }
+  ],
+  "limits": "Sampled rigid, axial and single-pivot poses. Upper bridge is a trial; load, bending and real capture remain unqualified. Only bare board outline and selected envelopes are modeled. Bonded caps, rear closure, pogo seals and wire exit are mechanical proposals. Test force balance, maintained actuation, powered sequencing and sealing on hardware."
+}
