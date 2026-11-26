@@ -2635,6 +2635,16 @@
 	)
 	(wire
 		(pts
+			(xy 179.07 77.47) (xy 179.07 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c89e011-f47d-4903-a96b-e934450edf16")
+	)
+	(wire
+		(pts
 			(xy 307.34 163.83) (xy 307.34 161.29)
 		)
 		(stroke
@@ -2752,6 +2762,16 @@
 			(type default)
 		)
 		(uuid "43dfe75d-8eba-4998-a954-cc0590c298de")
+	)
+	(wire
+		(pts
+			(xy 179.07 87.63) (xy 179.07 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44e0929d-6d51-4b7a-b8fd-ca01a3077637")
 	)
 	(wire
 		(pts
@@ -3385,6 +3405,26 @@
 	)
 	(wire
 		(pts
+			(xy 222.25 77.47) (xy 222.25 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2d31411-fc9a-4536-955e-dfcf5068b30d")
+	)
+	(wire
+		(pts
+			(xy 222.25 87.63) (xy 222.25 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7b4177c-4c68-4fef-b501-8a6b70b9b356")
+	)
+	(wire
+		(pts
 			(xy 50.8 55.88) (xy 53.34 55.88)
 		)
 		(stroke
@@ -3744,6 +3784,16 @@
 		(uuid "100675cf-f181-4e0e-bc51-3eb23c49567c")
 	)
 	(label "GND"
+		(at 222.25 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "10222639-58cf-48c2-b058-0d63f0be0fd5")
+	)
+	(label "GND"
 		(at 383.54 59.69 180)
 		(effects
 			(font
@@ -3792,6 +3842,16 @@
 			(justify right bottom)
 		)
 		(uuid "161cd941-b846-4dd2-b7ee-612521e35be5")
+	)
+	(label "LIMIT_EN"
+		(at 179.07 90.17 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "188af5cd-45e5-4eaf-a2df-09945b3df4f1")
 	)
 	(label "+3V3"
 		(at 250.19 128.27 180)
@@ -4323,6 +4383,16 @@
 		)
 		(uuid "91b69807-a6d0-4561-8b7d-6d16794562cf")
 	)
+	(label "LIMIT_EN"
+		(at 222.25 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9332550d-52d7-45a9-b241-9f68fe9cdb6f")
+	)
 	(label "DATA_OE_N"
 		(at 120.65 247.65 180)
 		(effects
@@ -4353,7 +4423,7 @@
 		)
 		(uuid "97f3e083-5c7d-4200-b3f9-80678da2d8fb")
 	)
-	(label "SEAT_OK"
+	(label "LIMIT_EN"
 		(at 154.94 41.91 180)
 		(effects
 			(font
@@ -4712,6 +4782,16 @@
 			(justify right bottom)
 		)
 		(uuid "e5ec824f-b09a-4792-a889-02d4af4deed2")
+	)
+	(label "SEAT_OK"
+		(at 179.07 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e9d3d97a-f5e2-4e26-800b-6315f74d01ab")
 	)
 	(label "USB_5V_RAW"
 		(at 85.09 74.93 180)
@@ -5168,6 +5248,97 @@
 			(project "compass-cable-head"
 				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ContactAdapter:R")
+		(at 179.07 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1230c2dd-c1fb-4969-b8d1-26ade04e1f61")
+		(property "Reference" "R13"
+			(at 182.88 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100kR 1%"
+			(at 182.88 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ContactAdapter:R_0603_1608Metric"
+			(at 179.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 179.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 179.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 179.07 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "2"
+			(uuid "15f011e9-b19b-465d-b801-f5d4ebfbda2d")
+		)
+		(pin "1"
+			(uuid "af24f023-edc5-41a1-83f6-813ed9f28fe1")
+		)
+		(instances
+			(project "compass-cable-head"
+				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -5726,7 +5897,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS2553QDBVRQ1"
+		(property "Value" "TPS2553DBVR-1"
 			(at 177.8 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5747,7 +5918,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2553-q1.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2553-1.pdf"
 			(at 177.8 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -5769,7 +5940,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS2553QDBVRQ1"
+		(property "MPN" "TPS2553DBVR-1"
 			(at 177.8 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6440,6 +6611,97 @@
 			(project "compass-cable-head"
 				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ContactAdapter:R")
+		(at 222.25 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79fec4bd-d293-4154-a189-58c967be9c1f")
+		(property "Reference" "R14"
+			(at 226.06 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "150kR 1%"
+			(at 226.06 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "ContactAdapter:R_0603_1608Metric"
+			(at 222.25 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 222.25 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 222.25 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-07150KL"
+			(at 222.25 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 222.25 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "2"
+			(uuid "adbc1d39-0259-4795-bb29-ae57fa799884")
+		)
+		(pin "1"
+			(uuid "af0c5c9e-4689-4b40-804c-d7ee7e8e20aa")
+		)
+		(instances
+			(project "compass-cable-head"
+				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -7346,7 +7608,7 @@
 			(show_name no)
 			(do_not_autoplace yes)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "Stackpole Electronics"
 			(at 160.02 82.55 0)
 			(hide yes)
 			(show_name no)
