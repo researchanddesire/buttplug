@@ -2,14 +2,11 @@ Verified packaging, seated contacts and both diaphragm lands
 Verified straight attachment and right peel samples
 Verified wrong-pose block against saved skin and rigid cover
 Saved /Users/lucianchapar/Backplane/buttplug-compass/hardware/pcb/evt1/one-board/mech/CompassMagneticCableKeyTrial.FCStd
-Traceback (most recent call last):
-  File "/Users/lucianchapar/Backplane/buttplug-compass/hardware/pcb/evt1/one-board/mech/compass_magnetic_cable_key_trial.py", line 598, in <module>
-    assembly()
-  File "/Users/lucianchapar/Backplane/buttplug-compass/hardware/pcb/evt1/one-board/mech/compass_magnetic_cable_key_trial.py", line 535, in assembly
-    peel_step = export_step(ImportGui, plugs + poses, NAME + "Peel")
-                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/lucianchapar/Backplane/buttplug-compass/hardware/pcb/evt1/one-board/mech/compass_magnetic_cable_key_trial.py", line 447, in export_step
-    assert abs(output.Volume - sum(s.Volume for s in solids)) < .20, name
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: CompassMagneticCableKeyTrialPeel
-
+CompassMagneticCableKeyTrial: 30 solids, max STEP volume difference 0.00270 mm³
+CompassMagneticCableKeyTrialPackaging: 16 solids, max STEP volume difference 0.00270 mm³
+CompassMagneticCableKeyTrialPeel: 30 solids, max STEP volume difference 0.00270 mm³
+CompassMagneticCableKeyTrialBlocked: 14 solids, max STEP volume difference 0.00000 mm³
+CompassMagneticCableKeyTrialAcceptedWrong: 12 solids, max STEP volume difference 0.00000 mm³
+Saved labeled comparison states
+Completed color STEP exports and exchange readback
+Completed saved-native readback

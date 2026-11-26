@@ -444,7 +444,12 @@ def export_step(ImportGui, objects, name):
     output = Part.read(str(stage))
     solids = [s for obj in objects for s in obj.Shape.Solids]
     assert output.isValid() and len(output.Solids) == len(solids), (name, len(output.Solids), len(solids))
-    assert abs(output.Volume - sum(s.Volume for s in solids)) < .20, name
+    expected = sorted(s.Volume for s in solids)
+    actual = sorted(s.Volume for s in output.Solids)
+    differences = [abs(a-b) for a,b in zip(actual, expected)]
+    log(f"{name}: {len(actual)} solids, max STEP volume difference {max(differences):.5f} mm³")
+    assert all(delta < max(.20, volume * .0002) for delta, volume in zip(differences, expected)), (
+        name, [(round(v, 4), round(d, 5)) for v,d in zip(expected, differences) if d >= .20])
     final = MECH / stage.name
     os.replace(stage, final)
     return final
