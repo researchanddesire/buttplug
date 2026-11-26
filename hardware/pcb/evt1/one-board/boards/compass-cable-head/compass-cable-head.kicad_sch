@@ -678,6 +678,103 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "CableHead:Spring_Contact"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "P"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Spring_Contact"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CableHead:Mill_Max_0900-3_SMT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Spring_Contact_0_1"
+				(circle
+					(center 0 0)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Spring_Contact_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 4.445)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "CableHead:Test_Pad"
 			(pin_names
 				(offset 0.762)
@@ -765,6 +862,157 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CableHead:USB_Cable_Lands"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "USB_Cable_Lands"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "CableHead:Cable_Solder_Pads_1x04_P2mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_Cable_Lands_0_1"
+				(rectangle
+					(start -7.62 6.35)
+					(end 7.62 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "USB_Cable_Lands_1_1"
+				(pin passive line
+					(at -11.43 3.81 0)
+					(length 3.81)
+					(name "5V"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 1.27 0)
+					(length 3.81)
+					(name "D+"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 -1.27 0)
+					(length 3.81)
+					(name "D-"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 -3.81 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1050,157 +1298,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "ContactAdapter:Contacts"
-			(pin_names
-				(offset 0.762)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Contacts"
-				(at 0 15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Keyed harness to J94"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Contacts_0_1"
-				(rectangle
-					(start -15.24 12.7)
-					(end 15.24 -12.7)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "Contacts_1_1"
-				(pin passive line
-					(at -20.32 7.62 0)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 2.54 0)
-					(length 5.08)
-					(name "D-"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 -2.54 0)
-					(length 5.08)
-					(name "D+"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -20.32 -7.62 0)
-					(length 5.08)
-					(name "5_V"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2565,16 +2662,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 41.91) (xy 327.66 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a2a30f9-a91e-4217-8b15-e649f48b028d")
-	)
-	(wire
-		(pts
 			(xy 372.11 125.73) (xy 369.57 125.73)
 		)
 		(stroke
@@ -2602,6 +2689,16 @@
 			(type default)
 		)
 		(uuid "25f88b5d-662a-471d-88f6-4663ae71a03a")
+	)
+	(wire
+		(pts
+			(xy 346.71 29.21) (xy 344.17 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "279392f8-2c09-4490-a28d-035e1925eb5a")
 	)
 	(wire
 		(pts
@@ -2745,16 +2842,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 52.07) (xy 327.66 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43a9ea03-176a-4847-b484-790c94374a29")
-	)
-	(wire
-		(pts
 			(xy 231.14 163.83) (xy 231.14 161.29)
 		)
 		(stroke
@@ -2855,6 +2942,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.71 49.53) (xy 344.17 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "545fb4ed-471b-4e2b-aa10-6472ae6b8b31")
+	)
+	(wire
+		(pts
 			(xy 20.32 40.64) (xy 17.78 40.64)
 		)
 		(stroke
@@ -2902,6 +2999,26 @@
 			(type default)
 		)
 		(uuid "60304a71-b135-4791-915b-ba8fd857f1f5")
+	)
+	(wire
+		(pts
+			(xy 365.76 83.82) (xy 363.22 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61da6f58-9aa4-41bc-810e-ab866a5db1f8")
+	)
+	(wire
+		(pts
+			(xy 365.76 78.74) (xy 363.22 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65c1ba7d-a6e0-4f82-a23e-91bee3aed9ae")
 	)
 	(wire
 		(pts
@@ -3025,6 +3142,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.71 59.69) (xy 344.17 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77e2ffca-2ae4-4863-8180-336e268ba47c")
+	)
+	(wire
+		(pts
 			(xy 220.98 227.33) (xy 218.44 227.33)
 		)
 		(stroke
@@ -3105,16 +3232,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 36.83) (xy 327.66 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "879f2eae-4c64-4706-a78f-f276525d7c27")
-	)
-	(wire
-		(pts
 			(xy 207.01 173.99) (xy 207.01 176.53)
 		)
 		(stroke
@@ -3185,16 +3302,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 46.99) (xy 327.66 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "996cfaf2-f6bb-4564-8271-adaf20e2329b")
-	)
-	(wire
-		(pts
 			(xy 299.72 247.65) (xy 299.72 250.19)
 		)
 		(stroke
@@ -3222,6 +3329,16 @@
 			(type default)
 		)
 		(uuid "9b96f19d-9a82-4f18-9ddf-6f4d048436b3")
+	)
+	(wire
+		(pts
+			(xy 346.71 39.37) (xy 344.17 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c8945ba-34d4-41cb-ae58-4e934a013e3c")
 	)
 	(wire
 		(pts
@@ -3285,6 +3402,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 86.36) (xy 363.22 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5137cb3-c70e-41c5-9e00-2a6363957367")
+	)
+	(wire
+		(pts
 			(xy 274.32 44.45) (xy 276.86 44.45)
 		)
 		(stroke
@@ -3292,6 +3419,16 @@
 			(type default)
 		)
 		(uuid "a5b93106-5a19-48ba-825f-1640ed1105fc")
+	)
+	(wire
+		(pts
+			(xy 365.76 81.28) (xy 363.22 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a74db551-f762-4a74-8041-44718ac560f2")
 	)
 	(wire
 		(pts
@@ -3673,6 +3810,16 @@
 		)
 		(uuid "0228366b-c7a4-4a2a-b4f2-2deebc3e4000")
 	)
+	(label "PAD_USB+"
+		(at 344.17 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0379053d-ac58-429f-bb38-bd9644cf0cd3")
+	)
 	(label "GND"
 		(at 17.78 44.45 180)
 		(effects
@@ -3833,15 +3980,15 @@
 		)
 		(uuid "15296f8f-835d-48cf-a7f4-1c61cde80ed2")
 	)
-	(label "PAD_5V"
-		(at 327.66 52.07 180)
+	(label "HOST_USB+"
+		(at 363.22 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "161cd941-b846-4dd2-b7ee-612521e35be5")
+		(uuid "15ede5eb-b6e8-44cd-9dfb-291547d2537f")
 	)
 	(label "LIMIT_EN"
 		(at 179.07 90.17 180)
@@ -4153,15 +4300,15 @@
 		)
 		(uuid "64a13304-f26b-489a-b3fc-f027f2dfc58b")
 	)
-	(label "PAD_USB+"
-		(at 327.66 46.99 180)
+	(label "HOST_USB-"
+		(at 363.22 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "661c8042-4581-444b-8312-3eadd94cb5f2")
+		(uuid "64e54215-a43d-43e5-8d0a-df7db889dd71")
 	)
 	(label "PLUG_CC"
 		(at 53.34 52.07 0)
@@ -4213,6 +4360,16 @@
 		)
 		(uuid "70322b17-ccb4-4fb5-b9af-31109b316739")
 	)
+	(label "GND"
+		(at 363.22 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "728de4c4-acb1-416f-8fba-f84d1c524186")
+	)
 	(label "DATA_OE_N"
 		(at 369.57 125.73 180)
 		(effects
@@ -4222,16 +4379,6 @@
 			(justify right bottom)
 		)
 		(uuid "760bfa95-73c3-4301-9f5a-2a094f45d814")
-	)
-	(label "PAD_USB-"
-		(at 327.66 41.91 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "76e14c90-a993-4a1c-905b-ed7c218cba00")
 	)
 	(label "USB_5V_RAW"
 		(at 53.34 36.83 0)
@@ -4272,6 +4419,16 @@
 			(justify left bottom)
 		)
 		(uuid "7f4a01ec-6517-4a96-ae7a-03e0f7dd5177")
+	)
+	(label "PAD_5V"
+		(at 344.17 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "81bb415b-c580-47c8-8ddd-7b37a2158cb7")
 	)
 	(label "GND"
 		(at 104.14 90.17 180)
@@ -4573,6 +4730,26 @@
 		)
 		(uuid "ba7d91cc-2d7f-44ca-a7dd-d50598c894a0")
 	)
+	(label "USB_5V_RAW"
+		(at 363.22 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc0026fb-63c9-43a7-bdb8-86b849e93c29")
+	)
+	(label "GND"
+		(at 344.17 29.21 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "be1f2732-fbb2-4801-9790-18364603dd7b")
+	)
 	(label "CONTACT_VALID"
 		(at 295.91 128.27 0)
 		(effects
@@ -4763,6 +4940,16 @@
 		)
 		(uuid "dd359fb2-b651-45b3-995c-36165e71109b")
 	)
+	(label "PAD_USB-"
+		(at 344.17 39.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "de62df5a-aedb-4ff9-a070-1653124f6702")
+	)
 	(label "PAD_5V"
 		(at 377.19 232.41 180)
 		(effects
@@ -4853,16 +5040,6 @@
 		)
 		(uuid "fb0fcb42-c567-443a-a0d0-3bf43ef91371")
 	)
-	(label "GND"
-		(at 327.66 36.83 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fc9f1fb4-be6b-46d5-8ad8-e546e2ca2256")
-	)
 	(label "PAD_5V"
 		(at 336.55 232.41 180)
 		(effects
@@ -4882,6 +5059,91 @@
 			(justify right bottom)
 		)
 		(uuid "ffa06f90-9d32-4d2e-b1d0-6050db66a6a8")
+	)
+	(symbol
+		(lib_id "CableHead:USB_Cable_Lands")
+		(at 377.19 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "00d5862e-9253-4d10-8cef-9af1cd259742")
+		(property "Reference" "J3"
+			(at 377.19 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Cable pigtail solder lands"
+			(at 377.19 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CableHead:Cable_Solder_Pads_1x04_P2mm"
+			(at 377.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 377.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 377.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "ba00f0fb-e0a2-4223-8a54-920ed9d119bd")
+		)
+		(pin "4"
+			(uuid "657ac5e3-d999-4676-b4f1-86420f2e0643")
+		)
+		(pin "2"
+			(uuid "682806f7-fb10-4afd-abab-df3c1faf86f0")
+		)
+		(pin "1"
+			(uuid "6bb406bb-6d47-42e8-8566-e52ba3af5210")
+		)
+		(instances
+			(project "compass-cable-head"
+				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "ContactAdapter:2N7002")
@@ -4952,12 +5214,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Alpha & Omega Semiconductor"
 			(at 303.53 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "70fd7930-f8f7-4301-9bf0-53c9b08abebd")
@@ -5092,9 +5364,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "0b734022-2079-4bc0-8143-66c7742248a0")
 		(property "Reference" "TP6"
@@ -5117,7 +5389,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CableHead:Test_Point_D1mm"
 			(at 378.46 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5231,12 +5503,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 251.46 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "b22b0d4d-1952-49e8-be37-112102fbab3d")
@@ -5322,12 +5604,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 179.07 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "15f011e9-b19b-465d-b801-f5d4ebfbda2d")
@@ -5413,12 +5705,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 241.3 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "3"
 			(uuid "993f83ab-d272-49e3-a23d-85b6453af98e")
@@ -5444,9 +5746,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1c2d066b-4501-4515-9918-8fd103365536")
 		(property "Reference" "TP2"
@@ -5469,7 +5771,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CableHead:Test_Point_D1mm"
 			(at 336.55 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5660,12 +5962,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 254 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "575a553f-dc63-468c-a4f2-37808ea8230f")
@@ -5763,12 +6075,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 281.94 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1f1e12b6-425d-4239-a9c0-927ad752b509")
@@ -5854,12 +6176,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 119.38 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "5a7da4c0-8bac-436e-83cf-9ee310a35a56")
@@ -5945,12 +6277,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 177.8 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "2f3ed3c4-6110-409b-801c-cef801fb385c")
@@ -6048,12 +6390,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 120.65 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "d263393b-d4e9-4117-9150-a9c2d6a688a9")
@@ -6139,12 +6491,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 104.14 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "4"
 			(uuid "9f14f0cf-13b4-4074-9a38-b7c0679ec18d")
@@ -6239,12 +6601,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 85.09 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1848e248-8093-4d96-8412-227db11fa687")
@@ -6409,12 +6781,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Alpha & Omega Semiconductor"
 			(at 372.11 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "3"
 			(uuid "62ebb51c-b21e-4e4c-8994-b18cfb6153fd")
@@ -6503,12 +6885,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 377.19 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "42f42c99-5dbc-412f-821b-7b3d832b67c8")
@@ -6594,12 +6986,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 123.19 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "6bc40196-3e30-4203-879f-ffccf52b2824")
@@ -6685,12 +7087,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 222.25 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "adbc1d39-0259-4795-bb29-ae57fa799884")
@@ -6776,12 +7188,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 285.75 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "d35aa9a3-f192-4e19-afcb-72e3c718e97d")
@@ -6867,12 +7289,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 48.26 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "bc25fffb-48e0-419e-baaf-46641dc3fe0e")
@@ -6961,12 +7393,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 273.05 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "4"
 			(uuid "305250e5-4bb4-41e5-8d0f-4a359e8425d9")
@@ -7064,12 +7506,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 299.72 242.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "586243c2-07fa-49c8-8d0c-cdcf18489b1e")
@@ -7117,7 +7569,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CableHead:Diodes_ZUA10_UQFN-10_1.5x2mm_P0.5mm"
 			(at 179.07 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -7155,12 +7607,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Diodes Incorporated"
 			(at 179.07 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "9"
 			(uuid "d5289ac7-d335-4ad2-a00c-da5e18193307")
@@ -7196,6 +7658,94 @@
 			(project "compass-cable-head"
 				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
 					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CableHead:Spring_Contact")
+		(at 351.79 29.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5e0c85e-d661-48d9-a337-8d5a3ac7371b")
+		(property "Reference" "P1"
+			(at 351.79 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CT1 / GND"
+			(at 351.79 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CableHead:Mill_Max_0900-3_SMT"
+			(at 351.79 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0900-3-15-20-75-14-11-0"
+			(at 351.79 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "Mill-Max"
+			(at 351.79 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "12dfa255-e2fc-43e9-a1aa-f7986cb298a1")
+		)
+		(instances
+			(project "compass-cable-head"
+				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
+					(reference "P1")
 					(unit 1)
 				)
 			)
@@ -7281,14 +7831,102 @@
 		)
 	)
 	(symbol
-		(lib_id "CableHead:Test_Pad")
-		(at 336.55 147.32 0)
+		(lib_id "CableHead:Spring_Contact")
+		(at 351.79 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
+		(dnp no)
+		(uuid "ad3ef48b-122c-478c-96b1-34476d63bf91")
+		(property "Reference" "P3"
+			(at 351.79 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CT3 / D+"
+			(at 351.79 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CableHead:Mill_Max_0900-3_SMT"
+			(at 351.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0900-3-15-20-75-14-11-0"
+			(at 351.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "Mill-Max"
+			(at 351.79 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "33b61f84-5ae7-428c-bb49-7ef4319b5cc9")
+		)
+		(instances
+			(project "compass-cable-head"
+				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
+					(reference "P3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CableHead:Test_Pad")
+		(at 336.55 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "ae99b103-8f13-4457-a0d5-b0e2531b6bd2")
 		(property "Reference" "TP3"
@@ -7311,7 +7949,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CableHead:Test_Point_D1mm"
 			(at 336.55 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -7425,12 +8063,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 104.14 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "2b7f7829-b195-49ad-9452-34d5499e6432")
@@ -7516,12 +8164,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 307.34 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "4989cf48-c5f3-4321-9199-7c6bac4da413")
@@ -7607,12 +8265,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Stackpole Electronics"
 			(at 160.02 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "34b47904-eb64-41d7-bb16-564dafc3563b")
@@ -7698,12 +8366,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 267.97 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "6d6705a5-464e-4c33-a396-f19a26a6e0a7")
@@ -7726,9 +8404,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "c7e3cda8-37d1-48ac-9ed1-a33cf4d33cc3")
 		(property "Reference" "TP1"
@@ -7751,7 +8429,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CableHead:Test_Point_D1mm"
 			(at 328.93 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7802,9 +8480,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d1035a6e-9326-4f0c-b3d6-089f608f0f5d")
 		(property "Reference" "TP5"
@@ -7827,7 +8505,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CableHead:Test_Point_D1mm"
 			(at 378.46 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -7878,9 +8556,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d1680196-af75-4fcb-9b06-35ae1e914569")
 		(property "Reference" "TP4"
@@ -7903,7 +8581,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CableHead:Test_Point_D1mm"
 			(at 346.71 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -8094,12 +8772,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 207.01 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "6dc5b794-2456-476b-9b1e-b8a3fbf987e8")
@@ -8185,12 +8873,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Panasonic Industry"
 			(at 336.55 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "92650502-7d48-456a-b8a2-ce1c56b37db4")
@@ -8276,12 +8974,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 231.14 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "063d56d2-9c0d-4bb0-aa15-56e5e714b5af")
@@ -8367,12 +9075,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 215.9 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "88fb5783-27df-41ef-afd7-184f312b0d47")
@@ -8458,12 +9176,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 144.78 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "6b5c7887-2c3d-4beb-b422-418a515a8e17")
@@ -8493,13 +9221,101 @@
 		)
 	)
 	(symbol
+		(lib_id "CableHead:Spring_Contact")
+		(at 351.79 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ed197d8d-a810-4f1c-80f6-b7686e729a14")
+		(property "Reference" "P4"
+			(at 351.79 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CT4 / 5 V"
+			(at 351.79 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CableHead:Mill_Max_0900-3_SMT"
+			(at 351.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0900-3-15-20-75-14-11-0"
+			(at 351.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "Mill-Max"
+			(at 351.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "e2cadd12-5fc4-4abf-9262-36bf1bf7caff")
+		)
+		(instances
+			(project "compass-cable-head"
+				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
+					(reference "P4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ContactAdapter:R")
 		(at 57.15 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f33e677b-2284-4a37-8992-dc20bed0305c")
@@ -8561,12 +9377,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 57.15 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1cb76853-4a9c-484c-bb59-5144fe6668fb")
@@ -8652,12 +9478,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 153.67 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "be8e95f9-3186-4f04-88c8-e16e0e580692")
@@ -8669,91 +9505,6 @@
 			(project "compass-cable-head"
 				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
 					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ContactAdapter:Contacts")
-		(at 350.52 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f98275ff-5acf-4f1c-9187-499209855584")
-		(property "Reference" "J2"
-			(at 350.52 26.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "6 mm pogo row"
-			(at 350.52 29.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 350.52 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf"
-			(at 350.52 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Keyed harness to J94"
-			(at 350.52 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "70d28782-bf13-4297-b48a-bee02ae51e08")
-		)
-		(pin "1"
-			(uuid "f62fb219-c5c5-4572-b0d2-24f5dc2d830d")
-		)
-		(pin "4"
-			(uuid "58317c70-fea4-4fa0-a5da-097661ee4947")
-		)
-		(pin "2"
-			(uuid "0fef234f-fb96-42fd-be63-f8bc76e7292b")
-		)
-		(instances
-			(project "compass-cable-head"
-				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
-					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -8828,12 +9579,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Yageo"
 			(at 90.17 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "20a25562-7624-46ab-bdd0-31cd4688f040")
@@ -8919,12 +9680,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 152.4 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ecbed6b6-fb13-4b58-9725-dcdea55bb63a")
@@ -8936,6 +9707,94 @@
 			(project "compass-cable-head"
 				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CableHead:Spring_Contact")
+		(at 351.79 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd7bde67-1ce2-48ae-80bb-99545670d536")
+		(property "Reference" "P2"
+			(at 351.79 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CT2 / D−"
+			(at 351.79 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CableHead:Mill_Max_0900-3_SMT"
+			(at 351.79 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0900-3-15-20-75-14-11-0"
+			(at 351.79 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(property "Manufacturer" "Mill-Max"
+			(at 351.79 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace yes)
+		)
+		(pin "1"
+			(uuid "8453d3e6-6ad1-469a-ac2d-2a887e6b771f")
+		)
+		(instances
+			(project "compass-cable-head"
+				(path "/bd0b05d1-184d-4db6-8b03-21a23d5b3ac1"
+					(reference "P2")
 					(unit 1)
 				)
 			)
@@ -9010,12 +9869,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 203.2 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "ba03ce51-88e0-4120-affe-cfaf2d52676c")
@@ -9101,12 +9970,22 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Alpha & Omega Semiconductor"
 			(at 114.3 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "eb286693-2456-4a80-8389-66308fffc03f")
