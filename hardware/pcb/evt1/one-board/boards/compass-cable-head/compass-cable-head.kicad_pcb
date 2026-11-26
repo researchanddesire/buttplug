@@ -12734,6 +12734,48 @@
 	)
 	(zone
 		(net "/GND")
+		(layer "F.Cu")
+		(uuid "3be8e350-3877-4878-8962-780d1fc83a0a")
+		(name "Front ground stitching")
+		(hatch edge 0.5)
+		(connect_pads thru_hole_only
+			(clearance 0.18)
+		)
+		(min_thickness 0.15)
+		(fill
+			(thermal_gap 0.18)
+			(thermal_bridge_width 0.17)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 76 65.2) (xy 102.5 65.2) (xy 102.5 66.4) (xy 116.5 66.4) (xy 116.5 78.5) (xy 76 78.5)
+			)
+		)
+	)
+	(zone
+		(net "/GND")
+		(layer "B.Cu")
+		(uuid "3f5260bc-4fea-474a-b10f-cbec5f9d84f8")
+		(name "Back ground stitching")
+		(hatch edge 0.5)
+		(connect_pads thru_hole_only
+			(clearance 0.18)
+		)
+		(min_thickness 0.15)
+		(fill
+			(thermal_gap 0.18)
+			(thermal_bridge_width 0.17)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 76 65.2) (xy 102.5 65.2) (xy 102.5 66.4) (xy 116.5 66.4) (xy 116.5 78.5) (xy 76 78.5)
+			)
+		)
+	)
+	(zone
+		(net "/GND")
 		(layer "In1.Cu")
 		(uuid "35fdaa50-1953-4349-be17-bb0291ebec7f")
 		(name "USB ground reference")
