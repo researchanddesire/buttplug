@@ -168,14 +168,14 @@
 		(layer "F.Cu")
 		(uuid "0359f2a3-f502-4fda-bfa0-78bac605b74d")
 		(transform
-			(translate 112.8355 111.8515)
-			(rotate 0)
+			(translate 94.5613 89.8617)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "SOT-353, SC-70-5")
 		(tags "SOT-353 SC-70-5")
 		(property "Reference" "U91"
-			(at -108.3405 -112.4265 0)
+			(at 90.4367 -90.0663 90)
 			(layer "F.SilkS")
 			(uuid "08bf5226-bfd9-4105-9de1-a4b71842a90b")
 			(effects
@@ -186,7 +186,7 @@
 			)
 		)
 		(property "Value" "SN74AUP1G04DCKR"
-			(at -108.3405 -108.4265 180)
+			(at 86.4367 -90.0663 270)
 			(layer "F.Fab")
 			(uuid "baa3be98-e85a-4885-a3b8-0f217b626225")
 			(effects
@@ -197,7 +197,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74aup1g04.pdf"
-			(at -108.3405 -110.4265 0)
+			(at 88.4367 -90.0663 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c2e5de04-5f55-4e91-8683-ff295431937b")
@@ -208,7 +208,7 @@
 			)
 		)
 		(property "Description" "Low-power single inverter"
-			(at -108.3405 -110.4265 0)
+			(at 88.4367 -90.0663 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d3665db9-beaf-48ba-aaac-95ab420db8d1")
@@ -219,11 +219,11 @@
 			)
 		)
 		(property "MPN" "SN74AUP1G04DCKR"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f73903e-107c-4cf9-b3de-2bafe39497ed")
+			(uuid "d1c71f40-6179-4d72-b89a-78d1e68d245e")
 			(effects
 				(font
 					(size 1 1)
@@ -232,11 +232,11 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7a200420-7b60-4c5a-ae3a-db1c75fe0e2a")
+			(uuid "4b3a7ee8-d80b-43fe-aa3b-d9d69fe84019")
 			(effects
 				(font
 					(size 1 1)
@@ -245,11 +245,11 @@
 			)
 		)
 		(property "LCSC Part Number" "C132032"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6aa8ab3e-6644-42d8-9ee5-04dcd0cba1c7")
+			(uuid "9d50a1b7-34d1-49a6-8c74-b80da4e94bc6")
 			(effects
 				(font
 					(size 1 1)
@@ -258,11 +258,11 @@
 			)
 		)
 		(property "DesignStatus" "CANDIDATE — NOT RELEASED"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c9e3a1e5-ea2a-4590-b871-610687dae0c7")
+			(uuid "7fd47a1e-5b5b-4e87-9fb7-5ad15df7560e")
 			(effects
 				(font
 					(size 1 1)
@@ -271,11 +271,11 @@
 			)
 		)
 		(property "AssemblyDomain" "MAIN_T"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b774354d-3325-481c-866e-49c070c16c08")
+			(uuid "e7ecb734-8307-4fbd-9b36-f8d8e315dc68")
 			(effects
 				(font
 					(size 1 1)
@@ -405,7 +405,7 @@
 			(uuid "87522be2-94cc-45ec-8165-c5195d18e8d5")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 90)
+			(at 0 0 180)
 			(layer "F.Fab")
 			(uuid "fe9df88c-ec21-49fd-9051-39608c930add")
 			(effects
@@ -416,7 +416,7 @@
 			)
 		)
 		(pad "1" smd rect
-			(at -0.95 -0.65)
+			(at -0.95 -0.65 90)
 			(size 0.65 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U91-NC-Pad1)")
@@ -425,7 +425,7 @@
 			(uuid "90ef5942-848d-49fc-97ce-cf0d4dfae980")
 		)
 		(pad "2" smd rect
-			(at -0.95 0)
+			(at -0.95 0 90)
 			(size 0.65 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "STRAP8")
@@ -434,7 +434,7 @@
 			(uuid "764861a6-9ea9-47e1-a842-a78c62960649")
 		)
 		(pad "3" smd rect
-			(at -0.95 0.65)
+			(at -0.95 0.65 90)
 			(size 0.65 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
@@ -443,7 +443,7 @@
 			(uuid "be00d2a5-abc9-4cbf-83ce-81b92943bb5f")
 		)
 		(pad "4" smd rect
-			(at 0.95 0.65)
+			(at 0.95 0.65 90)
 			(size 0.65 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/Radio, MCU and controls/RGB_PWR_EN")
@@ -452,7 +452,7 @@
 			(uuid "f5cf5e70-750f-4217-91df-4caf0db353bb")
 		)
 		(pad "5" smd rect
-			(at 0.95 -0.65)
+			(at 0.95 -0.65 90)
 			(size 0.65 0.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "3V3")
