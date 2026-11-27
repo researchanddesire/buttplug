@@ -20087,14 +20087,14 @@
 		(layer "F.Cu")
 		(uuid "edff06d3-ce8c-4feb-ab7b-4dac9cde12ee")
 		(transform
-			(translate 115.5 92.4)
-			(rotate 0)
+			(translate 124.2 100)
+			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "TSOT, 6 Pin (https://www.jedec.org/sites/default/files/docs/MO-193D.pdf variant AA), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "TSOT TO_SOT_SMD")
 		(property "Reference" "U8"
-			(at 0 -2.4 180)
+			(at 10 -8.7 270)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "78ae56f0-4502-4c1b-a97e-53d6741162e7")
@@ -20106,7 +20106,7 @@
 			)
 		)
 		(property "Value" "TPS3700DDCR"
-			(at 0 2.4 180)
+			(at 5.2 -8.7 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c3586360-d1b1-43d6-adb8-082a40962b5b")
@@ -20118,7 +20118,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3700.pdf"
-			(at 0 0 0)
+			(at 7.6 -8.7 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "03f24786-b646-46f4-8811-41623f2624f3")
@@ -20129,7 +20129,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 0 0 0)
+			(at 7.6 -8.7 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d9b77ed1-19cd-4333-87c4-4747dea71c23")
@@ -20140,11 +20140,11 @@
 			)
 		)
 		(property "AssemblyDomain" "MAIN_T"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "79df5975-eac9-46f8-986c-c33bbb58b836")
+			(uuid "7d4f4d7b-8bee-4be6-8582-bc21e257fc32")
 			(effects
 				(font
 					(size 1 1)
@@ -20153,11 +20153,11 @@
 			)
 		)
 		(property "DesignStatus" "CANDIDATE — NOT RELEASED"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1c1500a5-fc85-45ba-bc6a-6da759d51164")
+			(uuid "0826a779-cee2-4e03-8ce1-289a350ff1ae")
 			(effects
 				(font
 					(size 1 1)
@@ -20166,11 +20166,11 @@
 			)
 		)
 		(property "ReviewNote" "DDC thin-SOT23-6 package; compare exact land drawing before release. Both fault outputs wired AND with supervisor RESET"
-			(at 0 0 0)
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ab638f29-f12c-46cf-b632-ee5d183313db")
+			(uuid "56efdd24-ac51-460f-b0fe-623733e47c8d")
 			(effects
 				(font
 					(size 1 1)
@@ -20320,7 +20320,7 @@
 			(uuid "3869c21d-c77a-432e-930d-3ec5df85a11d")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
+			(at 0 0 270)
 			(layer "F.Fab")
 			(uuid "b3b21472-badf-4217-96e3-61f379b0d69e")
 			(effects
@@ -20331,7 +20331,7 @@
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.1375 -0.95)
+			(at -1.1375 -0.95 90)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20341,7 +20341,7 @@
 			(uuid "6dc7a65e-7442-4600-8c6e-d6cff78a166f")
 		)
 		(pad "2" smd roundrect
-			(at -1.1375 0)
+			(at -1.1375 0 90)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20351,7 +20351,7 @@
 			(uuid "b440d86e-1c9d-4573-b2c9-5f19711910c7")
 		)
 		(pad "3" smd roundrect
-			(at -1.1375 0.95)
+			(at -1.1375 0.95 90)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20361,7 +20361,7 @@
 			(uuid "73d62f80-9098-47f2-8979-5f97fda1f12d")
 		)
 		(pad "4" smd roundrect
-			(at 1.1375 0.95)
+			(at 1.1375 0.95 90)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20371,7 +20371,7 @@
 			(uuid "640f135b-07c9-4e55-bae1-347bb5a36a01")
 		)
 		(pad "5" smd roundrect
-			(at 1.1375 0)
+			(at 1.1375 0 90)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
@@ -20381,7 +20381,7 @@
 			(uuid "cc6d47cc-fe0e-49af-8f55-bcb67bd33683")
 		)
 		(pad "6" smd roundrect
-			(at 1.1375 -0.95)
+			(at 1.1375 -0.95 90)
 			(size 1.325 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
