@@ -4675,6 +4675,350 @@
 			)
 		)
 	)
+	(footprint "EVT1:SOT-23-6"
+		(layer "F.Cu")
+		(uuid "42e28abf-7584-4f34-83ff-e7546c50cb4e")
+		(transform
+			(translate 133 96)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "SOT, 6 Pin (https://www.jedec.org/sites/default/files/docs/Mo-178c.PDF variant AB), generated with kicad-footprint-generator ipc_gullwing_generator.py")
+		(tags "SOT TO_SOT_SMD")
+		(property "Reference" "U92"
+			(at -142.905 -90.705 180)
+			(layer "F.SilkS")
+			(uuid "1d873b84-a189-4c5d-a54c-3ac5324cc749")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "TPS22917DBVR"
+			(at -142.905 -85.905 180)
+			(layer "F.Fab")
+			(uuid "3a9524e0-42d5-451d-9c28-2e727d31f4d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22917.pdf"
+			(at -142.905 -88.305 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63d01dc5-98c5-4e8c-ae0a-321bfd84fef9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Load switch with configurable output discharge"
+			(at -142.905 -88.305 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0faeb31-13b9-4273-93ad-56c7a72c2a82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS22917DBVR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc81b757-dc41-4739-9644-0b860d4c918f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e199c280-50c4-42e7-82c2-cdb1780d1300")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C2681320"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e150185-c6cb-4857-9044-687f812e03c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DesignStatus" "CANDIDATE — NOT RELEASED"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1ed84cc-8751-447b-a516-0bffacc30544")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b022d9ec-bdc9-4689-9ae0-c3516817689d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/eb384ab8-74d4-4d9a-a427-5bdf2c493d9d")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2" "6" "5" "4")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0 -1.56)
+			(end -1.8 -1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0ad5d12d-1240-46a0-a252-357682da13f3")
+		)
+		(fp_line
+			(start 0 -1.56)
+			(end 0.8 -1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "973fb056-cac5-49ae-8853-79b812161336")
+		)
+		(fp_line
+			(start 0 1.56)
+			(end -0.8 1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c804049b-cf4c-4e09-b462-c9a925c5b916")
+		)
+		(fp_line
+			(start 0 1.56)
+			(end 0.8 1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "18eb5847-04ca-48bb-adc7-8f52234fcd60")
+		)
+		(fp_line
+			(start -2.05 -1.7)
+			(end -2.05 1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "be5d1e42-2aab-45a6-a4cd-9c0a78425d66")
+		)
+		(fp_line
+			(start -2.05 1.7)
+			(end 2.05 1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8ba9e6d5-cbe0-4ff6-bfc2-79b0b9a1a6ad")
+		)
+		(fp_line
+			(start 2.05 -1.7)
+			(end -2.05 -1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e52ab5f8-53f6-459f-8705-ead2dbaf5930")
+		)
+		(fp_line
+			(start 2.05 1.7)
+			(end 2.05 -1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "34e0199e-810f-4cc0-82fd-d912448418d3")
+		)
+		(fp_line
+			(start -0.8 -1.05)
+			(end -0.4 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "51e604f2-c36a-45ec-abf3-628bf3d46bd2")
+		)
+		(fp_line
+			(start -0.8 1.45)
+			(end -0.8 -1.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "316ea04b-4906-4808-be7d-46e5c7c0cac5")
+		)
+		(fp_line
+			(start -0.4 -1.45)
+			(end 0.8 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4f0e0212-7316-4a30-bfee-11509d14013c")
+		)
+		(fp_line
+			(start 0.8 -1.45)
+			(end 0.8 1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1655edac-4e4f-4e16-b202-6989132a6a95")
+		)
+		(fp_line
+			(start 0.8 1.45)
+			(end -0.8 1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "39439705-fa9c-4724-a5fd-da04fe5bcd07")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(uuid "ece09b8f-abb5-4b71-9965-4fa599c8d860")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.1375 -0.95)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "SYS")
+			(pinfunction "VIN_1")
+			(pintype "power_in")
+			(uuid "0fc2aa1d-4eff-4d13-89ee-aeb533b168e2")
+		)
+		(pad "2" smd roundrect
+			(at -1.1375 0)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
+			(uuid "52318900-3bb8-4a7f-aaa7-bbc92bc55ec9")
+		)
+		(pad "3" smd roundrect
+			(at -1.1375 0.95)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_PWR_EN")
+			(pinfunction "ON_3")
+			(pintype "input")
+			(uuid "95dffeb3-b583-4683-8c4e-70230b19143d")
+		)
+		(pad "4" smd roundrect
+			(at 1.1375 0.95)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "unconnected-(U92-CT-Pad4)")
+			(pinfunction "CT_4")
+			(pintype "passive+no_connect")
+			(uuid "3030a346-3a77-4bad-ac50-fb629eaf2e6e")
+		)
+		(pad "5" smd roundrect
+			(at 1.1375 0)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_VLED")
+			(pinfunction "QOD_5")
+			(pintype "passive")
+			(uuid "8338a0de-0fbf-4622-908e-0406a372eed2")
+		)
+		(pad "6" smd roundrect
+			(at 1.1375 -0.95)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_VLED")
+			(pinfunction "VOUT_6")
+			(pintype "power_out")
+			(uuid "154c74a2-a190-4a03-85bb-afe205ee5a25")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "EVT1:R_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "44fce80a-7a9a-4887-9dfd-20655bd0e037")
@@ -20630,14 +20974,14 @@
 		(layer "B.Cu")
 		(uuid "0359f2a3-f502-4fda-bfa0-78bac605b74d")
 		(transform
-			(translate 105 107.35)
+			(translate 105.2 108.3)
 			(rotate 0)
 			(scale 1 1)
 		)
 		(descr "SOT-353, SC-70-5")
 		(tags "SOT-353 SC-70-5")
 		(property "Reference" "U91"
-			(at 156.505 -107.925 180)
+			(at 156.305 -108.875 180)
 			(layer "B.SilkS")
 			(uuid "08bf5226-bfd9-4105-9de1-a4b71842a90b")
 			(effects
@@ -20649,7 +20993,7 @@
 			)
 		)
 		(property "Value" "SN74AUP1G04DCKR"
-			(at 156.505 -103.925 180)
+			(at 156.305 -104.875 180)
 			(layer "B.Fab")
 			(uuid "baa3be98-e85a-4885-a3b8-0f217b626225")
 			(effects
@@ -20661,7 +21005,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74aup1g04.pdf"
-			(at 156.505 -105.925 180)
+			(at 156.305 -106.875 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c2e5de04-5f55-4e91-8683-ff295431937b")
@@ -20673,7 +21017,7 @@
 			)
 		)
 		(property "Description" "Low-power single inverter"
-			(at 156.505 -105.925 180)
+			(at 156.305 -106.875 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "d3665db9-beaf-48ba-aaac-95ab420db8d1")
@@ -20689,7 +21033,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8be54f5f-c923-462e-9f3b-4e56ae32f1af")
+			(uuid "c59b0706-042d-40b7-a7a8-33bba66dbaf6")
 			(effects
 				(font
 					(size 1 1)
@@ -20703,7 +21047,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bf102bd5-2d04-4175-af83-a2de53f37476")
+			(uuid "69ceb4f8-0124-44b2-ac25-42b10b71f54b")
 			(effects
 				(font
 					(size 1 1)
@@ -20717,7 +21061,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "051e403b-e60e-4dfa-ad0b-67c4d7f17a09")
+			(uuid "c8462046-5e5c-4293-a520-60b04d3dec6f")
 			(effects
 				(font
 					(size 1 1)
@@ -20731,7 +21075,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "469f7f43-ddef-44a8-b304-19906296af9d")
+			(uuid "6bb4d41e-2043-4c23-a6e5-bc96eecf291f")
 			(effects
 				(font
 					(size 1 1)
@@ -20745,7 +21089,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a5a24608-4643-480e-9f60-023343bc7062")
+			(uuid "63a4516e-f25d-40ba-9543-63557f75d490")
 			(effects
 				(font
 					(size 1 1)
@@ -22843,360 +23187,6 @@
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/3dmodels/JST_SH_SM02B-SRSS-TB_1x02-1MP_P1.00mm_Horizontal.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
-	(footprint "EVT1:SOT-23-6"
-		(layer "B.Cu")
-		(uuid "42e28abf-7584-4f34-83ff-e7546c50cb4e")
-		(transform
-			(translate 123.45 107.55)
-			(rotate 0)
-			(scale 1 1)
-		)
-		(descr "SOT, 6 Pin (https://www.jedec.org/sites/default/files/docs/Mo-178c.PDF variant AB), generated with kicad-footprint-generator ipc_gullwing_generator.py")
-		(tags "SOT TO_SOT_SMD")
-		(property "Reference" "U92"
-			(at 133.355 -102.255 180)
-			(layer "B.SilkS")
-			(uuid "1d873b84-a189-4c5d-a54c-3ac5324cc749")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Value" "TPS22917DBVR"
-			(at 133.355 -97.455 180)
-			(layer "B.Fab")
-			(uuid "3a9524e0-42d5-451d-9c28-2e727d31f4d9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22917.pdf"
-			(at 133.355 -99.855 180)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "63d01dc5-98c5-4e8c-ae0a-321bfd84fef9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" "Load switch with configurable output discharge"
-			(at 133.355 -99.855 180)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "a0faeb31-13b9-4273-93ad-56c7a72c2a82")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MPN" "TPS22917DBVR"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "627b5401-7627-47bc-a1c0-4048d1af7148")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "3d56f66a-8d08-4782-b134-8a78bc25fed7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "LCSC Part Number" "C2681320"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "243c2714-b8d2-447d-a004-c286f7742ab3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "DesignStatus" "CANDIDATE — NOT RELEASED"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "532910c1-4a81-4800-8d00-c2dbbff0f1cb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "AssemblyDomain" "MAIN_T"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "2fe9e45a-d2f3-4a68-b9fe-37027f3db207")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/eb384ab8-74d4-4d9a-a427-5bdf2c493d9d")
-		(sheetname "/Radio, MCU and controls/")
-		(sheetfile "sheets/03-control.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "3" "2" "6" "5" "4")
-			)
-		)
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start 0 -1.56)
-			(end -0.8 -1.56)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c804049b-cf4c-4e09-b462-c9a925c5b916")
-		)
-		(fp_line
-			(start 0 -1.56)
-			(end 0.8 -1.56)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "18eb5847-04ca-48bb-adc7-8f52234fcd60")
-		)
-		(fp_line
-			(start 0 1.56)
-			(end -1.8 1.56)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0ad5d12d-1240-46a0-a252-357682da13f3")
-		)
-		(fp_line
-			(start 0 1.56)
-			(end 0.8 1.56)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "973fb056-cac5-49ae-8853-79b812161336")
-		)
-		(fp_line
-			(start -2.05 -1.7)
-			(end 2.05 -1.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "8ba9e6d5-cbe0-4ff6-bfc2-79b0b9a1a6ad")
-		)
-		(fp_line
-			(start -2.05 1.7)
-			(end -2.05 -1.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "be5d1e42-2aab-45a6-a4cd-9c0a78425d66")
-		)
-		(fp_line
-			(start 2.05 -1.7)
-			(end 2.05 1.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "34e0199e-810f-4cc0-82fd-d912448418d3")
-		)
-		(fp_line
-			(start 2.05 1.7)
-			(end -2.05 1.7)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "e52ab5f8-53f6-459f-8705-ead2dbaf5930")
-		)
-		(fp_line
-			(start -0.8 -1.45)
-			(end -0.8 1.05)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "316ea04b-4906-4808-be7d-46e5c7c0cac5")
-		)
-		(fp_line
-			(start -0.8 1.05)
-			(end -0.4 1.45)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "51e604f2-c36a-45ec-abf3-628bf3d46bd2")
-		)
-		(fp_line
-			(start -0.4 1.45)
-			(end 0.8 1.45)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "4f0e0212-7316-4a30-bfee-11509d14013c")
-		)
-		(fp_line
-			(start 0.8 -1.45)
-			(end -0.8 -1.45)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "39439705-fa9c-4724-a5fd-da04fe5bcd07")
-		)
-		(fp_line
-			(start 0.8 1.45)
-			(end 0.8 -1.45)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "1655edac-4e4f-4e16-b202-6989132a6a95")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 0 180)
-			(layer "B.Fab")
-			(uuid "ece09b8f-abb5-4b71-9965-4fa599c8d860")
-			(effects
-				(font
-					(size 0.4 0.4)
-					(thickness 0.06)
-				)
-				(justify mirror)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -1.1375 0.95)
-			(size 1.325 0.6)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "SYS")
-			(pinfunction "VIN_1")
-			(pintype "power_in")
-			(uuid "0fc2aa1d-4eff-4d13-89ee-aeb533b168e2")
-		)
-		(pad "2" smd roundrect
-			(at -1.1375 0)
-			(size 1.325 0.6)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "GND")
-			(pinfunction "GND_2")
-			(pintype "power_in")
-			(uuid "52318900-3bb8-4a7f-aaa7-bbc92bc55ec9")
-		)
-		(pad "3" smd roundrect
-			(at -1.1375 -0.95)
-			(size 1.325 0.6)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "/Radio, MCU and controls/RGB_PWR_EN")
-			(pinfunction "ON_3")
-			(pintype "input")
-			(uuid "95dffeb3-b583-4683-8c4e-70230b19143d")
-		)
-		(pad "4" smd roundrect
-			(at 1.1375 -0.95)
-			(size 1.325 0.6)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "unconnected-(U92-CT-Pad4)")
-			(pinfunction "CT_4")
-			(pintype "passive+no_connect")
-			(uuid "3030a346-3a77-4bad-ac50-fb629eaf2e6e")
-		)
-		(pad "5" smd roundrect
-			(at 1.1375 0)
-			(size 1.325 0.6)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "/Radio, MCU and controls/RGB_VLED")
-			(pinfunction "QOD_5")
-			(pintype "passive")
-			(uuid "8338a0de-0fbf-4622-908e-0406a372eed2")
-		)
-		(pad "6" smd roundrect
-			(at 1.1375 0.95)
-			(size 1.325 0.6)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "/Radio, MCU and controls/RGB_VLED")
-			(pinfunction "VOUT_6")
-			(pintype "power_out")
-			(uuid "154c74a2-a190-4a03-85bb-afe205ee5a25")
-		)
-		(embedded_fonts no)
-		(model "${KICAD6_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29776,6 +29766,24 @@
 		(uuid "01270af5-2368-43f6-9f3e-91e2850c23d7")
 	)
 	(via
+		(at 125 107)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
+		(uuid "046b01db-4dc0-48ea-ab0d-ca08e2db7b12")
+	)
+	(via
 		(at 82.1 100.8)
 		(size 0.45)
 		(drill 0.2)
@@ -30496,6 +30504,24 @@
 		(uuid "7ae93770-cd84-47e6-a9ff-973c3d4c2870")
 	)
 	(via
+		(at 123 107)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
+		(uuid "7b8a417f-3cfa-4fa1-a77e-9964f1fc438f")
+	)
+	(via
 		(at 82.074 106.131)
 		(size 0.45)
 		(drill 0.2)
@@ -30638,6 +30664,24 @@
 		(filling no)
 		(net "GND")
 		(uuid "8644881e-f4b9-464b-9af7-0f14dbe9008e")
+	)
+	(via
+		(at 125 109)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "GND")
+		(uuid "8f290856-3154-4f95-9742-65495d09d9c0")
 	)
 	(via
 		(at 84.566 101.664)
@@ -31876,24 +31920,6 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "f8e1253c-b9bb-484d-ac10-40298d4b6646")
-	)
-	(via
-		(at 123 107)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "/Radio, MCU and controls/RGB_PWR_EN")
-		(uuid "7b8a417f-3cfa-4fa1-a77e-9964f1fc438f")
 	)
 	(segment
 		(start 84.3693 102.8557)
@@ -38064,42 +38090,6 @@
 		(layer "In2.Cu")
 		(net "SYS")
 		(uuid "e5b01886-260f-49df-8b63-43e027d2a469")
-	)
-	(via
-		(at 125 107)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "unconnected-(U92-CT-Pad4)")
-		(uuid "046b01db-4dc0-48ea-ab0d-ca08e2db7b12")
-	)
-	(via
-		(at 125 109)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "/Radio, MCU and controls/RGB_VLED")
-		(uuid "8f290856-3154-4f95-9742-65495d09d9c0")
 	)
 	(segment
 		(start 85.1 108.9)
