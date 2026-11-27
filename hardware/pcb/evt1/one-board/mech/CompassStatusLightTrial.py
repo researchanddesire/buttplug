@@ -1,6 +1,7 @@
 """Compass status-light placement trial in the device frame, with Z up and -Y outward.
 
-Run with FreeCAD's offscreen GUI. COMPASS_LIGHT_WORK points at a scratch folder
+Use FreeCADCmd with COMPASS_LIGHT_MODE=prepare, then the offscreen GUI with
+COMPASS_LIGHT_MODE=build. COMPASS_LIGHT_WORK points at a scratch folder
 containing drawing.pdf (Bivar rev F), populated-board.step, board.sha256,
 board-export.log and positions.csv. Generate the board inputs with Backplane's
 KiCad CLI using pcb export step --subst-models --no-dnp and pcb export pos
@@ -351,7 +352,8 @@ def add_shape(doc, group, name, label, shape, color):
     obj = doc.addObject("Part::Feature", name)
     group.addObject(obj)
     obj.Label, obj.Shape = label, checked(shape, label)
-    obj.ViewObject.ShapeColor = COLORS[color]
+    obj.addProperty("App::PropertyString", "TrialMaterial", "Section")
+    obj.TrialMaterial = color
     return obj
 
 
@@ -365,9 +367,7 @@ def profile(shape):
     }
 
 
-def build():
-    import ImportGui
-
+def prepare():
     sources, hashes, docs = read_inputs()
     flush = docs["flush"]
     original = read_shape(flush, "Cover")
@@ -418,32 +418,25 @@ def build():
     for name, label, shape, color in entries:
         add_shape(doc, full, name, label, shape, color)
 
-    # Start at the LED axis and keep the +X half. Preserve a local view of
-    # the key to show where it sits relative to the unobstructed mark.
-    window = box(CENTER_X, 25.3, -34, -19.75, -4.5, 13.5)
+    # Keep the -X half so the cut faces the standard STEP viewer. Crop
+    # a separate window around the seated cable and key in place.
+    window = box(8.5, CENTER_X, -34, -19.75, -1.5, 13.5)
+    cable_window = box(19.5, 25.3, -34, -22.0, -4.5, 13.5)
     section_parts = []
     for name, label, shape, color in [("StockPipe", stock.Label, pipe, "pipe"), *entries]:
-        clip = shape.common(window)
+        clip = shape.common(cable_window if name.startswith("Seated") else window)
         if clip.Solids:
             section_parts.append(add_shape(doc, sect, name + "Section", label, clip, color))
     assert len(section_parts) == len(entries) + 1
-    full.Visibility = False
-
     doc.recompute()
-    view = Gui.activeDocument().activeView()
-    view.setCameraOrientation(App.Rotation(V(0, -1, 0), V(0, 0, 1), V(-1, -0.42, 0.27), "ZXY").Q)
-    view.fitAll()
-    staged_native = WORK / NATIVE.name
-    staged_step = WORK / STEP.name
-    doc.saveAs(str(staged_native))
-    ImportGui.export(section_parts, str(staged_step))
-    assert staged_native.stat().st_size > 1000 and staged_step.stat().st_size > 1000
+    App.ParamGet("User parameter:BaseApp/Preferences/Document").SetInt("CountBackupFiles", 0)
+    doc.saveAs(str(WORK / "prepared.FCStd"))
     assert {key: digest(path) for key, path in sources.items()} == hashes, "input changed during build"
 
     report = {
         "scope": "Mechanical placement trial only; no PCB release. Nominal rigid-body geometry.",
         "coordinate_frame": {"pcb_FCu_xy_mm": PCB_CENTER, "device_xz_mm": [CENTER_X, CENTER_Z],
-                             "lens_faces": "-Y", "section_keeps": "+X from the optical axis"},
+                             "lens_faces": "-Y", "section_keeps": "-X from the optical axis"},
         "source_sha256": hashes,
         "manufacturer": {
             "part": "Bivar PLPC2-100", "drawing": DRAWING_URL, "revision": "F", "family": FAMILY_URL,
@@ -491,6 +484,28 @@ def build():
         ],
     }
     (WORK / FIT.name).write_text(json.dumps(report, indent=2) + "\n")
+
+
+
+def build():
+    import ImportGui
+
+    report = json.loads((WORK / FIT.name).read_text())
+    assert report["source_sha256"] == {key: digest(path) for key, path in source_paths().items()}
+    doc = App.openDocument(str(WORK / "prepared.FCStd"))
+    for obj in [*doc.Complete.Group, *doc.OpticalSection.Group]:
+        obj.ViewObject.ShapeColor = COLORS[obj.TrialMaterial]
+    doc.Complete.Visibility = False
+    doc.OpticalSection.Visibility = True
+    doc.recompute()
+    view = Gui.activeDocument().activeView()
+    view.setCameraOrientation(App.Rotation(V(0, 1, 0), V(0, 0, 1), V(1, -0.25, 0.15), "ZXY").Q)
+    view.fitAll()
+    staged_native = WORK / NATIVE.name
+    staged_step = WORK / STEP.name
+    doc.saveAs(str(staged_native))
+    ImportGui.export(doc.OpticalSection.Group, str(staged_step))
+    assert staged_native.stat().st_size > 1000 and staged_step.stat().st_size > 1000
     staged_native.replace(NATIVE)
     staged_step.replace(STEP)
 
@@ -526,7 +541,7 @@ def verify():
 
 mode = os.environ.get("COMPASS_LIGHT_MODE", "build")
 try:
-    {"build": build, "verify": verify}[mode]()
+    {"prepare": prepare, "build": build, "verify": verify}[mode]()
     (WORK / (mode + ".log")).write_text("Completed successfully.\n")
 except Exception:
     (WORK / (mode + ".log")).write_text(traceback.format_exc())
