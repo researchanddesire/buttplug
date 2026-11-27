@@ -164,6 +164,315 @@
 			(outputdirectory "")
 		)
 	)
+	(footprint "EVT1:SOT-353_SC-70-5"
+		(layer "F.Cu")
+		(uuid "0359f2a3-f502-4fda-bfa0-78bac605b74d")
+		(transform
+			(translate 4.495 1.425)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "SOT-353, SC-70-5")
+		(tags "SOT-353 SC-70-5")
+		(property "Reference" "U91"
+			(at 0 -2 0)
+			(layer "F.SilkS")
+			(uuid "08bf5226-bfd9-4105-9de1-a4b71842a90b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SN74AUP1G04DCKR"
+			(at 0 2 180)
+			(layer "F.Fab")
+			(uuid "baa3be98-e85a-4885-a3b8-0f217b626225")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74aup1g04.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2e5de04-5f55-4e91-8683-ff295431937b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Low-power single inverter"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3665db9-beaf-48ba-aaac-95ab420db8d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74AUP1G04DCKR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf887f54-805f-491a-bfb7-5f99ba1f1e94")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a94c8a3-e717-4e90-a5ff-42d3588897cf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C132032"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53a61dd0-4a78-47c3-bfbe-f81888659720")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DesignStatus" "CANDIDATE — NOT RELEASED"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d87d8440-1ea8-4394-80be-c8472f26925a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ab833f6-a6b8-44c2-8eed-390b2829fe4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/61bca714-5e5e-4940-8ad7-b61e5c6f99ea")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "5" "1" "3" "4")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.7 1.16)
+			(end 0.7 1.16)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1dda8376-807a-4848-a05a-2b4a5d7c3eaf")
+		)
+		(fp_line
+			(start 0.7 -1.16)
+			(end -1.2 -1.16)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ceee55c8-1ac3-4f8b-b9bf-8f5a3010cb74")
+		)
+		(fp_line
+			(start -1.6 -1.4)
+			(end -1.6 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "baeaa536-4207-4a8a-b108-ebd34efb11ed")
+		)
+		(fp_line
+			(start -1.6 -1.4)
+			(end 1.6 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "db4e1e9b-fda4-42e9-b184-21e89a51f97d")
+		)
+		(fp_line
+			(start -1.6 1.4)
+			(end 1.6 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0dca7e9c-2d62-4927-a15d-8dbf4dda2d11")
+		)
+		(fp_line
+			(start 1.6 1.4)
+			(end 1.6 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "2cb5ace6-3c80-44d8-b920-b42f59fbe82c")
+		)
+		(fp_line
+			(start -0.675 -0.6)
+			(end -0.675 1.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "576edeaf-70fb-4e23-a505-84d69b2d0531")
+		)
+		(fp_line
+			(start -0.175 -1.1)
+			(end -0.675 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "eedb417e-e02e-435c-9b69-1e0b99a03db2")
+		)
+		(fp_line
+			(start 0.675 -1.1)
+			(end -0.175 -1.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "11585f63-5a23-4802-9e8b-98445401c607")
+		)
+		(fp_line
+			(start 0.675 -1.1)
+			(end 0.675 1.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0dfe7375-1439-4220-8d94-e2d9ceebba7e")
+		)
+		(fp_line
+			(start 0.675 1.1)
+			(end -0.675 1.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "87522be2-94cc-45ec-8165-c5195d18e8d5")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "fe9df88c-ec21-49fd-9051-39608c930add")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.075)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.95 -0.65)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(U91-NC-Pad1)")
+			(pinfunction "NC_1")
+			(pintype "no_connect")
+			(uuid "90ef5942-848d-49fc-97ce-cf0d4dfae980")
+		)
+		(pad "2" smd rect
+			(at -0.95 0)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "STRAP8")
+			(pinfunction "A_2")
+			(pintype "input")
+			(uuid "764861a6-9ea9-47e1-a842-a78c62960649")
+		)
+		(pad "3" smd rect
+			(at -0.95 0.65)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "GND")
+			(pinfunction "GND_3")
+			(pintype "power_in")
+			(uuid "be00d2a5-abc9-4cbf-83ce-81b92943bb5f")
+		)
+		(pad "4" smd rect
+			(at 0.95 0.65)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/Radio, MCU and controls/RGB_PWR_EN")
+			(pinfunction "Y_4")
+			(pintype "output")
+			(uuid "f5cf5e70-750f-4217-91df-4caf0db353bb")
+		)
+		(pad "5" smd rect
+			(at 0.95 -0.65)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "3V3")
+			(pinfunction "VCC_5")
+			(pintype "power_in")
+			(uuid "404131cb-a8ec-435d-b189-6cbc86c3c7b1")
+		)
+		(embedded_fonts no)
+		(model "${KISYS3DMOD}/Package_TO_SOT_SMD.3dshapes/SOT-353_SC-70-5.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "PrototypeR0:Vishay_TNPW0603_IEC_Reflow"
 		(layer "F.Cu")
 		(uuid "0adeca67-bed2-4ce8-84ab-f1a9103250d9")
@@ -285,6 +594,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/b30f105a-3bb5-5a36-8740-0f8d14d1fab5")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -315,6 +632,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "TEMP_COLD_IN")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "e013b031-e0d0-40b9-a176-f86c13eea8d1")
 		)
 		(pad "2" smd roundrect
@@ -323,6 +642,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "050e0a88-88f6-4d31-a07e-001f0f5c1159")
 		)
 		(embedded_fonts no)
@@ -434,6 +755,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/293e4986-1ebb-5948-a6e7-f7551866b922")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -553,6 +882,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_EXC_HALF")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "22f87887-4503-42d0-a598-d22566309dce")
 		)
 		(pad "2" smd roundrect
@@ -561,6 +892,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "57bd58ec-9bda-4c51-bc85-f3867dcb87c3")
 		)
 		(embedded_fonts no)
@@ -672,6 +1005,14 @@
 			)
 		)
 		(path "/aa2dff6b-6434-5b81-accb-d1008f16e662/e3c77299-a3d2-593c-8b7b-3ee9aa2bcc2b")
+		(sheetname "/Hard reset and ROM recovery/")
+		(sheetfile "sheets/07-recovery.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "5" "6" "1" "4" "2")
+			)
+		)
 		(solder_mask_margin -0.05)
 		(solder_paste_margin -0.05)
 		(attr smd)
@@ -783,6 +1124,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.3333333333)
 			(net "MCU_EN")
+			(pinfunction "RST_N_1")
+			(pintype "open_collector")
 			(uuid "641533eb-cd8a-4ec4-9bb7-bf1b68229e16")
 		)
 		(pad "2" smd roundrect
@@ -791,6 +1134,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.3333333333)
 			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
 			(uuid "8dc368ab-7018-4e82-8e5d-44d3e66fa3b7")
 		)
 		(pad "3" smd roundrect
@@ -799,6 +1144,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.3333333333)
 			(net "POWER_SWITCH_N")
+			(pinfunction "PB1_N_3")
+			(pintype "input")
 			(uuid "832dfa9c-dd0c-416f-b800-31bc944fa3a8")
 		)
 		(pad "4" smd roundrect
@@ -807,6 +1154,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.3333333333)
 			(net "3V3")
+			(pinfunction "VCC_4")
+			(pintype "power_in")
 			(uuid "5226ccf8-2c99-4979-9027-b00e9d176902")
 		)
 		(pad "5" smd roundrect
@@ -815,6 +1164,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.3333333333)
 			(net "GND")
+			(pinfunction "TS_7S5_LOW_5")
+			(pintype "input")
 			(uuid "bc6482d6-17d8-450f-9f5a-995b1840c3ec")
 		)
 		(pad "6" smd roundrect
@@ -823,6 +1174,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.3333333333)
 			(net "GND")
+			(pinfunction "TST_6")
+			(pintype "input")
 			(uuid "76fbdd4b-12ea-4fe9-9e5e-7cd63dc6b69b")
 		)
 		(embedded_fonts no)
@@ -934,6 +1287,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/8414a7fc-8de0-5b42-b391-b7c9520fc30f")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1053,6 +1414,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "MOTOR_PWM")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "fb43003d-9085-4e6f-985e-22f26fe902a8")
 		)
 		(pad "2" smd roundrect
@@ -1061,6 +1424,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "0f8dbf1b-c1c5-4223-9e56-cee8cfd63c0f")
 		)
 		(embedded_fonts no)
@@ -1172,6 +1537,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/6ed956d9-0a2d-53a5-93fe-005266cc15f1")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1291,6 +1664,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_NTC")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "829edb32-76a7-4252-935a-0e8ba13e8328")
 		)
 		(pad "2" smd roundrect
@@ -1299,6 +1674,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "577fbb1d-483a-4358-8904-86a8b2f5bad4")
 		)
 		(embedded_fonts no)
@@ -1436,6 +1813,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/60c17179-0f38-5488-8be8-97c4e82e6e42")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1555,6 +1940,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHG_ILIM")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "99e11360-b23e-4556-a740-3ac0d9c0b6d2")
 		)
 		(pad "2" smd roundrect
@@ -1563,6 +1950,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "a6f78c4b-cd85-4eca-ada4-8d30d1404e80")
 		)
 		(embedded_fonts no)
@@ -1699,6 +2088,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/8b7b839e-cb4f-58bb-86a8-7733eea10c3f")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -1728,6 +2125,8 @@
 			(size 1.4 1.65)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(R43-Pad1)")
+			(pinfunction "1_1")
+			(pintype "passive+no_connect")
 			(uuid "52979f6a-cb83-42c9-ac30-8b0a6351b927")
 		)
 		(pad "2" smd rect
@@ -1735,6 +2134,8 @@
 			(size 1.4 1.65)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "TEMP_HOT_IN")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "2980a63d-b2ed-48c0-b052-b79fe37851e0")
 		)
 		(embedded_fonts no)
@@ -1846,6 +2247,14 @@
 			)
 		)
 		(path "/c05e54d6-7ee3-50ad-87d1-db8f3f2a757c/66f2d06c-df4c-5b7b-bef6-fd40f93ea81d")
+		(sheetname "/USB and contact protection/")
+		(sheetfile "sheets/06-contact-protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1945,6 +2354,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.2)
 			(net "DOCK_5V")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "81383207-f3c5-4a9c-88d8-f93bae6ce08f")
 		)
 		(pad "2" smd roundrect
@@ -1953,6 +2364,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.2)
 			(net "DOCK_FUSED")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "dee2a289-7963-4b58-a5da-9431707735f9")
 		)
 		(embedded_fonts no)
@@ -2063,6 +2476,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/b5997e96-f057-57af-8c5e-71fa1d45fac0")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -2093,6 +2514,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "8b6c09db-1ef4-4c25-b03b-50e28874028f")
 		)
 		(pad "2" smd roundrect
@@ -2101,6 +2524,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "MODE_N")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "abce6045-d952-4480-bb5c-5e4cc0a0be7a")
 		)
 		(embedded_fonts no)
@@ -2238,6 +2663,14 @@
 			)
 		)
 		(path "/c05e54d6-7ee3-50ad-87d1-db8f3f2a757c/2a016de0-c970-5a77-9789-f8b1109cb616")
+		(sheetname "/USB and contact protection/")
+		(sheetfile "sheets/06-contact-protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2337,6 +2770,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DM_CONTACT")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "78d7c5d5-f7f9-457f-a88d-e67964502cad")
 		)
 		(pad "2" smd roundrect
@@ -2345,6 +2780,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DM")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "1e6605b3-5d70-4cf7-8ff1-e2cf9d888b4f")
 		)
 		(embedded_fonts no)
@@ -2456,6 +2893,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/82b8742b-fba9-550e-b684-cb5f103888af")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2575,6 +3020,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "93a2b5dd-6659-441a-83e0-a5e9ae79f7e6")
 		)
 		(pad "2" smd roundrect
@@ -2583,6 +3030,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(zone_connect 0)
 			(uuid "f9010880-754c-415c-b159-6b6aad18cda6")
 		)
@@ -2694,6 +3143,14 @@
 			)
 		)
 		(path "/0a6bdc28-b053-5ca4-8553-b57027137482/a455538e-135e-5ba7-851b-7a4206e0927b")
+		(sheetname "/Four fixed targets/")
+		(sheetfile "sheets/09-fixed-targets.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -2736,6 +3193,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "TARGET_1")
+			(pintype "passive")
 			(uuid "c43378fd-923c-4c77-bdff-1096f7668f71")
 		)
 		(embedded_fonts no)
@@ -2847,6 +3306,14 @@
 			)
 		)
 		(path "/aa2dff6b-6434-5b81-accb-d1008f16e662/f6e19522-8572-5978-a5eb-6410251dde26")
+		(sheetname "/Hard reset and ROM recovery/")
+		(sheetfile "sheets/07-recovery.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3006,6 +3473,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "POWER_SWITCH_N")
+			(pinfunction "2_1")
+			(pintype "passive")
 			(uuid "ace173d4-edef-42b0-a2a2-4782a0f39432")
 		)
 		(pad "2" smd roundrect
@@ -3014,6 +3483,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "POWER_N")
+			(pinfunction "1_2")
+			(pintype "passive")
 			(uuid "56d4d6f7-fe97-4e21-8ef8-1ad6da109ba3")
 		)
 		(embedded_fonts no)
@@ -3211,6 +3682,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/e0fa58fc-5072-5fbf-96ce-230c464bbe2a")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -3241,6 +3720,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "MOTOR_3V7")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "9dee0047-6fbe-4491-97e6-a9cb518e185f")
 		)
 		(pad "2" smd roundrect
@@ -3249,6 +3730,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "0a99184c-b490-4515-8e83-c13fee277aeb")
 		)
 		(embedded_fonts no)
@@ -3359,6 +3842,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/caa392b1-7175-57fe-bac1-f21bd85c6148")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -3389,6 +3880,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "MOTOR_3V7")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "3640f803-a4eb-4751-bd00-83bb57b82418")
 		)
 		(pad "2" smd roundrect
@@ -3397,6 +3890,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "d5bb3035-36c0-478c-931e-8816ded97a8d")
 		)
 		(embedded_fonts no)
@@ -3508,6 +4003,14 @@
 			)
 		)
 		(path "/c05e54d6-7ee3-50ad-87d1-db8f3f2a757c/f2e45992-2216-5549-80f6-03e9eb50f816")
+		(sheetname "/USB and contact protection/")
+		(sheetfile "sheets/06-contact-protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "6" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3617,6 +4120,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DM_CONTACT")
+			(pinfunction "IO1_IN_1")
+			(pintype "passive")
 			(uuid "632008f0-3cf3-4656-a269-ed87a139ce16")
 		)
 		(pad "2" smd roundrect
@@ -3625,6 +4130,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
 			(uuid "10efd294-38f3-4e5b-bc92-d867f88216fb")
 		)
 		(pad "3" smd roundrect
@@ -3633,6 +4140,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DP_CONTACT")
+			(pinfunction "IO2_IN_3")
+			(pintype "passive")
 			(uuid "6a67a510-1701-4533-b158-6d915d3695e0")
 		)
 		(pad "4" smd roundrect
@@ -3641,6 +4150,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DP_CONTACT")
+			(pinfunction "IO2_OUT_4")
+			(pintype "passive")
 			(uuid "3e9124a0-d604-4fcd-9b2b-36200be3d1ac")
 		)
 		(pad "5" smd roundrect
@@ -3649,6 +4160,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "DOCK_5V")
+			(pinfunction "VBUS_5")
+			(pintype "passive")
 			(uuid "b3dafbcd-be7d-434e-aa73-9b402e9f5f26")
 		)
 		(pad "6" smd roundrect
@@ -3657,6 +4170,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DM_CONTACT")
+			(pinfunction "IO1_OUT_6")
+			(pintype "passive")
 			(uuid "e5de5b13-5d58-4fe5-9298-a373e4ac38d6")
 		)
 		(embedded_fonts no)
@@ -3768,7 +4283,15 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/aae94d4b-a9b9-5996-b33a-5b15857d7a0e")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.4 0.3)
@@ -3899,6 +4422,8 @@
 			(size 1 0.5)
 			(layers "F.Cu" "F.Mask")
 			(net "CHARGE_TEMP_OK")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(zone_connect 2)
 			(thermal_bridge_angle 45)
 			(options
@@ -3933,6 +4458,8 @@
 			(size 1 0.5)
 			(layers "F.Cu" "F.Mask")
 			(net "CHARGE_PERMIT")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(zone_connect 2)
 			(thermal_bridge_angle 45)
 			(options
@@ -4072,7 +4599,15 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/e4700383-66f2-5b13-936d-72e1ffcaf5c0")
-		(attr smd exclude_from_pos_files exclude_from_bom)
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.55 -0.9)
@@ -4102,6 +4637,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "c4ddf3aa-8d35-4e73-ab8d-ddb1f75836d1")
 		)
 		(pad "2" smd roundrect
@@ -4110,6 +4647,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "0b990971-4d51-4e60-821f-064df8751fea")
 		)
 		(embedded_fonts no)
@@ -4220,6 +4759,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/82df1f1c-99e2-53b5-80b6-57eecdfd21bc")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -4250,6 +4797,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "3ebac2fc-1c4d-4519-8a51-df36126241d3")
 		)
 		(pad "2" smd roundrect
@@ -4258,6 +4807,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "STRAP8")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "8129d736-56cf-4180-b58a-39195166e4ba")
 		)
 		(embedded_fonts no)
@@ -4368,6 +4919,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/bf59e295-5729-5738-8685-9dc57775e7ba")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -4398,6 +4957,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "9db3e19d-5126-4484-a1dc-0e848337d72d")
 		)
 		(pad "2" smd roundrect
@@ -4406,10 +4967,356 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "67551173-fdc9-422d-b911-a9c016188e39")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../single-flange-routing/Selected.3dshapes/C_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:SOT-23-6"
+		(layer "F.Cu")
+		(uuid "42e28abf-7584-4f34-83ff-e7546c50cb4e")
+		(transform
+			(translate 9.195 7.695)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "SOT, 6 Pin (https://www.jedec.org/sites/default/files/docs/Mo-178c.PDF variant AB), generated with kicad-footprint-generator ipc_gullwing_generator.py")
+		(tags "SOT TO_SOT_SMD")
+		(property "Reference" "U92"
+			(at 0 -2.4 0)
+			(layer "F.SilkS")
+			(uuid "1d873b84-a189-4c5d-a54c-3ac5324cc749")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "TPS22917DBVR"
+			(at 0 2.4 0)
+			(layer "F.Fab")
+			(uuid "3a9524e0-42d5-451d-9c28-2e727d31f4d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22917.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63d01dc5-98c5-4e8c-ae0a-321bfd84fef9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Load switch with configurable output discharge"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0faeb31-13b9-4273-93ad-56c7a72c2a82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPS22917DBVR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e2bb07d-764a-476f-ad39-75e6341dc487")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7824ea2-aded-45ea-9c7f-5e555d84653a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C2681320"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "535299d0-0c1d-4f2e-a6fc-9e7483bf87bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DesignStatus" "CANDIDATE — NOT RELEASED"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7eebabc3-3066-454e-9704-a079af22a043")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "182f6322-b16a-49de-82c1-f2b6f85fc18f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/eb384ab8-74d4-4d9a-a427-5bdf2c493d9d")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2" "6" "5" "4")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start 0 -1.56)
+			(end -1.8 -1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0ad5d12d-1240-46a0-a252-357682da13f3")
+		)
+		(fp_line
+			(start 0 -1.56)
+			(end 0.8 -1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "973fb056-cac5-49ae-8853-79b812161336")
+		)
+		(fp_line
+			(start 0 1.56)
+			(end -0.8 1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c804049b-cf4c-4e09-b462-c9a925c5b916")
+		)
+		(fp_line
+			(start 0 1.56)
+			(end 0.8 1.56)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "18eb5847-04ca-48bb-adc7-8f52234fcd60")
+		)
+		(fp_line
+			(start -2.05 -1.7)
+			(end -2.05 1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "be5d1e42-2aab-45a6-a4cd-9c0a78425d66")
+		)
+		(fp_line
+			(start -2.05 1.7)
+			(end 2.05 1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8ba9e6d5-cbe0-4ff6-bfc2-79b0b9a1a6ad")
+		)
+		(fp_line
+			(start 2.05 -1.7)
+			(end -2.05 -1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e52ab5f8-53f6-459f-8705-ead2dbaf5930")
+		)
+		(fp_line
+			(start 2.05 1.7)
+			(end 2.05 -1.7)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "34e0199e-810f-4cc0-82fd-d912448418d3")
+		)
+		(fp_line
+			(start -0.8 -1.05)
+			(end -0.4 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "51e604f2-c36a-45ec-abf3-628bf3d46bd2")
+		)
+		(fp_line
+			(start -0.8 1.45)
+			(end -0.8 -1.05)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "316ea04b-4906-4808-be7d-46e5c7c0cac5")
+		)
+		(fp_line
+			(start -0.4 -1.45)
+			(end 0.8 -1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4f0e0212-7316-4a30-bfee-11509d14013c")
+		)
+		(fp_line
+			(start 0.8 -1.45)
+			(end 0.8 1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1655edac-4e4f-4e16-b202-6989132a6a95")
+		)
+		(fp_line
+			(start 0.8 1.45)
+			(end -0.8 1.45)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "39439705-fa9c-4724-a5fd-da04fe5bcd07")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ece09b8f-abb5-4b71-9965-4fa599c8d860")
+			(effects
+				(font
+					(size 0.4 0.4)
+					(thickness 0.06)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.1375 -0.95)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "SYS")
+			(pinfunction "VIN_1")
+			(pintype "power_in")
+			(uuid "0fc2aa1d-4eff-4d13-89ee-aeb533b168e2")
+		)
+		(pad "2" smd roundrect
+			(at -1.1375 0)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
+			(uuid "52318900-3bb8-4a7f-aaa7-bbc92bc55ec9")
+		)
+		(pad "3" smd roundrect
+			(at -1.1375 0.95)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_PWR_EN")
+			(pinfunction "ON_3")
+			(pintype "input")
+			(uuid "95dffeb3-b583-4683-8c4e-70230b19143d")
+		)
+		(pad "4" smd roundrect
+			(at 1.1375 0.95)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "unconnected-(U92-CT-Pad4)")
+			(pinfunction "CT_4")
+			(pintype "passive+no_connect")
+			(uuid "3030a346-3a77-4bad-ac50-fb629eaf2e6e")
+		)
+		(pad "5" smd roundrect
+			(at 1.1375 0)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_VLED")
+			(pinfunction "QOD_5")
+			(pintype "passive")
+			(uuid "8338a0de-0fbf-4622-908e-0406a372eed2")
+		)
+		(pad "6" smd roundrect
+			(at 1.1375 -0.95)
+			(size 1.325 0.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_VLED")
+			(pinfunction "VOUT_6")
+			(pintype "power_out")
+			(uuid "154c74a2-a190-4a03-85bb-afe205ee5a25")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4517,6 +5424,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/11be07d5-58b3-5c0e-a26e-9d04887d922a")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4636,6 +5551,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_EXC_HALF")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "1067fd47-998f-4b42-9716-c275572e8182")
 		)
 		(pad "2" smd roundrect
@@ -4644,6 +5561,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(zone_connect 0)
 			(uuid "c4a8fc97-6e53-4568-99e4-930caa1c3793")
 		)
@@ -4756,6 +5675,14 @@
 			)
 		)
 		(path "/aa2dff6b-6434-5b81-accb-d1008f16e662/317675d3-7a0d-54f3-9ac7-bfa6fbffe679")
+		(sheetname "/Hard reset and ROM recovery/")
+		(sheetfile "sheets/07-recovery.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4855,6 +5782,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "62528c3d-1d44-42bf-a7f7-6d2c1f7b1479")
 		)
 		(pad "2" smd roundrect
@@ -4863,10 +5792,260 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "4a954928-a362-41e1-9692-28c532c1c7f0")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../single-flange-routing/Selected.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:C_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "479fc763-2e7a-4e41-9e08-6815c7fa8702")
+		(transform
+			(translate 0.935 4.425)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor")
+		(property "Reference" "C93"
+			(at 0 -1.16 0)
+			(layer "F.SilkS")
+			(uuid "5c48df5e-f678-478f-a2bf-941c7988bb03")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 0 1.16 0)
+			(layer "F.Fab")
+			(uuid "11336cd6-3069-4107-94a5-774cc0703886")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07d7a064-0c45-4085-bea3-287198f3fed4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5dead9e9-53ad-405f-9d75-fe3cad34f5ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37fa994f-c3d0-4aa4-bad0-adeeeb4780f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d44dd9c-fac0-4813-b5e9-067c4b84e0f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2bacb2f6-8321-453f-ad84-7d020b96a78e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/b729d16e-31b9-42fa-a6d0-dddba08ba5b4")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "251b0696-10fd-4453-87e9-2a841fc3c5de")
+		)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "237e78d1-16ef-4274-b3bc-ca209a85623d")
+		)
+		(fp_line
+			(start -0.91 -0.46)
+			(end 0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "00f892ce-3c1d-4fda-aa78-c017ace4fab0")
+		)
+		(fp_line
+			(start -0.91 0.46)
+			(end -0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "71a59353-0db7-4136-8312-1508fe24e834")
+		)
+		(fp_line
+			(start 0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6948aa83-13b0-4ed9-8806-78485c7dcb22")
+		)
+		(fp_line
+			(start 0.91 0.46)
+			(end -0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9f86f090-8cba-484e-b193-ac88fa3845e7")
+		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "98708800-b7d5-4003-9e8b-a2887f7c2547")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3fb05cfc-556e-4821-accf-84aa000f07a7")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cf1456e0-e304-44f7-9902-ecfa1b15903e")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5043ef03-2ef7-4963-94c7-6839378851ed")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "75df7455-cfb6-457d-94db-22d714c37c42")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "3573dd73-9b41-4cae-a099-ba7a5d6ad3da")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "9654cdb1-b019-4b8d-9052-39abff094845")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4974,6 +6153,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/2f542e55-2689-59a0-9fbf-8884b6cc2093")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5093,6 +6280,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_EXC_EN")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "9e23c4c7-b599-4c25-9856-abb47d4bf8d5")
 		)
 		(pad "2" smd roundrect
@@ -5101,6 +6290,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_EXC_HALF")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "7d418606-0494-4f23-9bc9-fc0a6ccefd42")
 		)
 		(embedded_fonts no)
@@ -5212,6 +6403,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/9c149955-3c62-5b6e-a7ab-91de92795b36")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5331,6 +6530,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "MOTOR_ARM")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "a3ce98aa-2720-48d6-aa5a-9965d738d3d6")
 		)
 		(pad "2" smd roundrect
@@ -5339,6 +6540,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "369d56d2-d703-4d03-84c7-286ba25c1856")
 		)
 		(embedded_fonts no)
@@ -5450,6 +6653,14 @@
 			)
 		)
 		(path "/b19d363e-cc3a-5fbc-9f58-552ed03cf219/4b1e489f-13bc-5383-a6c7-83fbb7a6626e")
+		(sheetname "/Compass and local decoupling/")
+		(sheetfile "sheets/08-compass.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5549,6 +6760,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "d5416588-b161-4b1a-93cc-193faa1d0177")
 		)
 		(pad "2" smd roundrect
@@ -5557,6 +6770,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "cfedff48-b20f-4040-9ab5-d8883a73e720")
 		)
 		(embedded_fonts no)
@@ -5693,6 +6908,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/8808c81e-0c29-5d4d-8753-be6588fa9f9e")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -5723,6 +6946,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "PACK_P")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "16e28a48-900d-4073-a756-28c68f9d8467")
 		)
 		(pad "2" smd roundrect
@@ -5731,6 +6956,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "2fa0024a-1998-45e4-a58e-583669f20f4a")
 		)
 		(embedded_fonts no)
@@ -5929,6 +7156,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/75beb5e0-119c-5e9b-8d2c-99bfd3ad97f8")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6078,6 +7313,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_GATE")
+			(pinfunction "G_1")
+			(pintype "input")
 			(uuid "8e58fdb9-5c6f-4e8d-bb31-2d54d29c7567")
 		)
 		(pad "2" smd roundrect
@@ -6086,6 +7323,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "S_2")
+			(pintype "passive")
 			(uuid "46c10755-3032-43eb-b285-9f53ba2afbe7")
 		)
 		(pad "3" smd roundrect
@@ -6094,6 +7333,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_CE_N")
+			(pinfunction "D_3")
+			(pintype "passive")
 			(uuid "cc1647ed-2b39-4ce6-a377-b3e07021b87f")
 		)
 		(embedded_fonts no)
@@ -6205,6 +7446,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/124db40c-57f7-5a02-a642-d3df7be57ab5")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "8" "6" "5" "7" "2" "3" "4" "9")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6345,6 +7594,8 @@
 			(size 0.5 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "MOTOR_3V7")
+			(pinfunction "VM_1")
+			(pintype "power_in")
 			(uuid "5471b811-8c64-42a0-8ced-b67ab442e743")
 		)
 		(pad "2" smd rect
@@ -6352,6 +7603,8 @@
 			(size 0.5 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "MOTOR_P")
+			(pinfunction "OUT1_2")
+			(pintype "output")
 			(uuid "fc4a21fe-80e9-409f-9c80-cdfaf03b9752")
 		)
 		(pad "3" smd rect
@@ -6359,6 +7612,8 @@
 			(size 0.5 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "MOTOR_N")
+			(pinfunction "OUT2_3")
+			(pintype "output")
 			(uuid "57aacf0f-6ed3-4d46-b573-5f86e8304698")
 		)
 		(pad "4" smd rect
@@ -6366,6 +7621,8 @@
 			(size 0.5 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "GND_4")
+			(pintype "power_in")
 			(zone_connect 0)
 			(uuid "f55bfc06-5f5b-44aa-8e77-65d4cac5db87")
 		)
@@ -6374,6 +7631,8 @@
 			(size 0.5 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "IN2_EN_5")
+			(pintype "input")
 			(zone_connect 0)
 			(uuid "d93f3824-d81c-44e3-92a9-0a88a83d47a6")
 		)
@@ -6382,6 +7641,8 @@
 			(size 0.5 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "MOTOR_IN1")
+			(pinfunction "IN1_PH_6")
+			(pintype "input")
 			(uuid "45db6a93-9ba4-4630-82e7-6d293e23f5a9")
 		)
 		(pad "7" smd rect
@@ -6389,6 +7650,8 @@
 			(size 0.5 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "MODE_7")
+			(pintype "input")
 			(zone_connect 0)
 			(uuid "5b81ade0-3dfb-4dc3-837b-a3e4c693c663")
 		)
@@ -6397,6 +7660,8 @@
 			(size 0.5 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "3V3")
+			(pinfunction "VCC_8")
+			(pintype "power_in")
 			(uuid "be3a0678-1f73-4a7f-96ec-395f9ca50ada")
 		)
 		(pad "9" smd rect
@@ -6404,6 +7669,8 @@
 			(size 0.9 1.6)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
+			(pinfunction "EP_9")
+			(pintype "passive")
 			(zone_connect 0)
 			(uuid "40a499e9-acb7-4a02-a7e4-ffead8caa9a3")
 		)
@@ -6515,6 +7782,14 @@
 			)
 		)
 		(path "/0a6bdc28-b053-5ca4-8553-b57027137482/55d885a4-7e6b-5874-b6ad-5bc85e0b062e")
+		(sheetname "/Four fixed targets/")
+		(sheetfile "sheets/09-fixed-targets.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -6557,6 +7832,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "DOCK_5V")
+			(pinfunction "TARGET_1")
+			(pintype "passive")
 			(uuid "b9c9e94d-7142-4cfe-ad67-18b9cecdb98f")
 		)
 		(embedded_fonts no)
@@ -6694,6 +7971,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/149a2210-cc5e-57e8-92fa-ae0c880aee38")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6813,6 +8098,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHG_ISET")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "ba21ede9-7c21-4738-b3da-473d20019002")
 		)
 		(pad "2" smd roundrect
@@ -6821,6 +8108,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "136d65da-e098-4bcd-8baa-b95e10c3d2a2")
 		)
 		(embedded_fonts no)
@@ -6958,6 +8247,14 @@
 			)
 		)
 		(path "/b19d363e-cc3a-5fbc-9f58-552ed03cf219/3673b694-5ae6-550e-8997-4904c7356c4f")
+		(sheetname "/Compass and local decoupling/")
+		(sheetfile "sheets/08-compass.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7057,6 +8354,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "a81cfa94-d18f-4b53-b271-1f1c660403dd")
 		)
 		(pad "2" smd roundrect
@@ -7065,6 +8364,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "9c73dda0-0309-4c1e-a957-d766866a5b34")
 		)
 		(embedded_fonts no)
@@ -7201,6 +8502,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/c79ac9b5-e543-5575-be78-b1104662623e")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -7231,6 +8540,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "VBUS_CHG")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "fd668f98-d9e8-4ebe-9cd2-8ba424b126f3")
 		)
 		(pad "2" smd roundrect
@@ -7239,6 +8550,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "8a2f5497-9a9d-4466-a3b2-73196b108163")
 		)
 		(embedded_fonts no)
@@ -7350,6 +8663,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/9b3cb04a-7a19-53c2-95a9-4a6b622bca6a")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7469,6 +8790,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "MOTOR_3V7")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "ea5fa4fa-fc48-4cb2-827d-15d084f829df")
 		)
 		(pad "2" smd roundrect
@@ -7477,6 +8800,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(zone_connect 0)
 			(uuid "99a36f7c-80d6-407f-97b3-c768e5540172")
 		)
@@ -7588,6 +8913,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/20dac788-1a20-55f2-823a-20bfa2310323")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -7618,6 +8951,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "MOTOR_3V7")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "deb1dc53-dba3-4653-a972-bd3dda7f382e")
 		)
 		(pad "2" smd roundrect
@@ -7626,6 +8961,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(zone_connect 0)
 			(uuid "cb27b409-09ef-465a-b0b9-11bd661ebece")
 		)
@@ -7763,6 +9100,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/1da1fa47-fec5-5ed1-84ed-a653ff9b208c")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -7793,6 +9138,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "60185c3e-287f-4dab-b4a7-f9434d260ab8")
 		)
 		(pad "2" smd roundrect
@@ -7801,6 +9148,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "08bf7a28-cbc0-44ae-82c3-fa6968551c01")
 		)
 		(embedded_fonts no)
@@ -7912,6 +9261,14 @@
 			)
 		)
 		(path "/b19d363e-cc3a-5fbc-9f58-552ed03cf219/ea1183ab-5902-5305-afe3-c4d3595010c0")
+		(sheetname "/Compass and local decoupling/")
+		(sheetfile "sheets/08-compass.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "4" "2" "3" "5" "7" "9" "10" "6" "8" "11" "12")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8020,6 +9377,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "I2C_SCL")
+			(pinfunction "SCL_1")
+			(pintype "input")
 			(uuid "039e742a-cd1e-4909-aca3-e2d7c0961bd9")
 		)
 		(pad "2" smd rect
@@ -8027,6 +9386,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "3V3")
+			(pinfunction "CS_XL_2")
+			(pintype "input")
 			(uuid "e63a33a7-f52b-4b4b-8d50-a7667578f026")
 		)
 		(pad "3" smd rect
@@ -8034,6 +9395,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "3V3")
+			(pinfunction "CS_MAG_3")
+			(pintype "input")
 			(uuid "9b1ee53b-cddb-4e4a-a981-e7604cbf17aa")
 		)
 		(pad "4" smd rect
@@ -8041,6 +9404,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "I2C_SDA")
+			(pinfunction "SDA_4")
+			(pintype "bidirectional")
 			(uuid "da6eb878-aa71-44eb-8fbc-fdaae1876d9b")
 		)
 		(pad "5" smd rect
@@ -8048,6 +9413,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "MAG_C1")
+			(pinfunction "C1_5")
+			(pintype "passive")
 			(uuid "dd53f2eb-afac-4a01-85e4-1e43f86705b3")
 		)
 		(pad "6" smd rect
@@ -8055,6 +9422,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "GND_6")
+			(pintype "power_in")
 			(uuid "e611b013-2c56-43bd-a84e-0e52b5367482")
 		)
 		(pad "7" smd rect
@@ -8062,6 +9431,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U81-INT_MAG-Pad7)")
+			(pinfunction "INT_MAG_7")
+			(pintype "output+no_connect")
 			(uuid "85792b74-61b5-4925-a069-0b73f848cc37")
 		)
 		(pad "8" smd rect
@@ -8069,6 +9440,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "GND_8")
+			(pintype "power_in")
 			(uuid "405c78f7-58fd-484c-bf5d-8f579c07f4b3")
 		)
 		(pad "9" smd rect
@@ -8076,6 +9449,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "3V3")
+			(pinfunction "VDD_9")
+			(pintype "power_in")
 			(uuid "b4d8fcc7-9403-4809-8747-e43cbd086f82")
 		)
 		(pad "10" smd rect
@@ -8083,6 +9458,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "3V3")
+			(pinfunction "VDDIO_10")
+			(pintype "power_in")
 			(uuid "9b663b5d-0cd6-4de6-8d49-d3b63dc71c9f")
 		)
 		(pad "11" smd rect
@@ -8090,6 +9467,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U81-INT2_XL-Pad11)")
+			(pinfunction "INT2_XL_11")
+			(pintype "output+no_connect")
 			(uuid "8d996767-f895-490c-899b-cea3b52037b4")
 		)
 		(pad "12" smd rect
@@ -8097,6 +9476,8 @@
 			(size 0.375 0.35)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "unconnected-(U81-INT1_XL-Pad12)")
+			(pinfunction "INT1_XL_12")
+			(pintype "output+no_connect")
 			(uuid "03309284-0a9d-429f-85b5-32cb305b2db6")
 		)
 		(embedded_fonts no)
@@ -8208,6 +9589,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/6b3b7b27-f870-53ec-ba00-170f63e89792")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8317,6 +9706,8 @@
 			(size 0.9 1.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "MODE_N")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "58695d3a-ca4b-4073-a42b-ec71d34fc577")
 		)
 		(pad "2" smd rect
@@ -8324,6 +9715,8 @@
 			(size 0.9 1.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "af967c6f-74aa-4328-a59a-d2647fa7641a")
 		)
 		(embedded_fonts no)
@@ -8448,6 +9841,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/66160ee1-d6a0-5ab0-af81-8a33030813b0")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8567,6 +9968,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "PACK_NTC")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "27c4df85-1407-40e0-83c5-050068656249")
 		)
 		(pad "2" smd roundrect
@@ -8575,6 +9978,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "PACK_MON_NTC")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "8875a003-1b29-42f2-9c6b-c4f21e8ea65e")
 		)
 		(embedded_fonts no)
@@ -8685,6 +10090,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/e96a7afc-18af-5818-ad41-742543fa0841")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -8715,6 +10128,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "851deef9-2aec-4ea4-8524-df7862841729")
 		)
 		(pad "2" smd roundrect
@@ -8723,6 +10138,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "MCU_EN")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "31dcd9c6-2c32-41b3-978e-0d87f2416efe")
 		)
 		(embedded_fonts no)
@@ -8834,6 +10251,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/10fca963-6a11-5102-a3c5-d1e1f731a9c9")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8943,6 +10368,8 @@
 			(size 0.9 1.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "POWER_SWITCH_N")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "78352f8d-ed55-4445-afc5-c8379776ee69")
 		)
 		(pad "2" smd rect
@@ -8950,6 +10377,8 @@
 			(size 0.9 1.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "c4cc1f07-6570-4ad4-b7cf-4dae71939925")
 		)
 		(embedded_fonts no)
@@ -9060,6 +10489,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/a486063e-72e9-5b41-b2c6-fb1fca2bb3d3")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -9090,6 +10527,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "REG1_AUX")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "9662fc91-19ad-43ec-93af-8fcc5c0517fa")
 		)
 		(pad "2" smd roundrect
@@ -9098,10 +10537,260 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "2f02824c-9d96-495e-ae2b-6e146655cea5")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../single-flange-routing/Selected.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:R_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "8156052f-6be5-4340-acd2-8f5baed18ca8")
+		(transform
+			(translate 8.075 2.485)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "resistor")
+		(property "Reference" "R92"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "57223b93-44dd-46c4-9b5d-8fa715c19f09")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100R"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "f87ec583-ed97-4087-b3ba-003cc43be8ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff2e2b59-7f95-491a-af10-c97bfb34693d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7807a95-3fa1-4bff-a904-459f5721d02d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0402FR-07100RL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "966c8df5-91a3-4728-ba17-dd762dcec8c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00a67579-e2b6-4900-ad52-4934347f637d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "302de310-0baa-4cf7-a199-b70442bc861e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/c605b815-93af-49c9-a262-aa38a7794644")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8dd831c9-8df5-442e-ad1d-950c6db037c7")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "202e56b4-951f-4940-b7ac-e2eb83bcb289")
+		)
+		(fp_line
+			(start -0.93 -0.47)
+			(end 0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6f593078-38cf-408d-b4d5-34084eab2912")
+		)
+		(fp_line
+			(start -0.93 0.47)
+			(end -0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "557aa3ac-4a2a-4d6b-8664-7c586ab99d6d")
+		)
+		(fp_line
+			(start 0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "72fb2016-2b1c-4be7-9719-84fbd95ded64")
+		)
+		(fp_line
+			(start 0.93 0.47)
+			(end -0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9b35f81b-85ab-4289-ad85-b9e37c222514")
+		)
+		(fp_line
+			(start -0.525 -0.27)
+			(end 0.525 -0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ad7667ab-d218-4d28-a0fb-eda619126f05")
+		)
+		(fp_line
+			(start -0.525 0.27)
+			(end -0.525 -0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "eaea5f2b-25bf-4a0a-807b-2d27d599a580")
+		)
+		(fp_line
+			(start 0.525 -0.27)
+			(end 0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "64595885-ef12-4cf5-943f-05051b09f79c")
+		)
+		(fp_line
+			(start 0.525 0.27)
+			(end -0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6a57e096-9270-4216-be63-3e88fb466199")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "c97e11b8-2cb2-4372-a830-ae0e27e1fb1f")
+			(effects
+				(font
+					(size 0.26 0.26)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_DATA_DRV")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "4115682c-35b9-4116-8719-92c5cc01f206")
+		)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_DATA")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "c4c67fa1-192e-4474-bf80-e6f60d47c8ac")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9209,6 +10898,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/3617a50e-1531-5f2e-9be6-484b2e92ad59")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9328,6 +11025,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "5fa7d9fe-424a-43bc-8d0a-c914c1610919")
 		)
 		(pad "2" smd roundrect
@@ -9336,6 +11035,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(zone_connect 0)
 			(uuid "91dc842a-ac01-4e9b-8520-352eafd5620e")
 		)
@@ -9447,6 +11148,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/06077165-7884-5bdd-a26a-e5c64a71dc3d")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -9477,6 +11186,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "VBAT_ADC")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "88c6c4b5-39da-4a2d-8d80-d5fd563a9d3f")
 		)
 		(pad "2" smd roundrect
@@ -9485,10 +11196,508 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "31609acc-d5c2-45d3-a723-77b62aec979f")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../single-flange-routing/Selected.3dshapes/C_0603_1608Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:C_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "8e66993f-fc77-4f78-8b6c-8c7bdd9e4127")
+		(transform
+			(translate 0.935 8.365)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor")
+		(property "Reference" "C95"
+			(at 0 -1.16 0)
+			(layer "F.SilkS")
+			(uuid "43783995-fcbf-4cda-8be5-3b085b7538f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 0 1.16 0)
+			(layer "F.Fab")
+			(uuid "89f8cfd2-c810-42a8-995a-c97028b91ba9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43054c8a-cc1a-40c3-98fe-9211579bba4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf0e87b6-73a2-43fb-b876-f3395b80d38b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67cae82a-4f07-4042-92a7-68ae75dd9354")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "054ce3c8-131d-4f28-acc8-218bd6045da2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10aafed0-9e9a-47d5-8ee0-b0b239ae8a8e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/edd93973-30f8-46a8-9d73-c285fa683eff")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8cd6f39d-c1a3-4838-a760-b9c461c7b93a")
+		)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "27cfaeae-0b32-452c-8882-3fb7bb750703")
+		)
+		(fp_line
+			(start -0.91 -0.46)
+			(end 0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6cd62bd0-fca2-4984-b8b5-4eaef67012d3")
+		)
+		(fp_line
+			(start -0.91 0.46)
+			(end -0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7bfb19f2-903e-4ef6-9ed8-f92beeb1460e")
+		)
+		(fp_line
+			(start 0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f28085b9-632b-4a7f-8117-19ab479ebed8")
+		)
+		(fp_line
+			(start 0.91 0.46)
+			(end -0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1bd0d24e-36c9-418f-9939-312363eae88d")
+		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bc27ebfe-a4c8-43eb-812b-7e7d937c6d26")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "edf52dd8-4a23-400d-9c43-7f7cb829157d")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3bc09ae1-eebb-44be-8692-63b90c2db6d7")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "99be505e-96f5-4232-811d-a04f77dd254b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "c3c8f50b-f3e4-47c2-b663-137e5999f200")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_VLED")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "bd425708-56de-4d1d-8543-5810f1884d3a")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "87285e54-7bb6-43aa-9325-608a1a22ec6e")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:C_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "90baeece-af3f-4ee0-87bc-28d4c12c6176")
+		(transform
+			(translate 0.935 6.395)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor")
+		(property "Reference" "C94"
+			(at 0 -1.16 0)
+			(layer "F.SilkS")
+			(uuid "bb8e61e0-a59b-46f5-b9ae-bfdf077bf38e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 0 1.16 0)
+			(layer "F.Fab")
+			(uuid "f353dbe2-3c7e-45da-8514-55e315c31027")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c475f6f-015c-4301-b339-cb9a5449283c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1290c439-7e8a-4bfe-a59b-7ab0658edd62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90fa65be-e4c9-4d0e-bb0a-cd1c8c2f6300")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b5317d8-18e1-4d51-9b0f-1d8795f04607")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "972d9708-c80e-4a85-94cb-79f72cb09d7b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/96b56241-becb-4ca3-8caf-923a81640c8f")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fde72e5f-3b89-4109-9afe-2e06f6d61bdb")
+		)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7bdb4dc8-fc96-4210-9cb7-8c1a1be7ddec")
+		)
+		(fp_line
+			(start -0.91 -0.46)
+			(end 0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0a2a7c18-01c5-434e-9263-68e31780fa94")
+		)
+		(fp_line
+			(start -0.91 0.46)
+			(end -0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "10586d4d-17d2-4f0e-a05f-3c107b1c8e78")
+		)
+		(fp_line
+			(start 0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "db329f96-3ceb-4848-8cf1-c63a94ffcc19")
+		)
+		(fp_line
+			(start 0.91 0.46)
+			(end -0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "11b6633e-2a29-48cc-8096-c576a2f55b11")
+		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3dab055b-419f-46df-bf2c-481363325c27")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cf594310-3fb9-4f60-9974-4911bafea3fb")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "55491304-1447-4dc3-8193-fef813d8435e")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a751e883-4b49-4035-b1da-168dd9f98713")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "6d15dfcd-0af5-44f7-b9ec-3e7d093f6c29")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_VLED")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "a61b125d-d38f-46a7-9f6a-b8462cd319a0")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "bfaaeaa5-38b9-43ce-bb53-3751f55c1db9")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9609,6 +11818,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/a89e1a59-d917-5b24-903f-5c93a0c86dab")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9728,6 +11945,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "PACK_MON_NTC")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "f908e952-8ce9-4fa0-85f8-2cc50bdc5022")
 		)
 		(pad "2" smd roundrect
@@ -9736,6 +11955,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "a4f04c7e-fac8-4def-ae8c-520df8ba1e03")
 		)
 		(embedded_fonts no)
@@ -9859,7 +12080,15 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/cc178f1a-c66e-50d4-8e39-6ec01b495b68")
-		(attr smd exclude_from_pos_files exclude_from_bom)
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.55 -0.9)
@@ -9889,6 +12118,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "9497b0ea-d97c-4cef-807f-516879226ce4")
 		)
 		(pad "2" smd roundrect
@@ -9897,6 +12128,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "959841e2-3ea0-4240-8fde-c3bb7abd68be")
 		)
 		(embedded_fonts no)
@@ -10007,6 +12240,14 @@
 			)
 		)
 		(path "/0a6bdc28-b053-5ca4-8553-b57027137482/cc85f19f-3161-5c11-8222-925e932afb68")
+		(sheetname "/Four fixed targets/")
+		(sheetfile "sheets/09-fixed-targets.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -10049,6 +12290,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "USB_DP_CONTACT")
+			(pinfunction "TARGET_1")
+			(pintype "passive")
 			(uuid "ccf6b3df-ba79-429c-aca9-b99a6fb422f1")
 		)
 		(embedded_fonts no)
@@ -10160,6 +12403,14 @@
 			)
 		)
 		(path "/c05e54d6-7ee3-50ad-87d1-db8f3f2a757c/3bcfa747-9282-5797-8531-805741f91841")
+		(sheetname "/USB and contact protection/")
+		(sheetfile "sheets/06-contact-protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10329,6 +12580,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "DOCK_FUSED")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "0bbf6acb-363b-42a2-a05e-5e1691bb98d8")
 		)
 		(pad "2" smd roundrect
@@ -10337,10 +12590,330 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "VBUS_CHG")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "5d028743-bab1-492e-b749-d0d2d1c432d0")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../single-flange-routing/Selected.3dshapes/D_SOD-123.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:SOT-363_SC-70-6"
+		(layer "F.Cu")
+		(uuid "99d21657-715c-4ab0-9db6-b3c98ef1178a")
+		(transform
+			(translate 4.495 5.275)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "SOT-363, SC-70-6")
+		(tags "SOT-363 SC-70-6")
+		(property "Reference" "U93"
+			(at 0 -2 0)
+			(layer "F.SilkS")
+			(uuid "f5c1476e-bf1e-4513-a203-467a469adb27")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SN74LVC1T45DCKR"
+			(at 0 2 180)
+			(layer "F.Fab")
+			(uuid "52a4e97b-842c-4254-af1d-1d139d769d49")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1t45.pdf"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b5e6390-9583-4aec-b752-d050d1c88641")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual-supply translating transceiver with partial-power-down isolation"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df4545c4-4457-4164-9b58-0e0163094518")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC1T45DCKR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c49e069d-0e95-4d60-8f62-04754ca5addb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "097f3fc5-07d7-45fe-9716-e24c45a017af")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C9382"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c1068f0-6ec7-411f-b642-aeb309a952d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DesignStatus" "CANDIDATE — NOT RELEASED"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d9fc4716-3f3f-4e1a-9433-283580da33df")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "56b9c97d-2501-4512-bdac-728245fd07f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/a5fc807b-35c2-4e98-9bb2-53783985e966")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "5" "1" "2" "6" "4")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.7 1.16)
+			(end 0.7 1.16)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "492caa10-ca81-4da5-adfb-d16640334d6d")
+		)
+		(fp_line
+			(start 0.7 -1.16)
+			(end -1.2 -1.16)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5860d93b-0f2f-4b45-a504-1f99db59c2c1")
+		)
+		(fp_line
+			(start -1.6 -1.4)
+			(end -1.6 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8d316806-2ad3-421d-8f2c-24c55892f426")
+		)
+		(fp_line
+			(start -1.6 -1.4)
+			(end 1.6 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "dd4351ee-a910-444b-a37c-90744d41a7b9")
+		)
+		(fp_line
+			(start -1.6 1.4)
+			(end 1.6 1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a54187d8-9cf8-4317-9900-20c110050d72")
+		)
+		(fp_line
+			(start 1.6 1.4)
+			(end 1.6 -1.4)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8f784ef8-1d4d-4c34-a354-eead1bfaf376")
+		)
+		(fp_line
+			(start -0.675 -0.6)
+			(end -0.675 1.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "104c94a2-7dc4-4d92-8cd9-0f9d1dfdf452")
+		)
+		(fp_line
+			(start -0.175 -1.1)
+			(end -0.675 -0.6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1d1b4b08-edfe-435b-8d11-6285c08a81f9")
+		)
+		(fp_line
+			(start 0.675 -1.1)
+			(end -0.175 -1.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "df54284f-1c8d-48b1-b68a-62393085c5b7")
+		)
+		(fp_line
+			(start 0.675 -1.1)
+			(end 0.675 1.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1c126bcc-318b-468b-b413-51ecbd66aed9")
+		)
+		(fp_line
+			(start 0.675 1.1)
+			(end -0.675 1.1)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "aac75bec-1305-4b8d-a738-9a0ac1024b98")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "9e945c38-8671-4e62-947b-613b6fde0e17")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.075)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.95 -0.65)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "3V3")
+			(pinfunction "VCCA_1")
+			(pintype "power_in")
+			(uuid "84a389b0-7ac4-446f-975d-cc44f96dac36")
+		)
+		(pad "2" smd rect
+			(at -0.95 0)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
+			(uuid "bba6ed25-bd0d-469a-b22d-f81fb3370890")
+		)
+		(pad "3" smd rect
+			(at -0.95 0.65)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "STRAP2")
+			(pinfunction "A_3")
+			(pintype "bidirectional")
+			(uuid "6bfafa24-569e-413f-b5e9-8f4553f8cc95")
+		)
+		(pad "4" smd rect
+			(at 0.95 0.65)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/Radio, MCU and controls/RGB_DATA_DRV")
+			(pinfunction "B_4")
+			(pintype "bidirectional")
+			(uuid "c5f919a4-52c9-4812-84cc-3ed626a34480")
+		)
+		(pad "5" smd rect
+			(at 0.95 0)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "3V3")
+			(pinfunction "DIR_5")
+			(pintype "input")
+			(uuid "6dff58c0-a710-41bc-8525-e1b0e92be154")
+		)
+		(pad "6" smd rect
+			(at 0.95 -0.65)
+			(size 0.65 0.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/Radio, MCU and controls/RGB_VLED")
+			(pinfunction "VCCB_6")
+			(pintype "power_in")
+			(uuid "76b58160-738d-4d64-9be6-662e196cc55b")
+		)
+		(embedded_fonts no)
+		(model "${KISYS3DMOD}/Package_TO_SOT_SMD.3dshapes/SOT-363_SC-70-6.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10474,6 +13047,14 @@
 			)
 		)
 		(path "/c05e54d6-7ee3-50ad-87d1-db8f3f2a757c/846384ea-45c6-59dd-a66b-2c86fc9ca180")
+		(sheetname "/USB and contact protection/")
+		(sheetfile "sheets/06-contact-protection.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10573,6 +13154,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DP_CONTACT")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "1b89d543-ada6-4b57-bd92-fdcd0eb02ab0")
 		)
 		(pad "2" smd roundrect
@@ -10581,6 +13164,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DP")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "451ea286-0a92-47d0-8a51-c3acfa2b96d2")
 		)
 		(embedded_fonts no)
@@ -10692,6 +13277,14 @@
 			)
 		)
 		(path "/aa2dff6b-6434-5b81-accb-d1008f16e662/c2ac488e-776b-523a-a591-ea3fd5a749cb")
+		(sheetname "/Hard reset and ROM recovery/")
+		(sheetfile "sheets/07-recovery.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10791,6 +13384,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "61c5540b-a4b5-4cd1-bb1f-e920b3a386fc")
 		)
 		(pad "2" smd roundrect
@@ -10799,6 +13394,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "POWER_SWITCH_N")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "54bb456c-3bf0-48f4-a12d-c63b33a2b6a3")
 		)
 		(embedded_fonts no)
@@ -10910,6 +13507,14 @@
 			)
 		)
 		(path "/aa2dff6b-6434-5b81-accb-d1008f16e662/c6cce526-4446-5c6b-9c9f-5dc51d45757c")
+		(sheetname "/Hard reset and ROM recovery/")
+		(sheetfile "sheets/07-recovery.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11069,6 +13674,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "MODE_N")
+			(pinfunction "2_1")
+			(pintype "passive")
 			(uuid "42421a65-6221-4914-9c4d-3578a3c3fc84")
 		)
 		(pad "2" smd roundrect
@@ -11077,6 +13684,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "BOOT_N")
+			(pinfunction "1_2")
+			(pintype "passive")
 			(uuid "7d9ba4aa-3962-477a-9e46-1d5f88753d28")
 		)
 		(embedded_fonts no)
@@ -11213,6 +13822,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/35255bb8-d3cf-5e61-b59f-1bbadc3159e8")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -11243,6 +13860,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "MCU_EN")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "d95e1196-ec06-49cd-8fa2-5b69fcdc6bed")
 		)
 		(pad "2" smd roundrect
@@ -11251,6 +13870,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "3117a7db-7e7a-475c-8652-5af967dc4680")
 		)
 		(embedded_fonts no)
@@ -11361,6 +13982,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/947b1e60-818d-52bd-825e-d00becad3da0")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -11391,6 +14020,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "VBUS_CHG")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "e82fc40f-6880-4927-a33c-ea0050f44a75")
 		)
 		(pad "2" smd roundrect
@@ -11399,6 +14030,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "8228b906-15be-46af-b2f4-0fa973f284d9")
 		)
 		(embedded_fonts no)
@@ -11509,6 +14142,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/c156fef1-4be1-5485-af55-389960796c59")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -11539,6 +14180,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "ca3b2483-bb50-4a19-a916-f59d4ff89332")
 		)
 		(pad "2" smd roundrect
@@ -11547,6 +14190,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "7773ea37-db33-4790-84d8-35dc0d1cd084")
 		)
 		(embedded_fonts no)
@@ -11657,6 +14302,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/9f2efe07-4c45-5922-b3ea-e410c096d1a5")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -11687,6 +14340,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "8b4b5bee-ad4a-481e-bcf3-1a130afc2ed1")
 		)
 		(pad "2" smd roundrect
@@ -11695,6 +14350,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "I2C_SDA")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "550122fa-1c7e-4717-802b-85185aa8577a")
 		)
 		(embedded_fonts no)
@@ -11806,6 +14463,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/1c99e9f9-440b-5614-819b-df70120e14f6")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11925,6 +14590,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "MOTOR_IN1")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "b10c7622-80fc-4b1a-ae35-7b1c6a0d7e70")
 		)
 		(pad "2" smd roundrect
@@ -11933,6 +14600,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "f905913d-7985-485d-aefc-6cd4d9cc3c13")
 		)
 		(embedded_fonts no)
@@ -12043,6 +14712,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/58712490-13b6-5fdd-a875-1b7bf6920631")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -12073,6 +14750,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "f1ace7a8-ede2-406c-92a0-d4e74e8c3326")
 		)
 		(pad "2" smd roundrect
@@ -12081,6 +14760,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "ef7ed9fb-d357-47e6-a7ea-531504e05245")
 		)
 		(embedded_fonts no)
@@ -12191,6 +14872,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/e3b14bb1-e25f-5a87-b89d-3bf29fa00cba")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -12221,6 +14910,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "PACK_P")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "2d279c39-d747-44b1-88d7-9b48c46c2326")
 		)
 		(pad "2" smd roundrect
@@ -12229,6 +14920,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "VBAT_ADC")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "0ae685fb-00b2-4a78-b224-d993e9628967")
 		)
 		(embedded_fonts no)
@@ -12339,6 +15032,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/facc142b-2a58-5b4b-9f5e-2ff054e83ca2")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -12369,6 +15070,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "ad530e5a-f710-4122-b7d8-d825c85365d5")
 		)
 		(pad "2" smd roundrect
@@ -12377,6 +15080,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "c1201d93-c18f-4d42-b6cd-09ce6928637b")
 		)
 		(embedded_fonts no)
@@ -12488,6 +15193,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/b7b37f82-797e-5156-884c-c6b08199e0ff")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12607,6 +15320,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_PERMIT")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "3a21f5ab-5601-4142-a8c2-07f4899ef893")
 		)
 		(pad "2" smd roundrect
@@ -12615,10 +15330,260 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_GATE")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "7951fd09-609c-47c7-98e5-8b51ccbe3b46")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../single-flange-routing/Selected.3dshapes/R_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:R_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "b809d655-6284-49ec-82f6-47964f3c561d")
+		(transform
+			(translate 8.075 4.475)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "resistor")
+		(property "Reference" "R93"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "7ea3a259-ad0a-4d41-8cd1-3a8ab4982447")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "c921fb40-18fc-437d-a8d3-962577fab259")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba18b6b8-3fdb-4aa8-9cf9-c934d438a64e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "41ee8ed4-f0e2-4430-9951-5f8375c94273")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TNPW0402100KBEED"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed07268d-ede9-4bad-a881-b3b205916d95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb99bbf9-027b-4052-9dbd-20c0d6b78992")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb91ce4e-6a96-44ac-931c-e0e23835e7bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/59bdbd04-a62b-4692-8ca8-37ca2a344553")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b725c015-cca0-4075-b8ba-538258226709")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8bc4c570-d344-4d10-8c1b-7dbee2bafec3")
+		)
+		(fp_line
+			(start -0.93 -0.47)
+			(end 0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8deb2197-ff4e-4cc0-b7f6-62b56d3c1a2a")
+		)
+		(fp_line
+			(start -0.93 0.47)
+			(end -0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "dca6f74a-d123-4ef6-9069-394600feb5e9")
+		)
+		(fp_line
+			(start 0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "35413324-05ec-4b3f-b360-6a83dc30234e")
+		)
+		(fp_line
+			(start 0.93 0.47)
+			(end -0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5d66de06-e816-428a-aefe-41525f76014d")
+		)
+		(fp_line
+			(start -0.525 -0.27)
+			(end 0.525 -0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cafc9f90-e3b3-483e-b429-0eacd95c39da")
+		)
+		(fp_line
+			(start -0.525 0.27)
+			(end -0.525 -0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "16f44a42-7783-40e0-a053-613a04ba0573")
+		)
+		(fp_line
+			(start 0.525 -0.27)
+			(end 0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7997ee73-6b9c-497f-a28b-75ec1f61f9f3")
+		)
+		(fp_line
+			(start 0.525 0.27)
+			(end -0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "eae3c26b-74f0-4651-a95f-ca087d3eb55d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "45231c04-9cc1-4d5e-b498-e71a4615ea7f")
+			(effects
+				(font
+					(size 0.26 0.26)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_DATA")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "1a730c55-6c10-4337-9b02-ad7327897579")
+		)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "d92a8570-8a42-4920-8c0e-e83bb91d8225")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12726,6 +15691,14 @@
 			)
 		)
 		(path "/aa2dff6b-6434-5b81-accb-d1008f16e662/241f9541-d633-5001-959d-d5940f754cc9")
+		(sheetname "/Hard reset and ROM recovery/")
+		(sheetfile "sheets/07-recovery.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12885,6 +15858,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "DOCK_PRESENT_N")
+			(pinfunction "2_1")
+			(pintype "passive")
 			(uuid "1b9dcc83-a395-46a3-b78f-28b9db66cb72")
 		)
 		(pad "2" smd roundrect
@@ -12893,6 +15868,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "POWER_N")
+			(pinfunction "1_2")
+			(pintype "passive")
 			(uuid "dc4a739c-5c43-456b-919b-28b0af7ee49c")
 		)
 		(embedded_fonts no)
@@ -12907,6 +15884,207 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "EVT1:LED_WS2812C-2020-V6"
+		(layer "F.Cu")
+		(uuid "bad5feac-af92-461b-acb4-a76f2de32505")
+		(transform
+			(translate 4.415 8.975)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Worldsemi WS2812C-2020-V6, 2.2 x 2.0 x 0.84 mm. Pin and land numbering checked against the matching fab package and the Worldsemi V6 datasheet.")
+		(tags "RGB WS2812C 2020")
+		(property "Reference" "D91"
+			(at 0 -1.9 0)
+			(layer "F.SilkS")
+			(uuid "51226535-9451-4ce0-a686-932e0f59ccb0")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Value" "WS2812C-2020-V6"
+			(at 0 2 0)
+			(layer "F.Fab")
+			(uuid "3ed67412-bdf5-4c4b-8436-37aa463dcbc5")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8c7f104c99e52e4adb687ae84e594e95.pdf?productCode=C55109522"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8687fbe-0f9f-4e50-810e-ab46e0c7c86f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Worldsemi low-current RGB pixel, V6 2020 package"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b58a1ae3-50ee-48e7-9ea9-17756ee329e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "WS2812C-2020-V6"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "caab1478-61ec-4b7e-9514-b13be5ceb573")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Worldsemi"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "35b21591-49eb-4108-9245-133a3f3319e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Part Number" "C55109522"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "009b5cbe-c8d9-4738-8179-41a7d71385f0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "DesignStatus" "CANDIDATE — NOT RELEASED"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37b0b76b-c337-42cd-9a51-eecda96aefef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "475c12d8-b294-44ef-974a-75540e80163e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/2bee2d32-5e2a-4198-ac64-9e551c4b2040")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "4" "2" "1")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.4 -1.16)
+			(end -0.84 -1.16)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "622b2e59-451f-4da5-90ed-8a168cf2eaeb")
+		)
+		(fp_rect
+			(start -1.52 -1.25)
+			(end 1.52 1.25)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "be035e7a-7aa3-4317-ba0d-476cf538bafd")
+		)
+		(fp_poly
+			(pts
+				(xy -1.1 -0.55) (xy -0.65 -1) (xy 1.1 -1) (xy 1.1 1) (xy -1.1 1)
+			)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "58c581e8-c359-45bb-838d-615680c8e3c4")
+		)
+		(pad "1" smd rect
+			(at -0.865 -0.55)
+			(size 0.8 0.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "unconnected-(D91-DO-Pad1)")
+			(pinfunction "DO_1")
+			(pintype "output+no_connect")
+			(uuid "ee5acb4c-e1fb-44e6-a56b-bf293351ef88")
+		)
+		(pad "2" smd rect
+			(at -0.865 0.55)
+			(size 0.8 0.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
+			(uuid "0111d9ea-8fa3-44c7-af99-8d12664b4678")
+		)
+		(pad "3" smd rect
+			(at 0.865 0.55)
+			(size 0.8 0.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/Radio, MCU and controls/RGB_DATA")
+			(pinfunction "DI_3")
+			(pintype "input")
+			(uuid "af39071a-94ce-4007-bc4c-b69114b93dcb")
+		)
+		(pad "4" smd rect
+			(at 0.865 -0.55)
+			(size 0.8 0.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(net "/Radio, MCU and controls/RGB_VLED")
+			(pinfunction "VDD_4")
+			(pintype "power_in")
+			(uuid "1826e29d-ebae-4fde-8819-f55a1d3e6923")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "PrototypeR0:TI_RGT0016C_3x3mm_BQ24074_EP1.68mm"
 		(layer "F.Cu")
@@ -13003,6 +16181,16 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/8f8d4bd8-ed1a-5da3-8553-372e47c0a63c")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "13" "6" "5" "4" "12" "16" "15" "14" "10" "11" "2" "3" "1" "7"
+					"9" "8" "17"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -13051,6 +16239,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "PACK_NTC")
+			(pinfunction "TS_1")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "730a8969-0235-4ec7-8d44-26f4a0cb85f5")
 		)
@@ -13060,6 +16250,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "PACK_P")
+			(pinfunction "BAT_2")
+			(pintype "power_out")
 			(solder_mask_margin 0.05)
 			(uuid "d57a6958-06b8-4618-b1bd-152eebf7d82e")
 		)
@@ -13069,6 +16261,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "PACK_P")
+			(pinfunction "BAT_3")
+			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(uuid "c7105f1e-3f2d-4aaa-b459-71e174270dcd")
 		)
@@ -13078,6 +16272,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "CHARGE_CE_N")
+			(pinfunction "~{CE}_4")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "072fb8a3-c440-42ac-8e15-5b952bf5403a")
 		)
@@ -13087,6 +16283,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "GND")
+			(pinfunction "EN2_5")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "67141dea-ba7b-4045-bc0c-46f9bb092a08")
 		)
@@ -13096,6 +16294,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "GND")
+			(pinfunction "EN1_6")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "f51c46be-e4d4-4767-8b1f-ac4d4fccdf2a")
 		)
@@ -13105,6 +16305,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "DOCK_PRESENT_N")
+			(pinfunction "~{PGOOD}_7")
+			(pintype "open_collector")
 			(solder_mask_margin 0.05)
 			(uuid "7e811c76-ed02-419a-b563-e2cfd3a67a6f")
 		)
@@ -13114,6 +16316,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "GND")
+			(pinfunction "VSS_8")
+			(pintype "power_in")
 			(solder_mask_margin 0.05)
 			(uuid "c5c7d735-8aad-42fe-a9ec-e2a3f2a16de9")
 		)
@@ -13123,6 +16327,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "CHARGE_STATUS_N")
+			(pinfunction "~{CHG}_9")
+			(pintype "open_collector")
 			(solder_mask_margin 0.05)
 			(uuid "6f72a2f9-650f-4eff-af0d-eb1d75bb4b5f")
 		)
@@ -13132,6 +16338,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "SYS")
+			(pinfunction "OUT_10")
+			(pintype "power_out")
 			(solder_mask_margin 0.05)
 			(uuid "608f233e-d4c1-499f-9d9c-bc8030d0829e")
 		)
@@ -13141,6 +16349,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "SYS")
+			(pinfunction "OUT_11")
+			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(uuid "2cb90c14-dac8-4103-8f8e-6a81bbecce9c")
 		)
@@ -13150,6 +16360,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "CHG_ILIM")
+			(pinfunction "ILIM_12")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "be464bc6-47c6-4007-be49-370bd277c500")
 		)
@@ -13159,6 +16371,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "VBUS_CHG")
+			(pinfunction "IN_13")
+			(pintype "power_in")
 			(solder_mask_margin 0.05)
 			(uuid "393bee1a-22b2-4717-8981-199fc393515e")
 		)
@@ -13168,6 +16382,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "unconnected-(U1-TMR-Pad14)")
+			(pinfunction "TMR_14")
+			(pintype "input+no_connect")
 			(solder_mask_margin 0.05)
 			(uuid "1fe5c09a-75e8-44d0-865e-2fa9a14dd578")
 		)
@@ -13177,6 +16393,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "unconnected-(U1-ITERM-Pad15)")
+			(pinfunction "ITERM_15")
+			(pintype "input+no_connect")
 			(solder_mask_margin 0.05)
 			(uuid "bbb0df7a-6a74-4a52-b862-65a21b081f00")
 		)
@@ -13186,6 +16404,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.20833333)
 			(net "CHG_ISET")
+			(pinfunction "ISET_16")
+			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(uuid "10ec7121-439c-4a5d-b7be-64f6d1e1372f")
 		)
@@ -13195,6 +16415,8 @@
 			(layers "F.Cu" "F.Mask")
 			(roundrect_rratio 0.0297619)
 			(net "GND")
+			(pinfunction "EP_17")
+			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(uuid "203ab05d-7072-45c5-968b-e05be66d6a58")
 		)
@@ -13307,6 +16529,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/9b7ab773-0d49-5547-9cb5-d9d0f0a61fb1")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "4" "5" "6" "7" "8" "3" "9" "10" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13456,6 +16686,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "ADDR_1")
+			(pintype "input")
 			(uuid "1bd33abf-4236-48ed-a7ee-f9b30aca213c")
 		)
 		(pad "2" smd roundrect
@@ -13464,6 +16696,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U7-ALERT_RDY-Pad2)")
+			(pinfunction "ALERT_RDY_2")
+			(pintype "open_collector+no_connect")
 			(uuid "5b2269d2-d679-4c76-84c2-8e8f2daf202d")
 		)
 		(pad "3" smd roundrect
@@ -13472,6 +16706,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_3")
+			(pintype "power_in")
 			(uuid "97ecde96-5177-4172-b37e-672da0167508")
 		)
 		(pad "4" smd roundrect
@@ -13480,6 +16716,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_NTC")
+			(pinfunction "AIN0_NTC_4")
+			(pintype "input")
 			(uuid "78064802-25fb-4513-9d04-a9226e822bb3")
 		)
 		(pad "5" smd roundrect
@@ -13488,6 +16726,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_EXC_HALF")
+			(pinfunction "AIN1_EXC_HALF_5")
+			(pintype "input")
 			(uuid "c457d17d-13d0-45a1-a57c-cacca68430fb")
 		)
 		(pad "6" smd roundrect
@@ -13496,6 +16736,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "PACK_MON_NTC")
+			(pinfunction "AIN2_6")
+			(pintype "input")
 			(uuid "db12f9ab-2856-4e77-9843-6e877306a801")
 		)
 		(pad "7" smd roundrect
@@ -13503,7 +16745,9 @@
 			(size 1.45 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "GND")
+			(net "CHARGE_STATUS_N")
+			(pinfunction "AIN3_7")
+			(pintype "input")
 			(uuid "b423c45d-277a-4d78-9df9-17f05ba8304f")
 		)
 		(pad "8" smd roundrect
@@ -13512,6 +16756,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "VDD_8")
+			(pintype "power_in")
 			(uuid "f2095cee-9789-4b74-9d5f-7d958199a3a7")
 		)
 		(pad "9" smd roundrect
@@ -13520,6 +16766,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "I2C_SDA")
+			(pinfunction "SDA_9")
+			(pintype "bidirectional")
 			(uuid "11f6891e-de4b-4f92-bce7-30ae870231e7")
 		)
 		(pad "10" smd roundrect
@@ -13528,6 +16776,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "I2C_SCL")
+			(pinfunction "SCL_10")
+			(pintype "input")
 			(uuid "2785dace-2451-4bc7-9177-31a054865cf5")
 		)
 		(embedded_fonts no)
@@ -13638,6 +16888,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/213ec481-9351-5153-a702-5b4c8f241751")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -13668,6 +16926,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "28592a87-1776-4570-a5b6-34cbbe109017")
 		)
 		(pad "2" smd roundrect
@@ -13676,6 +16936,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "I2C_SCL")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "fd595987-cd60-4a0e-8789-dd72cdff8640")
 		)
 		(embedded_fonts no)
@@ -13786,6 +17048,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/79e8d1b7-2c0b-5e72-91ca-f927d986947a")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -13816,6 +17086,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "VBAT_ADC")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "e56c4670-c4a8-46c4-8abd-eccebca13d4c")
 		)
 		(pad "2" smd roundrect
@@ -13824,6 +17096,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "2af8d5f9-4139-4c18-97ab-2db4a2aa466c")
 		)
 		(embedded_fonts no)
@@ -13934,6 +17208,14 @@
 			)
 		)
 		(path "/0a6bdc28-b053-5ca4-8553-b57027137482/4d5b3a3d-0127-5f07-a289-b6eabe3a6aac")
+		(sheetname "/Four fixed targets/")
+		(sheetfile "sheets/09-fixed-targets.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -13976,6 +17258,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "USB_DM_CONTACT")
+			(pinfunction "TARGET_1")
+			(pintype "passive")
 			(uuid "19be00e2-6a15-4095-9cf3-9513747322e3")
 		)
 		(embedded_fonts no)
@@ -14087,6 +17371,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/df2f250b-2401-51e1-a788-b233fc62133c")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14206,6 +17498,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_EXC_EN")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "c6724cff-6d42-4af7-bb4d-307e70d1954a")
 		)
 		(pad "2" smd roundrect
@@ -14214,6 +17508,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_NTC")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "72752a70-d01f-4e72-bc2f-4be8a6186e6e")
 		)
 		(embedded_fonts no)
@@ -14324,6 +17620,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/99dd7bc1-bdde-5449-96fa-851a1861d097")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -14354,6 +17658,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "1714bab0-2205-4791-9d21-54795d00b201")
 		)
 		(pad "2" smd roundrect
@@ -14362,6 +17668,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "STRAP2")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "2281e22a-0be3-41d0-905e-463e65cdc2f8")
 		)
 		(embedded_fonts no)
@@ -14472,6 +17780,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/f3873ac2-a8df-5183-8334-c35a138340b8")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -14502,6 +17818,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "TEMP_HOT_IN")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "f2926dd0-beb7-47e4-8b47-41477ea741c7")
 		)
 		(pad "2" smd roundrect
@@ -14510,6 +17828,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "TEMP_COLD_IN")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "043072b2-13ee-4f86-8a85-866b8be964a0")
 		)
 		(embedded_fonts no)
@@ -14634,6 +17954,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/2d1b0912-5aa3-5f61-9ee5-3128735630a7")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14753,6 +18081,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "1f559ed8-d37d-4796-8a05-d283885e30f7")
 		)
 		(pad "2" smd roundrect
@@ -14761,6 +18091,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "PACK_NTC")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "f0e68492-18c7-4d7e-8f05-e760be84d63d")
 		)
 		(embedded_fonts no)
@@ -14872,6 +18204,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/b42c4f7d-de08-5732-be8a-39b9d78a5666")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14991,6 +18331,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_GATE")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "1a1f0c1b-a9ed-45db-86b5-27a1bd1ba91b")
 		)
 		(pad "2" smd roundrect
@@ -14999,6 +18341,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "4600e363-acba-4c64-abe7-928c1dd7012e")
 		)
 		(embedded_fonts no)
@@ -15110,6 +18454,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/444fe257-d0e1-568a-9b9d-50d55cdd63e8")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15229,6 +18581,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "2b1c1c4d-7eed-44d2-831c-f4ef6b13fdc1")
 		)
 		(pad "2" smd roundrect
@@ -15237,10 +18591,260 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "DOCK_PRESENT_N")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "47724c73-f638-44a2-983d-3bc63fda9c76")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../single-flange-routing/Selected.3dshapes/R_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:C_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "d7d65112-b7d0-45f9-92ca-1f8619d0024f")
+		(transform
+			(translate 0.935 2.455)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor")
+		(property "Reference" "C92"
+			(at 0 -1.16 0)
+			(layer "F.SilkS")
+			(uuid "80c76ba5-82ca-4dfd-91cd-54f9ebbee1d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1uF"
+			(at 0 1.16 0)
+			(layer "F.Fab")
+			(uuid "0bea2388-10a8-44d8-97a5-fc950d947c55")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60ca1eb0-e4f1-4ce8-b863-6b8d47f80494")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "797a1f53-cf66-48c7-a770-b9c919fc82f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C1005X7R1A105K050BC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15a45c93-e254-415d-9ef3-0aca5d8a4ecb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f09a3791-2078-49b4-a2dc-489ffb226564")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "106fb928-f106-4646-b1ef-4a8d0de7f664")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/07583a9d-3f47-48c9-b638-058bb7dcf60b")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2db89d8c-fe61-4573-b38a-7d2ea18b235f")
+		)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0a87826e-09d7-4d93-9d17-85721f1f263b")
+		)
+		(fp_line
+			(start -0.91 -0.46)
+			(end 0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "dfffc73b-74f3-4d9b-8ac3-cfad0f740ad1")
+		)
+		(fp_line
+			(start -0.91 0.46)
+			(end -0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bdefb5c9-569d-4388-b5b9-fc67b41cbe37")
+		)
+		(fp_line
+			(start 0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a32abfbd-6d8f-45b6-b8b5-f714094b2e65")
+		)
+		(fp_line
+			(start 0.91 0.46)
+			(end -0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "460da429-b903-473b-95af-aba3fff2ab44")
+		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e6765af4-2e13-4e27-8f0e-c458cc7f25ee")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "42cb6c14-46ee-41d8-bf8e-a15c1a0dc781")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a4652c98-ad57-4a6c-ad5d-d987e3f9ba65")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "110e345e-df13-400f-9533-3b28203bea03")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "03387064-6036-4dd9-99b1-f9c1e26ad7b4")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "1985c917-3f05-4005-b5c9-c4bca7a5e702")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "74f05e10-77c1-4de3-8be0-5c949c72cf2a")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15347,6 +18951,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/476aef07-6610-5b29-97cb-c3115df05e54")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -15377,6 +18989,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "1779df63-752a-412d-bed5-2684b6bbfc3c")
 		)
 		(pad "2" smd roundrect
@@ -15385,6 +18999,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(zone_connect 0)
 			(uuid "9c246673-2752-4f7b-be43-f966d7445bc5")
 		)
@@ -15497,6 +19113,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/adf987a6-e90d-5cf9-974d-cf2d603e6fc9")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15616,6 +19240,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "d66bef41-89be-4d9d-a22f-02fdd438f8fd")
 		)
 		(pad "2" smd roundrect
@@ -15624,6 +19250,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_STATUS_N")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "86979a42-fc3b-4ba8-9575-2e75e121f2c4")
 		)
 		(embedded_fonts no)
@@ -15735,6 +19363,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/0ce2e7b9-7794-5e62-9b32-6dd14957fa55")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "6" "4" "5" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15884,6 +19520,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "MOTOR_PWM")
+			(pinfunction "A_1")
+			(pintype "input")
 			(uuid "f0e9b142-2518-4cba-88f3-9c3036bbcaaa")
 		)
 		(pad "2" smd roundrect
@@ -15892,6 +19530,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
 			(uuid "df561890-cb35-491f-8056-928d5b1b4696")
 		)
 		(pad "3" smd roundrect
@@ -15900,6 +19540,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "MOTOR_ARM")
+			(pinfunction "B_3")
+			(pintype "input")
 			(uuid "1d6f578b-d931-4aee-b1b7-d3744705c19a")
 		)
 		(pad "4" smd roundrect
@@ -15908,6 +19550,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "MOTOR_IN1")
+			(pinfunction "Y_4")
+			(pintype "output")
 			(uuid "22b943c6-875d-4862-b88d-5989a1431100")
 		)
 		(pad "5" smd roundrect
@@ -15916,6 +19560,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "VCC_5")
+			(pintype "power_in")
 			(uuid "7d8bf64d-4b53-46d3-9fc9-03ce35b1a3b0")
 		)
 		(pad "6" smd roundrect
@@ -15924,10 +19570,508 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "DOCK_PRESENT_N")
+			(pinfunction "C_6")
+			(pintype "input")
 			(uuid "3952bc59-a6ce-4dcc-8d6a-1d126dea1966")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../single-flange-routing/Selected.3dshapes/SOT-23-6.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:R_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "e6e4adb7-cf10-4624-b300-dda96c381d3f")
+		(transform
+			(translate 8.075 0.495)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Resistor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "resistor")
+		(property "Reference" "R91"
+			(at 0 -1.17 0)
+			(layer "F.SilkS")
+			(uuid "97df6847-84a1-4347-96dc-80f845a12ac8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 0 1.17 0)
+			(layer "F.Fab")
+			(uuid "e2524364-8cb6-4eca-a27d-b5e9ca3e985c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2621427f-9abb-4727-ba84-722cc5a014ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f2a1460-b84b-4354-88c7-2dd15695ec47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TNPW0402100KBEED"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b799e79a-4bbb-4f4a-8fe1-e74547183583")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb00f7d8-8f16-4fb4-b6be-b481f8f66d2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ceecd4f4-55fe-4904-b35a-41979cf5877f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/192d8e8e-61f2-48af-80fb-683fccae10fe")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.153641 -0.38)
+			(end 0.153641 -0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "df4f4068-24d2-4e74-9d62-020866e9c0ca")
+		)
+		(fp_line
+			(start -0.153641 0.38)
+			(end 0.153641 0.38)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c2db6f7a-cbb4-4763-bba6-dcf2bab210de")
+		)
+		(fp_line
+			(start -0.93 -0.47)
+			(end 0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5e4ed6fa-a188-4346-9892-3caf3c94cc9f")
+		)
+		(fp_line
+			(start -0.93 0.47)
+			(end -0.93 -0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "84c62b45-1341-46e0-abdd-4bb982294c2e")
+		)
+		(fp_line
+			(start 0.93 -0.47)
+			(end 0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "213c492e-8d2e-4f33-aefd-41c2e95f3edd")
+		)
+		(fp_line
+			(start 0.93 0.47)
+			(end -0.93 0.47)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5009934f-c286-4d27-a728-2455690cb8d9")
+		)
+		(fp_line
+			(start -0.525 -0.27)
+			(end 0.525 -0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "00b55812-65c8-445a-a3dd-fcc0094a46ff")
+		)
+		(fp_line
+			(start -0.525 0.27)
+			(end -0.525 -0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fa572770-48cf-4621-a638-0090a3f50b74")
+		)
+		(fp_line
+			(start 0.525 -0.27)
+			(end 0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "91b2ce6b-82a5-421c-8ec5-f2fa1e2ff7ca")
+		)
+		(fp_line
+			(start 0.525 0.27)
+			(end -0.525 0.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "204b7367-f634-432a-a5f5-efa9b9bb3fbe")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "aa38d67d-bd5c-42c3-8506-b557ec8a44cf")
+			(effects
+				(font
+					(size 0.26 0.26)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "/Radio, MCU and controls/RGB_PWR_EN")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "080b8fda-5751-4412-8497-64689ef07d7a")
+		)
+		(pad "2" smd roundrect
+			(at 0.51 0)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "84b8f096-8ece-4325-b92e-8192a0cd4694")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "EVT1:C_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "ec3885c6-bbbd-4537-96ec-8f461644b054")
+		(transform
+			(translate 0.935 0.485)
+			(rotate 0)
+			(scale 1 1)
+		)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+		(tags "capacitor")
+		(property "Reference" "C91"
+			(at 0 -1.16 0)
+			(layer "F.SilkS")
+			(uuid "21279a02-21ad-4293-9d1f-5fcb83e06e5b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 0 1.16 0)
+			(layer "F.Fab")
+			(uuid "936a230a-80f5-4979-9b10-ee36cadaaf1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cf345e6-d587-4c89-9523-3ac93173f5f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a79c8fc7-5b62-4f7d-ba9d-dbad0c05e535")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM155R71C104KA88D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a272a792-3c2f-49e1-8e9c-7db624cda772")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5d44320-06eb-4819-ad59-ca332ece38c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "AssemblyDomain" "MAIN_T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8b17be45-5b86-485c-b80b-a523f2f13acf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/369020ee-c3f3-4cf5-831e-ca6ec12e0b1c")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f83d5bfe-e0df-485e-8041-1d9c845f6e0b")
+		)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "43e9c5d3-5e43-44a1-a358-95702d4d7b9b")
+		)
+		(fp_line
+			(start -0.91 -0.46)
+			(end 0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5721af5a-2133-4d89-9132-8f034132cb8a")
+		)
+		(fp_line
+			(start -0.91 0.46)
+			(end -0.91 -0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "7a5d5673-cdc7-4428-94f4-6f38547dd9f9")
+		)
+		(fp_line
+			(start 0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "901867a2-740f-45b5-8537-76e268d3294c")
+		)
+		(fp_line
+			(start 0.91 0.46)
+			(end -0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9704f25a-4b70-4d05-9fd2-df77c85c1ebd")
+		)
+		(fp_line
+			(start -0.5 -0.25)
+			(end 0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ea562bc9-bc79-4540-b9c5-a0e70fa80236")
+		)
+		(fp_line
+			(start -0.5 0.25)
+			(end -0.5 -0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d0c7fdd2-43fe-4ddf-86fa-95af2f0fe8d4")
+		)
+		(fp_line
+			(start 0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c3be182d-3b2e-450f-b18c-f39e19a2206b")
+		)
+		(fp_line
+			(start 0.5 0.25)
+			(end -0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "eab6b2c1-b3e8-4374-b423-c56df870e166")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "daa2ba81-c91c-4093-8189-fa4d3d9f5d76")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "f80345e3-f49b-489e-aec8-617eadeb4421")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
+			(uuid "b0ada547-8ff1-465d-9e77-7a19540b83c8")
+		)
+		(embedded_fonts no)
+		(model "${KICAD6_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16035,6 +20179,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/06f05130-3715-597f-8bf2-bcdfc985f1ba")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "4" "1" "6" "5" "2")
+			)
+		)
 		(attr smd exclude_from_bom dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16184,6 +20336,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_TEMP_OK")
+			(pinfunction "OUTA_1")
+			(pintype "open_collector")
 			(uuid "6dc7a65e-7442-4600-8c6e-d6cff78a166f")
 		)
 		(pad "2" smd roundrect
@@ -16192,6 +20346,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
 			(uuid "b440d86e-1c9d-4573-b2c9-5f19711910c7")
 		)
 		(pad "3" smd roundrect
@@ -16200,6 +20356,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TEMP_HOT_IN")
+			(pinfunction "INA+_3")
+			(pintype "input")
 			(uuid "73d62f80-9098-47f2-8979-5f97fda1f12d")
 		)
 		(pad "4" smd roundrect
@@ -16208,6 +20366,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TEMP_COLD_IN")
+			(pinfunction "INB-_4")
+			(pintype "input")
 			(uuid "640f135b-07c9-4e55-bae1-347bb5a36a01")
 		)
 		(pad "5" smd roundrect
@@ -16216,6 +20376,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "VDD_5")
+			(pintype "power_in")
 			(uuid "cc6d47cc-fe0e-49af-8f55-bcb67bd33683")
 		)
 		(pad "6" smd roundrect
@@ -16224,6 +20386,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_TEMP_OK")
+			(pinfunction "OUTB_6")
+			(pintype "open_collector")
 			(uuid "4fa2e7d9-82e0-406e-946f-1ab0291c7107")
 		)
 		(embedded_fonts no)
@@ -16334,6 +20498,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/6b3df65b-9c3d-540b-ba8c-72d820be304f")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -16364,6 +20536,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "967977a6-b4c7-48ef-abcb-108b49bd66f5")
 		)
 		(pad "2" smd roundrect
@@ -16372,6 +20546,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "POWER_N")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "c625898c-0976-4252-84af-618e5693e1d0")
 		)
 		(embedded_fonts no)
@@ -16482,6 +20658,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/4d7f6caf-a0aa-56d0-b3d3-b3d1143300f6")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -16512,6 +20696,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "e8e28103-16ae-41e1-98ef-c38d6ad2199d")
 		)
 		(pad "2" smd roundrect
@@ -16520,6 +20706,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "BOOT_N")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "50d94f54-3053-4140-aff5-c1abeb427aeb")
 		)
 		(embedded_fonts no)
@@ -16631,6 +20819,14 @@
 			)
 		)
 		(path "/b19d363e-cc3a-5fbc-9f58-552ed03cf219/9697131e-d142-53ad-b7df-f01f0ae968d7")
+		(sheetname "/Compass and local decoupling/")
+		(sheetfile "sheets/08-compass.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16730,6 +20926,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "c4d3d460-d789-42a0-b7e9-4747ff769380")
 		)
 		(pad "2" smd roundrect
@@ -16738,6 +20936,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "51878f72-d672-46c3-be99-64366a3d362a")
 		)
 		(embedded_fonts no)
@@ -16848,6 +21048,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/eed631ad-6365-53f5-981a-16dd36d4f6da")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -16878,6 +21086,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "586c7992-96de-4ec5-9970-a39de94ae343")
 		)
 		(pad "2" smd roundrect
@@ -16886,6 +21096,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "4a4d0ce1-cd3d-424e-99cc-0401da2c0af5")
 		)
 		(embedded_fonts no)
@@ -16997,6 +21209,14 @@
 			)
 		)
 		(path "/b19d363e-cc3a-5fbc-9f58-552ed03cf219/5a7d77ee-40dc-59b4-bcd3-4c63caef83ef")
+		(sheetname "/Compass and local decoupling/")
+		(sheetfile "sheets/08-compass.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17096,6 +21316,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "MAG_C1")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "8a62850c-33fc-4fbc-a928-5f88e7e710d8")
 		)
 		(pad "2" smd roundrect
@@ -17104,6 +21326,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "042ed71a-5e43-4303-985d-07bcbb4642df")
 		)
 		(embedded_fonts no)
@@ -17220,6 +21444,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/7c26fd71-ff5e-5650-b2f2-2b1e5a3f6e13")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17339,6 +21571,8 @@
 			(size 0.98 3.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "REG1_L1")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "5ca28a47-aac7-46a0-b307-635b56ee1c9d")
 		)
 		(pad "2" smd rect
@@ -17346,6 +21580,8 @@
 			(size 0.98 3.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "REG1_L2")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "3c6c780a-dc97-42ed-87ef-889564fed02b")
 		)
 		(embedded_fonts no)
@@ -17461,6 +21697,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/c6ba685d-4631-58ce-9d0a-1911b7368563")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -17491,6 +21735,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "MOTOR_3V7")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "42eee7e0-80d5-4f50-9033-39b7fab82069")
 		)
 		(pad "2" smd roundrect
@@ -17499,6 +21745,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "96b9ac74-eb6c-4226-9f46-ff196cc54347")
 		)
 		(embedded_fonts no)
@@ -17615,6 +21863,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/c7f801b1-bc89-5d6b-bd99-946ce397af5c")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17734,6 +21990,8 @@
 			(size 0.98 3.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "REG2_L1")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "42779acb-1702-4756-9a12-3159b01c168f")
 		)
 		(pad "2" smd rect
@@ -17741,6 +21999,8 @@
 			(size 0.98 3.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "REG2_L2")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "9bc59563-532c-47ad-a715-8faca75cabf3")
 		)
 		(embedded_fonts no)
@@ -17856,6 +22116,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/ec74d65d-ecd0-58ec-bee1-dc7aa28cdd4d")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -17886,6 +22154,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "8b7486b4-8978-44bf-812f-1d2f16519719")
 		)
 		(pad "2" smd roundrect
@@ -17894,6 +22164,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "c4a5ec24-3b82-4510-939d-4a93f8db0127")
 		)
 		(embedded_fonts no)
@@ -18009,6 +22281,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/cae750e7-449a-57e8-8a3a-83a78bfdcf35")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -18039,6 +22319,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "REG1_FB")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "3f22768a-09fe-4070-bb94-3dfafcd0fc9d")
 		)
 		(pad "2" smd roundrect
@@ -18047,6 +22329,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "f0615da6-cd47-4fa0-a887-e34cca379703")
 		)
 		(embedded_fonts no)
@@ -18191,6 +22475,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/6be9574b-6290-5b73-8100-4403695c7169")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "5" "3" "4" "1" "6" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18341,6 +22633,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_TEMP_OK")
+			(pinfunction "~{RESET}_1")
+			(pintype "open_collector")
 			(uuid "fea93192-acfd-4c42-a736-4578cac1bd9d")
 		)
 		(pad "2" smd roundrect
@@ -18349,6 +22643,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "power_in")
 			(zone_connect 0)
 			(uuid "2c7c6749-070d-44f6-863e-4237b6423be4")
 		)
@@ -18358,6 +22654,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "VBUS_CHG")
+			(pinfunction "~{MR}_3")
+			(pintype "input")
 			(uuid "f060518c-fc84-4258-b30f-90badf6599ba")
 		)
 		(pad "4" smd roundrect
@@ -18366,6 +22664,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U9-CT-Pad4)")
+			(pinfunction "CT_4")
+			(pintype "passive+no_connect")
 			(uuid "bf707fb0-9f3d-4e79-a4fb-e22c9e59820d")
 		)
 		(pad "5" smd roundrect
@@ -18374,6 +22674,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "3V3")
+			(pinfunction "SENSE_5")
+			(pintype "input")
 			(uuid "ab1914ba-f95b-41f8-ba72-096d801f395c")
 		)
 		(pad "6" smd roundrect
@@ -18382,6 +22684,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "VBUS_CHG")
+			(pinfunction "VDD_6")
+			(pintype "power_in")
 			(uuid "d99f2d08-5cbc-4f0a-8003-a7fd8c8c8fbb")
 		)
 		(embedded_fonts no)
@@ -18497,6 +22801,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/10cf9935-eec3-5b93-a4c0-9b70572bbdc9")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -18527,6 +22839,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "REG2_AUX")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "abf0f99d-06fd-41af-b4d0-7a12c5659759")
 		)
 		(pad "2" smd roundrect
@@ -18535,6 +22849,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "f6155141-1f41-4c54-a155-5f0ba89fe483")
 		)
 		(embedded_fonts no)
@@ -18651,6 +22967,14 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/816f94d0-672f-5c28-9b5e-799e80ca83c1")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18771,6 +23095,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "97e91a6f-0402-4e7f-9558-64a3e51b8966")
 		)
 		(pad "2" smd roundrect
@@ -18779,6 +23105,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DM")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "7ccbadce-7836-4844-9a0f-f9d1cdab96c8")
 		)
 		(pad "3" smd roundrect
@@ -18787,6 +23115,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "USB_DP")
+			(pinfunction "3_3")
+			(pintype "passive")
 			(uuid "fca990a0-11b1-4cfe-beae-91786face2c6")
 		)
 		(pad "4" smd roundrect
@@ -18795,6 +23125,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "MCU_EN")
+			(pinfunction "4_4")
+			(pintype "passive")
 			(uuid "f4081df9-e51d-4d37-875d-2f3be89a77cc")
 		)
 		(pad "5" smd roundrect
@@ -18803,6 +23135,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "BOOT_N")
+			(pinfunction "5_5")
+			(pintype "passive")
 			(uuid "7760c3bc-479b-420d-8e80-71f9fb681231")
 		)
 		(pad "6" smd roundrect
@@ -18811,6 +23145,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "UART_TX")
+			(pinfunction "6_6")
+			(pintype "passive")
 			(uuid "6019b258-0b4e-4b1f-a99b-c35c5a5c411f")
 		)
 		(pad "MP" smd roundrect
@@ -18941,6 +23277,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/d491b418-e0cb-523f-a4b2-5055773ffba2")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19121,6 +23465,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "MOTOR_P")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "6a87c2ec-47d5-4d44-b9dd-273950df7465")
 		)
 		(pad "2" smd roundrect
@@ -19129,6 +23475,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "MOTOR_N")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "198977ce-b923-45d0-a360-f08112a9187d")
 		)
 		(pad "MP" smd roundrect
@@ -19286,6 +23634,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/dedb8688-4dd1-571d-a159-21ee3c4ea12b")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -19315,6 +23671,8 @@
 			(size 1.4 1.65)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "MOTOR_3V7")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "626a5e29-387c-4e43-8746-6cf9c3171e83")
 		)
 		(pad "2" smd rect
@@ -19322,6 +23680,8 @@
 			(size 1.4 1.65)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "REG2_FB")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "f73a96ea-4c6f-4d2f-8bfb-5e6383cccefa")
 		)
 		(embedded_fonts no)
@@ -19437,6 +23797,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/d3a46587-73f6-5318-aacf-f49f581af9a9")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "12" "13" "14" "1" "15" "11" "9" "7" "8" "5" "6" "3" "2" "4" "10")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -19692,6 +24060,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "REG1_PS")
+			(pinfunction "PS_SYNC_1")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "84598f06-04ab-485b-930e-f60947c8d2d1")
 		)
@@ -19701,6 +24071,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "unconnected-(U2-PG-Pad2)")
+			(pinfunction "PG_2")
+			(pintype "open_collector+no_connect")
 			(solder_mask_margin 0.05)
 			(uuid "96a44386-ec2d-46b7-93a8-07bcfb8118ce")
 		)
@@ -19710,6 +24082,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "REG1_AUX")
+			(pinfunction "VAUX_3")
+			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(uuid "32756300-c97b-4646-8676-5fab2ca6c4ef")
 		)
@@ -19719,6 +24093,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "GND")
+			(pinfunction "GND_4")
+			(pintype "power_in")
 			(solder_mask_margin 0.05)
 			(uuid "21c1228c-0bbd-4a27-b19e-40f22dee6e74")
 		)
@@ -19728,6 +24104,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "REG1_FB")
+			(pinfunction "FB_5")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "1f4d310c-3dca-4599-8e3a-68a34c9c9e9f")
 		)
@@ -19737,6 +24115,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "unconnected-(U2-FB2-Pad6)")
+			(pinfunction "FB2_6")
+			(pintype "open_collector+no_connect")
 			(solder_mask_margin 0.05)
 			(uuid "f9e71f6c-e97a-4fd8-9041-53dd83416827")
 		)
@@ -19745,6 +24125,8 @@
 			(size 0.05 0.05)
 			(layers "B.Cu")
 			(net "3V3")
+			(pinfunction "VOUT_7")
+			(pintype "power_out")
 			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
@@ -19766,6 +24148,8 @@
 			(size 0.05 0.05)
 			(layers "B.Cu")
 			(net "3V3")
+			(pinfunction "VOUT_8")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
@@ -19788,6 +24172,8 @@
 			(layers "B.Cu")
 			(roundrect_rratio 0.14285714)
 			(net "REG1_L2")
+			(pinfunction "L2_9")
+			(pintype "passive")
 			(uuid "f4feed64-d9cd-4841-96c7-cc3767c3b912")
 		)
 		(pad "10" smd roundrect
@@ -19796,6 +24182,8 @@
 			(layers "B.Cu")
 			(roundrect_rratio 0.14285714)
 			(net "GND")
+			(pinfunction "PGND_10")
+			(pintype "power_in")
 			(uuid "0a0f1054-100d-4600-bfa9-2cc23e9e5a57")
 		)
 		(pad "11" smd roundrect
@@ -19804,6 +24192,8 @@
 			(layers "B.Cu")
 			(roundrect_rratio 0.14285714)
 			(net "REG1_L1")
+			(pinfunction "L1_11")
+			(pintype "passive")
 			(uuid "7184ea5c-cf48-48de-acce-cc0b008f2abf")
 		)
 		(pad "12" smd custom
@@ -19811,6 +24201,8 @@
 			(size 0.05 0.05)
 			(layers "B.Cu")
 			(net "SYS")
+			(pinfunction "VIN_12")
+			(pintype "power_in")
 			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
@@ -19832,6 +24224,8 @@
 			(size 0.05 0.05)
 			(layers "B.Cu")
 			(net "SYS")
+			(pinfunction "VIN_13")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
@@ -19854,6 +24248,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "REG1_PS")
+			(pinfunction "EN_14")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "f2a285c3-799a-4a0d-af88-f59ea65aa724")
 		)
@@ -19863,6 +24259,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "GND")
+			(pinfunction "VSEL_15")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "e88ab979-3d8f-4ca8-a5a9-4cc87e8bd612")
 		)
@@ -20007,6 +24405,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/a619768f-91cf-5974-9a57-52d6edea3330")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -20037,6 +24443,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "8f7c471f-211e-42ea-85bd-1da503b982d0")
 		)
 		(pad "2" smd roundrect
@@ -20045,6 +24453,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "REG1_FB")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "22b33894-4e4c-4981-9493-676e0df8aa70")
 		)
 		(embedded_fonts no)
@@ -20188,6 +24598,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/9e0d2477-c2c4-5c51-aeac-611601a0db81")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -20218,6 +24636,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "97e8cb98-da36-43e5-8780-59d1497e2c6f")
 		)
 		(pad "2" smd roundrect
@@ -20226,6 +24646,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "7adea0cd-8b1c-4364-ba13-cd142948edf0")
 		)
 		(embedded_fonts no)
@@ -20369,6 +24791,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/38c6b0c6-83bd-5555-aaab-3e08caa96bce")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -20399,6 +24829,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "db59f651-8dd8-432c-a147-edc3ff20fa11")
 		)
 		(pad "2" smd roundrect
@@ -20407,6 +24839,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "5d5d3538-ee49-42f0-8311-9f0ed5f3346b")
 		)
 		(embedded_fonts no)
@@ -20548,6 +24982,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/d1d75cc9-9f0d-5f68-9d00-f1809366b186")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20836,6 +25278,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "PACK_P")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "4901aa6b-a427-4712-9035-dc090c85e74f")
 		)
@@ -20845,6 +25289,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "537a3303-86ac-46c6-a582-18d5c96de862")
 		)
@@ -20854,6 +25300,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "PACK_NTC")
+			(pinfunction "3_3")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "e9934a94-2af8-4df5-9db1-9875ee98341e")
 		)
@@ -20986,6 +25434,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/cc033917-10d9-5f07-816c-987e3b1bc4d4")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21016,6 +25472,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "e95772fb-21d9-4d4b-a1a4-b1cdbc909876")
 		)
 		(pad "2" smd roundrect
@@ -21024,6 +25482,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "REG1_PS")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "33c04605-d960-4d12-9062-d710a6d4540a")
 		)
 		(embedded_fonts no)
@@ -21167,6 +25627,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/c9239726-9dbc-5a1b-b22f-09555b6bb1d9")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21197,6 +25665,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "9bdecb1a-cd56-4982-a40e-4693f3918066")
 		)
 		(pad "2" smd roundrect
@@ -21205,6 +25675,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "86200265-a2c9-4209-80ff-d79aab5be48d")
 		)
 		(embedded_fonts no)
@@ -21320,6 +25792,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/315fa297-a9a3-5f38-b04a-1e742ed8447d")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21350,6 +25830,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "b3755f72-a5d4-49d2-a88a-6a8e73900b6b")
 		)
 		(pad "2" smd roundrect
@@ -21358,6 +25840,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "13f2fc2c-5def-40d4-a3f9-c86809653445")
 		)
 		(embedded_fonts no)
@@ -21473,6 +25957,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/bfb0c229-ea99-5479-8241-fb0cef810340")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -21503,6 +25995,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "REG2_FB")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "21cfce84-f124-4803-8716-5687eba3220b")
 		)
 		(pad "2" smd roundrect
@@ -21511,6 +26005,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "55588f71-fc1b-45f9-8f93-026ab34169b2")
 		)
 		(embedded_fonts no)
@@ -21626,6 +26122,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/d7a5e305-ba87-5f6c-8c85-183a4bf24cd6")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "12" "13" "14" "1" "15" "11" "9" "7" "8" "5" "6" "3" "2" "4" "10")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -21881,6 +26385,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "REG2_PS")
+			(pinfunction "PS_SYNC_1")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "1d9e55a9-fe03-4ba2-89b9-1dfe8409ff8c")
 		)
@@ -21890,6 +26396,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "unconnected-(U3-PG-Pad2)")
+			(pinfunction "PG_2")
+			(pintype "open_collector+no_connect")
 			(solder_mask_margin 0.05)
 			(uuid "c9a1bdc7-5a36-4a76-a205-079f6abc6920")
 		)
@@ -21899,6 +26407,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "REG2_AUX")
+			(pinfunction "VAUX_3")
+			(pintype "passive")
 			(solder_mask_margin 0.05)
 			(uuid "a780f1ef-c7fc-4551-ae28-bf94740fa504")
 		)
@@ -21908,6 +26418,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "GND")
+			(pinfunction "GND_4")
+			(pintype "power_in")
 			(solder_mask_margin 0.05)
 			(uuid "f26df005-d9e9-4f82-8bf3-f1d903bbfc5f")
 		)
@@ -21917,6 +26429,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "REG2_FB")
+			(pinfunction "FB_5")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "560e2dd8-8199-4c87-8de4-ca40156e633a")
 		)
@@ -21926,6 +26440,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "unconnected-(U3-FB2-Pad6)")
+			(pinfunction "FB2_6")
+			(pintype "open_collector+no_connect")
 			(solder_mask_margin 0.05)
 			(uuid "e2d0be84-cea6-4588-837f-08d126818f30")
 		)
@@ -21934,6 +26450,8 @@
 			(size 0.05 0.05)
 			(layers "B.Cu")
 			(net "MOTOR_3V7")
+			(pinfunction "VOUT_7")
+			(pintype "power_out")
 			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
@@ -21955,6 +26473,8 @@
 			(size 0.05 0.05)
 			(layers "B.Cu")
 			(net "MOTOR_3V7")
+			(pinfunction "VOUT_8")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
@@ -21977,6 +26497,8 @@
 			(layers "B.Cu")
 			(roundrect_rratio 0.14285714)
 			(net "REG2_L2")
+			(pinfunction "L2_9")
+			(pintype "passive")
 			(uuid "7bf45d9e-a15a-4122-bd9e-c7ad9c20de68")
 		)
 		(pad "10" smd roundrect
@@ -21985,6 +26507,8 @@
 			(layers "B.Cu")
 			(roundrect_rratio 0.14285714)
 			(net "GND")
+			(pinfunction "PGND_10")
+			(pintype "power_in")
 			(uuid "0fd33da6-7d5d-402a-a853-018bc2469a53")
 		)
 		(pad "11" smd roundrect
@@ -21993,6 +26517,8 @@
 			(layers "B.Cu")
 			(roundrect_rratio 0.14285714)
 			(net "REG2_L1")
+			(pinfunction "L1_11")
+			(pintype "passive")
 			(uuid "71a07650-e5bc-497e-9298-3aed276960c4")
 		)
 		(pad "12" smd custom
@@ -22000,6 +26526,8 @@
 			(size 0.05 0.05)
 			(layers "B.Cu")
 			(net "SYS")
+			(pinfunction "VIN_12")
+			(pintype "power_in")
 			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
@@ -22021,6 +26549,8 @@
 			(size 0.05 0.05)
 			(layers "B.Cu")
 			(net "SYS")
+			(pinfunction "VIN_13")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(options
 				(clearance outline)
@@ -22043,6 +26573,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "MOTOR_ARM")
+			(pinfunction "EN_14")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "3bb97f34-9f38-4454-b61b-dc31ae418f1d")
 		)
@@ -22052,6 +26584,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.2)
 			(net "GND")
+			(pinfunction "VSEL_15")
+			(pintype "input")
 			(solder_mask_margin 0.05)
 			(uuid "b25c6177-054d-4209-b63a-e81b78330080")
 		)
@@ -22168,6 +26702,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/6054ab88-2cb8-5cec-a9ac-5cbcafdc2f32")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -22198,6 +26740,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "f8d4ecac-db2f-41e0-b779-0154f5ab175a")
 		)
 		(pad "2" smd roundrect
@@ -22206,6 +26750,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "441c641d-e905-4b93-93da-17af8376e27d")
 		)
 		(embedded_fonts no)
@@ -22279,11 +26825,11 @@
 			)
 		)
 		(property "Manufacturer Part Number" "ESP32-C3-MINI-1-H4X"
-			(at -12.3 187.7 0)
+			(at -12.3 187.7 270)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "c62914da-f68b-4c71-808b-649fe01a0663")
+			(uuid "e8cb8258-c28b-405e-9abb-48ead0c467d5")
 			(effects
 				(font
 					(size 1 1)
@@ -22376,20 +26922,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer Part Number" "ESP32-C3-MINI-1-H4X"
-			(at -12.3 187.7 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "e8cb8258-c28b-405e-9abb-48ead0c467d5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "PlacementStatus" "R15 routed flange candidate / NOT FABRICATION"
 			(at -12.3 187.7 270)
 			(unlocked yes)
@@ -22419,6 +26951,18 @@
 			)
 		)
 		(path "/4de10528-269c-50c3-9cf4-1171b9e7fcb5/de6fd163-c3d3-5721-a3a0-6bc7eea1c9a7")
+		(sheetname "/Radio, MCU and controls/")
+		(sheetfile "sheets/03-control.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "12" "13" "6" "18" "19" "20" "21" "16" "30" "35" "34" "33" "32"
+					"29" "28" "25" "24" "17" "15" "10" "9" "7" "4" "3" "8" "5" "22" "23"
+					"26" "27" "31" "1" "14" "11" "2" "36" "37" "38" "39" "40" "41" "42"
+					"43" "44" "45" "46" "47" "48" "49" "50" "51" "52" "53"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -22470,6 +27014,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_1")
+			(pintype "power_in")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "7437a641-b4c3-4dfd-83b6-453ba5b5248d")
@@ -22479,6 +27025,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "cadc997d-c0b4-418b-b62c-8ab016bab5c3")
@@ -22488,6 +27036,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "3V3")
+			(pinfunction "3V3_3")
+			(pintype "power_in")
 			(solder_mask_margin 0.04)
 			(uuid "f84526f7-6107-465e-9f0e-907bbe111f42")
 		)
@@ -22496,6 +27046,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad4)")
+			(pinfunction "NC_4")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "e35cc2c5-bae3-40e3-9717-458b22c98d43")
 		)
@@ -22504,6 +27056,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "STRAP2")
+			(pinfunction "GPIO2_STRAP_5")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "1124fbb7-c8c1-4bd2-85ab-22fbcb8fc80f")
 		)
@@ -22512,6 +27066,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "MODE_N")
+			(pinfunction "GPIO3_6")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "ad175420-beb3-4356-aca4-0814d03b5645")
 		)
@@ -22520,6 +27076,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad7)")
+			(pinfunction "NC_7")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "e589992d-fb40-4ad4-9f18-608e8ca7fce7")
 		)
@@ -22528,6 +27086,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "MCU_EN")
+			(pinfunction "EN_8")
+			(pintype "input")
 			(solder_mask_margin 0.04)
 			(uuid "e029b9eb-ad64-4da6-900f-5305adef0417")
 		)
@@ -22536,6 +27096,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad9)")
+			(pinfunction "NC_9")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "d0866c48-ed1c-41d8-91c0-beaf86419a9c")
 		)
@@ -22544,6 +27106,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad10)")
+			(pinfunction "NC_10")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "2c25af6a-0986-46f3-9423-572cce7dba6e")
 		)
@@ -22552,6 +27116,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_11")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "47aea87b-c5a6-41ab-90ab-b4ae4183e003")
@@ -22561,6 +27127,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "VBAT_ADC")
+			(pinfunction "GPIO0_ADC_12")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "c098de56-ab43-4b00-8f70-9b54501e115b")
 		)
@@ -22569,6 +27137,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "POWER_N")
+			(pinfunction "GPIO1_13")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "b4f7347f-a448-4346-afe7-bd4351b8f57f")
 		)
@@ -22577,6 +27147,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_14")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "13587972-e753-4ac0-8b67-0555902e36a9")
@@ -22586,6 +27158,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad15)")
+			(pinfunction "NC_15")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "611a5f6d-8f88-4c45-889a-c6b98ea84172")
 		)
@@ -22594,6 +27168,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "TIP_EXC_EN")
+			(pinfunction "GPIO10_16")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "8a2016c0-0b42-451d-bd90-60d2b699b56d")
 		)
@@ -22602,6 +27178,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad17)")
+			(pinfunction "NC_17")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "03091477-8362-416d-bb69-55e5157f7f8d")
 		)
@@ -22610,6 +27188,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "I2C_SDA")
+			(pinfunction "GPIO4_18")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "259c1e18-de85-4300-800e-7e3b331bcc56")
 		)
@@ -22618,6 +27198,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "I2C_SCL")
+			(pinfunction "GPIO5_19")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "d7fa572e-d515-4c6c-a0f0-0f64521e1500")
 		)
@@ -22626,6 +27208,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "MOTOR_PWM")
+			(pinfunction "GPIO6_20")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "7c143241-01bb-4245-89d0-88587b99b99d")
 		)
@@ -22634,6 +27218,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "MOTOR_ARM")
+			(pinfunction "GPIO7_21")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "274e17ce-d88e-45f9-a3d6-5d29c74b0066")
 		)
@@ -22642,6 +27228,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "STRAP8")
+			(pinfunction "GPIO8_STRAP_22")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "1b080d50-c5c0-4805-a5f2-1ed6074f65ef")
 		)
@@ -22650,6 +27238,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "BOOT_N")
+			(pinfunction "GPIO9_BOOT_23")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "1c869c64-b219-4302-8e73-9df6fc297c81")
 		)
@@ -22658,6 +27248,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad24)")
+			(pinfunction "NC_24")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "b0b48ddf-5e4a-49f4-9482-33f8a4c7b9ba")
 		)
@@ -22666,6 +27258,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad25)")
+			(pinfunction "NC_25")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "b16e5016-594e-487d-818b-f3df75c7e67d")
 		)
@@ -22674,6 +27268,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "USB_DM")
+			(pinfunction "GPIO18_USB_D-_26")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "7217abd3-b333-4c61-b271-127e4dea48f2")
 		)
@@ -22682,6 +27278,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "USB_DP")
+			(pinfunction "GPIO19_USB_D+_27")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "e076d94b-5ab5-4e45-8e1a-616c0aaadab8")
 		)
@@ -22690,6 +27288,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad28)")
+			(pinfunction "NC_28")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "1a1674e1-7a4a-477e-a67f-d69de0a11046")
 		)
@@ -22698,6 +27298,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad29)")
+			(pinfunction "NC_29")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "ebd5da2c-2d95-4a21-b315-f0e406f24302")
 		)
@@ -22706,6 +27308,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "DOCK_PRESENT_N")
+			(pinfunction "GPIO20_RXD_30")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "c979e158-cdbe-42ce-9702-6dc5203d0e95")
 		)
@@ -22714,6 +27318,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "UART_TX")
+			(pinfunction "GPIO21_TXD_31")
+			(pintype "bidirectional")
 			(solder_mask_margin 0.04)
 			(uuid "18e58dba-8880-40df-bc9a-01d1ab81999b")
 		)
@@ -22722,6 +27328,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad32)")
+			(pinfunction "NC_32")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "ef9f33cc-3c66-44dc-ae41-333fb749c006")
 		)
@@ -22730,6 +27338,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad33)")
+			(pinfunction "NC_33")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "44d822c7-38be-4aad-95b8-5b69596b4ff4")
 		)
@@ -22738,6 +27348,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad34)")
+			(pinfunction "NC_34")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "f6da5367-a1a4-4d08-a542-74ec5208ef53")
 		)
@@ -22746,6 +27358,8 @@
 			(size 0.8 0.4)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "unconnected-(U6-NC-Pad35)")
+			(pinfunction "NC_35")
+			(pintype "no_connect")
 			(solder_mask_margin 0.04)
 			(uuid "ea61bc66-0d1c-4117-9c4d-dd715ce2fe9e")
 		)
@@ -22754,6 +27368,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_36")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "4641be0e-628a-446c-b09b-019b6a3bce02")
@@ -22763,6 +27379,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_37")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "3b2cec93-b3a1-4087-941a-f7221b2f0dce")
@@ -22772,6 +27390,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_38")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "f106b05f-d2d3-4b62-af17-fd6f00e9cf50")
@@ -22781,6 +27401,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_39")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "ca13759d-00be-4885-9ef8-3ed1efc9b97e")
@@ -22790,6 +27412,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_40")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "7e64a4da-588d-48f1-b554-0c8b24bb8583")
@@ -22799,6 +27423,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_41")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "20741386-d013-4498-9b45-e9c97e2bee6f")
@@ -22808,6 +27434,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_42")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "deb9809b-d5ee-48bf-b146-d81475c8d815")
@@ -22817,6 +27445,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_43")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "31feb39b-7a57-480a-a67f-1ae45fb80f5e")
@@ -22826,6 +27456,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_44")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "4f5c6970-9c4a-463b-b855-130f82f63ac7")
@@ -22835,6 +27467,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_45")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "aff49462-d608-4842-8f30-77506aa33241")
@@ -22844,6 +27478,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_46")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "3329a219-adf6-4610-8406-47a80840d299")
@@ -22853,6 +27489,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_47")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "0234490b-b122-4ebc-a2d5-4ceda43c51dc")
@@ -22862,6 +27500,8 @@
 			(size 0.4 0.8)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_48")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "14b2f493-d11c-492d-a7ea-cb9db18f7281")
@@ -22871,6 +27511,8 @@
 			(size 1.45 1.45)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
+			(pinfunction "GND_49")
+			(pintype "passive")
 			(zone_connect 2)
 			(uuid "a22e233b-4fc0-46b0-a21d-92f0ad4a9398")
 		)
@@ -22879,6 +27521,8 @@
 			(size 1.45 1.45)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
+			(pinfunction "GND_49")
+			(pintype "passive")
 			(zone_connect 2)
 			(uuid "4e0c1ed9-47fc-4613-943f-832ec1d7ebb3")
 		)
@@ -22887,6 +27531,8 @@
 			(size 0.05 0.05)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
+			(pinfunction "GND_49")
+			(pintype "passive")
 			(zone_connect 2)
 			(thermal_bridge_angle 45)
 			(options
@@ -22909,6 +27555,8 @@
 			(size 1.45 1.45)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
+			(pinfunction "GND_49")
+			(pintype "passive")
 			(zone_connect 2)
 			(uuid "936e193d-be8b-4b6d-9e2d-0a737b1e4bd7")
 		)
@@ -22917,6 +27565,8 @@
 			(size 1.45 1.45)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
+			(pinfunction "GND_49")
+			(pintype "passive")
 			(zone_connect 2)
 			(uuid "d1bf90d4-81ac-4a0d-bd9b-f631a670b92d")
 		)
@@ -22925,6 +27575,8 @@
 			(size 1.45 1.45)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
+			(pinfunction "GND_49")
+			(pintype "passive")
 			(zone_connect 2)
 			(uuid "8daa69bc-4385-4527-8d13-1b43e3d20b72")
 		)
@@ -22933,6 +27585,8 @@
 			(size 1.45 1.45)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
+			(pinfunction "GND_49")
+			(pintype "passive")
 			(zone_connect 2)
 			(uuid "37038531-1723-47fd-9f2d-c89c647b76a8")
 		)
@@ -22941,6 +27595,8 @@
 			(size 1.45 1.45)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
+			(pinfunction "GND_49")
+			(pintype "passive")
 			(zone_connect 2)
 			(uuid "8c02cbe5-0c9b-4259-8e0e-d8d73fadb079")
 		)
@@ -22949,6 +27605,8 @@
 			(size 1.45 1.45)
 			(layers "B.Cu" "B.Mask")
 			(net "GND")
+			(pinfunction "GND_49")
+			(pintype "passive")
 			(zone_connect 2)
 			(uuid "ecab3f22-0845-49fc-80e1-38b614ba831c")
 		)
@@ -22957,6 +27615,8 @@
 			(size 0.7 0.7)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_50")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "f6c7185e-f94e-409f-9f43-9638c190cd0a")
@@ -22966,6 +27626,8 @@
 			(size 0.7 0.7)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_51")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "fd669f93-2252-47c2-b4a4-200768e76195")
@@ -22975,6 +27637,8 @@
 			(size 0.7 0.7)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_52")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "e53cc696-1a51-48a1-8b58-fe5e7f2a7865")
@@ -22984,6 +27648,8 @@
 			(size 0.7 0.7)
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "GND")
+			(pinfunction "GND_53")
+			(pintype "passive")
 			(solder_mask_margin 0.04)
 			(zone_connect 2)
 			(uuid "5afe7ebb-1eed-45fb-995a-154dd52ff57b")
@@ -23159,6 +27825,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/250f2576-d668-5a81-ab85-2c1715d8d737")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -23189,6 +27863,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "MOTOR_3V7")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "d6597951-0ad1-4e9a-9237-28ff54b0cfc3")
 		)
 		(pad "2" smd roundrect
@@ -23197,6 +27873,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "13388ad2-7799-4832-960b-acd7b94775b7")
 		)
 		(embedded_fonts no)
@@ -23312,6 +27990,14 @@
 			)
 		)
 		(path "/177b4981-c584-5394-a79d-932476b2a253/fcb637fb-3056-5977-960d-2868ae2609dd")
+		(sheetname "/Motor and hardware inhibit/")
+		(sheetfile "sheets/02-motor.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -23342,6 +28028,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "SYS")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "15c01ee5-a92a-4c1b-829f-711822fc2740")
 		)
 		(pad "2" smd roundrect
@@ -23350,6 +28038,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.1)
 			(net "REG2_PS")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "23e7f9b2-bc36-44e3-aaf1-1b5d2069b7c4")
 		)
 		(embedded_fonts no)
@@ -23492,6 +28182,14 @@
 			)
 		)
 		(path "/20197bba-f17c-5b8c-ac90-afb70402abe9/0b01805a-df79-5e18-8e00-dee44995a74f")
+		(sheetname "/Tip and pack temperature ADC/")
+		(sheetfile "sheets/04-analog-sensors.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23672,6 +28370,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "TIP_NTC")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "e9667500-7fd6-4901-82a7-da3611b99590")
 		)
 		(pad "2" smd roundrect
@@ -23680,6 +28380,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "999da298-d219-4cd9-aa4a-04a0c57c2b87")
 		)
 		(pad "MP" smd roundrect
@@ -23838,6 +28540,14 @@
 			)
 		)
 		(path "/6e114022-030f-5f1f-b243-3744e289d51c/46876b43-82aa-523b-84d2-1b01d2f91dc5")
+		(sheetname "/Independent hardware charge guard/")
+		(sheetfile "sheets/05-charge-guard.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23958,6 +28668,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "VBUS_CHG")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "804589a3-a978-4bbc-9c40-d83b78c98414")
 		)
 		(pad "2" smd roundrect
@@ -23966,6 +28678,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_TEMP_OK")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "d3155622-4d1f-4f67-aec7-c9dc448c6926")
 		)
 		(embedded_fonts no)
@@ -24082,6 +28796,14 @@
 			)
 		)
 		(path "/0e1734e7-6479-5038-8bf4-20788a49f023/d4562c68-4ab7-517c-85f3-d2ef605af66c")
+		(sheetname "/Power path and 3V3/")
+		(sheetfile "sheets/01-power.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24202,6 +28924,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "VBUS_CHG")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "16056ea1-f7d0-431d-a477-4c6bf086cf6d")
 		)
 		(pad "2" smd roundrect
@@ -24210,6 +28934,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "CHARGE_CE_N")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "db2c92d3-2ea4-41d4-9904-83edb6d60436")
 		)
 		(embedded_fonts no)
@@ -24756,14 +29482,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "9cb6cd4a-14d2-4659-a3f9-4b68b44a5966")
-	)
-	(segment
-		(start 92.7 104.9)
-		(end 91.7 104.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "a19f496d-eed1-4adf-87b3-fe070d865710")
 	)
 	(segment
 		(start 115.9 100.8)
@@ -26510,24 +31228,6 @@
 		(filling no)
 		(net "GND")
 		(uuid "f9e59429-410e-4ee9-9b41-91d108552e66")
-	)
-	(via
-		(at 91.7 104.9)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "GND")
-		(uuid "fab5e2b7-0e44-471a-bf29-a24944d243c2")
 	)
 	(via
 		(at 82.124 95.819)
@@ -39760,12 +44460,38 @@
 		(uuid "48e6e727-1b76-45a8-bd4c-31dc44ef47a7")
 	)
 	(segment
+		(start 92.7 104.9)
+		(end 91.7 104.9)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "CHARGE_STATUS_N")
+		(uuid "a19f496d-eed1-4adf-87b3-fe070d865710")
+	)
+	(segment
 		(start 115.75 101.9)
 		(end 114.01 101.9)
 		(width 0.15)
 		(layer "F.Cu")
 		(net "CHARGE_STATUS_N")
 		(uuid "d41736c8-3bde-4bf4-8c12-b91c68787512")
+	)
+	(via
+		(at 91.7 104.9)
+		(size 0.45)
+		(drill 0.2)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "CHARGE_STATUS_N")
+		(uuid "fab5e2b7-0e44-471a-bf29-a24944d243c2")
 	)
 	(segment
 		(start 89.75 92.7377)
