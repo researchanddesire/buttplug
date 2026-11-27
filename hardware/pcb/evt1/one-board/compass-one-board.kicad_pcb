@@ -4248,7 +4248,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ca6f688e-d019-4e06-b13b-3a5a8bb5d31f")
+			(uuid "f1c9528a-bc4f-4c5b-acb4-135d24017a47")
 			(effects
 				(font
 					(size 1 1)
@@ -4261,7 +4261,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d9aa2ab5-8d49-4040-8f70-bbab1bd2c5b5")
+			(uuid "e947b8eb-c15e-491e-b3d7-f1aadfecda3c")
 			(effects
 				(font
 					(size 1 1)
@@ -4274,7 +4274,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "65164d90-e4af-4ccf-b0bb-1db48353ad6c")
+			(uuid "d07097f2-adc5-46ed-bb8e-1281d898d26d")
 			(effects
 				(font
 					(size 1 1)
@@ -4291,7 +4291,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr exclude_from_bom)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.4 0.3)
@@ -4551,7 +4551,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ddaf3598-43ac-4bd1-94a0-ec8e2c21cef6")
+			(uuid "3e581393-da3e-4629-9f2d-3602466cf872")
 			(effects
 				(font
 					(size 1 1)
@@ -4564,7 +4564,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "11a8d42c-d5a7-4105-9d76-43184d662d2e")
+			(uuid "79f8c776-7887-415e-9374-27587a2455de")
 			(effects
 				(font
 					(size 1 1)
@@ -4577,7 +4577,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f46b1f55-3d00-46a9-9c2d-4f5fd1daa6d6")
+			(uuid "d53d0947-c2d7-46bb-b53b-d1d12b3eccb1")
 			(effects
 				(font
 					(size 1 1)
@@ -4590,7 +4590,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c0def584-ab09-4fe7-a06e-c72348f5932d")
+			(uuid "ab2bc39a-07ee-46ae-b325-46b57c757852")
 			(effects
 				(font
 					(size 1 1)
@@ -4607,7 +4607,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_bom)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.55 -0.9)
@@ -12032,7 +12032,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa61dae1-d22a-4426-a47e-a17fea6a2012")
+			(uuid "a753bca1-76b5-4b30-9860-c73ef39b466a")
 			(effects
 				(font
 					(size 1 1)
@@ -12045,7 +12045,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "97309f39-ba1a-4dc4-8cd7-b225a4e64e04")
+			(uuid "efcd114a-7203-4f24-9200-e44f996900e5")
 			(effects
 				(font
 					(size 1 1)
@@ -12058,7 +12058,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6c9f1371-9387-49b6-8512-2fcd5ff11bf8")
+			(uuid "892a2ebb-e4e6-41d7-989c-25cfddd51c93")
 			(effects
 				(font
 					(size 1 1)
@@ -12071,7 +12071,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "372f4c3c-9a86-42cc-b942-b8a290e9b8e0")
+			(uuid "55793976-3db5-446b-9c00-e9f68ca377bf")
 			(effects
 				(font
 					(size 1 1)
@@ -12088,7 +12088,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd exclude_from_bom)
+		(attr smd exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -1.55 -0.9)
@@ -44548,14 +44548,6 @@
 		(uuid "958ee1a9-b5da-451f-8184-07e2a5936849")
 	)
 	(segment
-		(start 92.7 104.9)
-		(end 91.7 104.9)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "CHARGE_STATUS_N")
-		(uuid "a19f496d-eed1-4adf-87b3-fe070d865710")
-	)
-	(segment
 		(start 94.475 106.071312)
 		(end 93.303688 104.9)
 		(width 0.15)
@@ -44658,24 +44650,6 @@
 		(filling no)
 		(net "CHARGE_STATUS_N")
 		(uuid "d27b485f-9ee3-41a2-aed6-f521b6bacf7e")
-	)
-	(via
-		(at 91.7 104.9)
-		(size 0.45)
-		(drill 0.2)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "CHARGE_STATUS_N")
-		(uuid "fab5e2b7-0e44-471a-bf29-a24944d243c2")
 	)
 	(segment
 		(start 98.7875 104.477562)
