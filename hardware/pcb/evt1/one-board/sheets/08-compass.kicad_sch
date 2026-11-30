@@ -630,10 +630,6 @@
 		(at 68.58 81.28)
 		(uuid "6daa5dcc-9c02-5840-b72d-3e8215af3a0c")
 	)
-	(no_connect
-		(at 109.22 81.28)
-		(uuid "7c555c0e-0ca5-59f2-a420-77b025bf97e9")
-	)
 	(wire
 		(pts
 			(xy 68.58 76.2) (xy 63.5 76.2)
@@ -1168,6 +1164,38 @@
 		(uuid "d225cbed-efd9-5183-bd96-970ee43ab588")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 160.02 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 109.22 81.28) (xy 116.84 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1452ed75-7f19-471a-92cc-b38a22b25daa")
+	)
+	(global_label "CHG_EN1"
+		(shape output)
+		(at 116.84 81.28 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "fff4a0e4-59dd-4b09-8d20-f005cfd855f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 116.84 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
