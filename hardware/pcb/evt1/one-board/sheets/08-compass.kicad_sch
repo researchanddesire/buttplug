@@ -626,6 +626,10 @@
 		(at 109.22 76.2)
 		(uuid "45459f88-fb99-564c-bedb-06c6793f957c")
 	)
+	(no_connect
+		(at 109.22 81.28)
+		(uuid "549874d2-67b2-4fe5-b31d-9343c3562bcd")
+	)
 	(wire
 		(pts
 			(xy 68.58 76.2) (xy 63.5 76.2)
@@ -795,6 +799,16 @@
 			(type default)
 		)
 		(uuid "ee447b54-9988-516b-9162-6febffc75874")
+	)
+	(wire
+		(pts
+			(xy 68.58 81.28) (xy 60.96 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6dce3c0-cf93-4258-8791-4aaf48d3348e")
 	)
 	(global_label "GND"
 		(shape input)
@@ -1148,42 +1162,6 @@
 			)
 		)
 	)
-	(global_label "3V3"
-		(shape input)
-		(at 160.02 76.2 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left)
-		)
-		(uuid "d225cbed-efd9-5183-bd96-970ee43ab588")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 160.02 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 109.22 81.28)
-		(uuid "549874d2-67b2-4fe5-b31d-9343c3562bcd")
-	)
-	(wire
-		(pts
-			(xy 68.58 81.28) (xy 60.96 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f6dce3c0-cf93-4258-8791-4aaf48d3348e")
-	)
 	(global_label "CHG_EN1"
 		(shape output)
 		(at 60.96 81.28 180)
@@ -1196,6 +1174,28 @@
 		(uuid "b74979dd-afed-4ec1-8527-49fd3e4df76d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 60.96 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape input)
+		(at 160.02 76.2 0)
+		(effects
+			(font
+				(size 1.016 1.016)
+			)
+			(justify left)
+		)
+		(uuid "d225cbed-efd9-5183-bd96-970ee43ab588")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 160.02 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1765,7 +1765,7 @@
 				)
 			)
 		)
-		(property "ReviewNote" "INT1_XL drives BQ24074 EN1/EN2 (CHG_EN1): push-pull, low at reset; firmware raises it through the Z-high interrupt generator (threshold 0, 400 Hz ODR) to put the charger in USB suspend when the USB bus idles. R94 100k pulldown keeps USB100 when 3V3 is absent."
+		(property "ReviewNote" "INT_MAG/DRDY drives BQ24074 EN1/EN2 (CHG_EN1): high-impedance until CFG_REG_C_M.INT_MAG is set, so R94 100k holds USB100 at reset; firmware enables the magnetometer threshold interrupt (threshold 0, active high, 100 Hz while driven) to put the charger in USB suspend when the USB bus idles."
 			(at 88.9 68.58 0)
 			(hide yes)
 			(show_name no)
