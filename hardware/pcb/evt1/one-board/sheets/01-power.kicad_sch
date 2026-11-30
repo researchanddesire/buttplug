@@ -2888,16 +2888,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 152.4) (xy 120.65 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f1456d6-d455-4387-9330-261c5db0cfa1")
-	)
-	(wire
-		(pts
 			(xy 95.25 157.48) (xy 90.17 157.48)
 		)
 		(stroke
@@ -3125,6 +3115,16 @@
 			(type default)
 		)
 		(uuid "7486d9a0-9323-5fad-b1dd-e31d568c94fb")
+	)
+	(wire
+		(pts
+			(xy 115.57 154.94) (xy 125.73 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "752f63b5-43dc-4e93-ba93-ca96fad8ff0e")
 	)
 	(wire
 		(pts
@@ -3418,16 +3418,6 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 154.94) (xy 120.65 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8b6e06b-be3a-4d8d-98d6-085592b4778d")
-	)
-	(wire
-		(pts
 			(xy 172.72 218.44) (xy 172.72 213.36)
 		)
 		(stroke
@@ -3485,6 +3475,16 @@
 			(type default)
 		)
 		(uuid "ed6125a7-3a85-51ca-a781-4d01b8c117e0")
+	)
+	(wire
+		(pts
+			(xy 115.57 152.4) (xy 125.73 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eefecab8-9013-48dc-b8dd-5bf0bb3fe95d")
 	)
 	(wire
 		(pts
@@ -3674,6 +3674,7 @@
 		(uuid "06d2aded-32cf-4ab8-a81b-1022c7f5a8ef")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3959,6 +3960,7 @@
 		(uuid "1a3d07ab-2132-431b-b7f4-b497643cd9b4")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3980,6 +3982,7 @@
 		(uuid "2185cb7f-45e2-4735-a1a6-249017b2a3b8")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4297,6 +4300,27 @@
 			)
 		)
 	)
+	(global_label "CHG_EN2"
+		(shape passive)
+		(at 125.73 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "565de57a-59f9-426e-a66a-a5ccbbe5fa38")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "SYS"
 		(shape input)
 		(at 96.52 236.22 180)
@@ -4463,6 +4487,7 @@
 		(uuid "762b5241-524e-4e17-aac4-288344b6c352")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4506,6 +4531,7 @@
 		(uuid "83072108-4fca-481a-9155-9041dc586729")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4593,6 +4619,7 @@
 		(uuid "94b8ccce-2eba-4b67-bd60-c71377284456")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4614,6 +4641,7 @@
 		(uuid "94e9cff4-f2b8-4a27-ac1c-d6b65dcb9734")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4689,27 +4717,6 @@
 			)
 		)
 	)
-	(global_label "CHG_EN1"
-		(shape passive)
-		(at 120.65 152.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a537f18c-32c3-438c-a594-1140d9b3b1f7")
-		(property "Intersheetrefs" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "CHARGE_CE_N"
 		(shape input)
 		(at 96.52 99.06 180)
@@ -4776,6 +4783,27 @@
 			)
 		)
 	)
+	(global_label "CHG_EN1"
+		(shape passive)
+		(at 125.73 152.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a8bb9bb6-a267-46e8-b75c-2a82c32da1e9")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GND"
 		(shape input)
 		(at 147.32 109.22 0)
@@ -4811,27 +4839,6 @@
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 55.88 220.98 0)
 			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CHG_EN2"
-		(shape passive)
-		(at 120.65 154.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b7452a83-66a4-46cc-857a-80095e487781")
-		(property "Intersheetrefs" ""
-			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4919,6 +4926,7 @@
 		(uuid "c2521baa-7ca0-4d3d-82ac-9cbf73a7e16a")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4962,6 +4970,7 @@
 		(uuid "c4dc4ffe-8438-4c11-9826-bfd6739ae99b")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5093,6 +5102,7 @@
 		(uuid "d7e3170d-c5bd-4e43-b980-2e0c960d623a")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5114,6 +5124,7 @@
 		(uuid "daab62ed-b52b-47ec-9277-3a3e9d23dc71")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5179,6 +5190,7 @@
 		(uuid "e6625293-9d8c-4aec-9df5-cb963e624276")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5244,6 +5256,7 @@
 		(uuid "e91abc5d-03aa-4378-ac55-2c0f4b1fa78b")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5287,6 +5300,7 @@
 		(uuid "f819079c-ca1b-4f0e-a241-969afe653d1d")
 		(property "Intersheetrefs" ""
 			(at 0 0 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5724,18 +5738,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Murata"
 			(at 171.45 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "AssemblyDomain" "MAIN_T"
 			(at 171.45 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "71a2dae8-f240-498a-aa00-4cf3dc754832")
@@ -7326,18 +7355,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Vishay"
 			(at 140.97 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "AssemblyDomain" "MAIN_T"
 			(at 140.97 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
 			(uuid "1f709395-d7a6-43b5-a3c4-e62964e085c8")
@@ -7424,36 +7468,66 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 105.41 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "LCSC Part Number" "C181499"
 			(at 105.41 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "DesignStatus" "CANDIDATE — NOT RELEASED"
 			(at 105.41 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "AssemblyDomain" "MAIN_T"
 			(at 105.41 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "ReviewNote" "All P ports are inputs at reset; R94/R95 pulldowns give BQ24074 USB100 until firmware writes P0/P1. ADDR low = I2C 0x20. INT unused."
 			(at 105.41 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "17"
 			(uuid "c94102f4-c74b-492c-b0a2-49157b66e6e1")
@@ -8916,18 +8990,33 @@
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "Manufacturer" "Vishay"
 			(at 156.21 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(property "AssemblyDomain" "MAIN_T"
 			(at 156.21 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
 			(uuid "1f20ee3e-a668-4905-9c1c-09fd26bff2c8")
