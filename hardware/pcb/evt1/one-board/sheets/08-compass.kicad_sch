@@ -642,6 +642,16 @@
 	)
 	(wire
 		(pts
+			(xy 109.22 81.28) (xy 116.84 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1452ed75-7f19-471a-92cc-b38a22b25daa")
+	)
+	(wire
+		(pts
 			(xy 109.22 55.88) (xy 114.3 55.88)
 		)
 		(stroke
@@ -1173,16 +1183,6 @@
 				)
 			)
 		)
-	)
-	(wire
-		(pts
-			(xy 109.22 81.28) (xy 116.84 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1452ed75-7f19-471a-92cc-b38a22b25daa")
 	)
 	(global_label "CHG_EN1"
 		(shape output)
@@ -1765,7 +1765,7 @@
 				)
 			)
 		)
-		(property "ReviewNote" ""
+		(property "ReviewNote" "INT1_XL drives BQ24074 EN1/EN2 (CHG_EN1): push-pull, low at reset; firmware raises it through the Z-high interrupt generator (threshold 0, 400 Hz ODR) to put the charger in USB suspend when the USB bus idles. R94 100k pulldown keeps USB100 when 3V3 is absent."
 			(at 88.9 68.58 0)
 			(hide yes)
 			(show_name no)

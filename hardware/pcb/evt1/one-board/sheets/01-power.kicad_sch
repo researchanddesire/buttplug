@@ -2898,6 +2898,7 @@
 	(global_label "CHG_EN1"
 		(shape passive)
 		(at 96.52 93.98 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2906,7 +2907,7 @@
 		)
 		(uuid "0115d051-dd5d-4015-b013-bb3037793fd9")
 		(property "Intersheetrefs" ""
-			(at 0 0 0)
+			(at 86.119 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2914,6 +2915,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 	)
@@ -5648,7 +5650,7 @@
 				)
 			)
 		)
-		(property "ReviewNote" "EN1 and EN2 tied (CHG_EN1), driven by U94 P0 with R94 100k pulldown: USB100 at reset, charger suspend by firmware; TMR/ITERM intentionally open for factory defaults; CE high disables charge"
+		(property "ReviewNote" "EN1 and EN2 tied (CHG_EN1), driven by U81 INT1_XL with R94 100k pulldown: USB100 at reset, charger suspend by firmware; TMR/ITERM intentionally open for factory defaults; CE high disables charge"
 			(at 121.92 101.6 0)
 			(hide yes)
 			(show_name no)
