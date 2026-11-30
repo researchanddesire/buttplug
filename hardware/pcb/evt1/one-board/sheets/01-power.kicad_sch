@@ -2553,121 +2553,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "R_2"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 3.81 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R"
-				(at 3.81 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_2_0_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_2_1_1"
-				(pin passive line
-					(at 0 5.08 270)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 	)
 	(text "Body / dock and power interfaces / partitioned native R0 circuit; physical placement R12I. No fabrication or operating release."
 		(exclude_from_sim no)
@@ -2699,6 +2584,10 @@
 	(no_connect
 		(at 101.6 114.3)
 		(uuid "2888355f-34b3-5004-8138-f709ccf6d940")
+	)
+	(no_connect
+		(at 115.57 154.94)
+		(uuid "2a82f74b-ec2f-4982-8e39-49607d2c14c4")
 	)
 	(no_connect
 		(at 95.25 162.56)
@@ -2938,16 +2827,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 154.94) (xy 156.21 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fdf047f-5b54-4b4f-92b6-a9c0918e79a4")
-	)
-	(wire
-		(pts
 			(xy 142.24 266.7) (xy 147.32 266.7)
 		)
 		(stroke
@@ -3115,16 +2994,6 @@
 			(type default)
 		)
 		(uuid "7486d9a0-9323-5fad-b1dd-e31d568c94fb")
-	)
-	(wire
-		(pts
-			(xy 115.57 154.94) (xy 125.73 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "752f63b5-43dc-4e93-ba93-ca96fad8ff0e")
 	)
 	(wire
 		(pts
@@ -3578,16 +3447,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 165.1) (xy 156.21 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdc9a27b-6ce2-49e9-99ea-523f6401a2ea")
-	)
-	(wire
-		(pts
 			(xy 335.28 295.91) (xy 335.28 300.99)
 		)
 		(stroke
@@ -3595,6 +3454,27 @@
 			(type default)
 		)
 		(uuid "fffcdf33-e424-5f1b-bede-0466a0297c14")
+	)
+	(global_label "CHG_EN1"
+		(shape passive)
+		(at 96.52 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0115d051-dd5d-4015-b013-bb3037793fd9")
+		(property "Intersheetrefs" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(global_label "CHG_ILIM"
 		(shape input)
@@ -3970,28 +3850,6 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
-		(at 156.21 170.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2185cb7f-45e2-4735-a1a6-249017b2a3b8")
-		(property "Intersheetrefs" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "3V3"
 		(shape input)
 		(at 279.4 129.54 0)
@@ -4300,27 +4158,6 @@
 			)
 		)
 	)
-	(global_label "CHG_EN2"
-		(shape passive)
-		(at 125.73 154.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "565de57a-59f9-426e-a66a-a5ccbbe5fa38")
-		(property "Intersheetrefs" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "SYS"
 		(shape input)
 		(at 96.52 236.22 180)
@@ -4509,28 +4346,6 @@
 		(uuid "76cc45f0-5d82-5b6c-88d6-d454bfbde4ad")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 243.84 281.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CHG_EN2"
-		(shape passive)
-		(at 96.52 93.98 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "83072108-4fca-481a-9155-9041dc586729")
-		(property "Intersheetrefs" ""
-			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4904,28 +4719,6 @@
 		(uuid "ba8c089c-2407-5dd7-8bf3-9b483ab9ea21")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 96.52 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "CHG_EN2"
-		(shape passive)
-		(at 156.21 149.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c2521baa-7ca0-4d3d-82ac-9cbf73a7e16a")
-		(property "Intersheetrefs" ""
-			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6718,7 +6511,7 @@
 				)
 			)
 		)
-		(property "ReviewNote" "EN1/EN2 driven by U94 P0/P1 with R94/R95 100k pulldowns: USB100 at reset, USB500 or suspend by firmware; TMR/ITERM intentionally open for factory defaults; CE high disables charge"
+		(property "ReviewNote" "EN1 and EN2 tied (CHG_EN1), driven by U94 P0 with R94 100k pulldown: USB100 at reset, charger suspend by firmware; TMR/ITERM intentionally open for factory defaults; CE high disables charge"
 			(at 121.92 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7518,7 +7311,7 @@
 				)
 			)
 		)
-		(property "ReviewNote" "All P ports are inputs at reset; R94/R95 pulldowns give BQ24074 USB100 until firmware writes P0/P1. ADDR low = I2C 0x20. INT unused."
+		(property "ReviewNote" "All P ports are inputs at reset; R94 100k pulldown gives BQ24074 USB100 until firmware writes P0, which drives EN1 and EN2 together (00 USB100, 11 suspend). ADDR low = I2C 0x20. INT and P1-P7 unused."
 			(at 105.41 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -8915,119 +8708,6 @@
 			(project "compass-one-board"
 				(path "/6cd3f177-dbbc-5f4d-ae7f-8944df2c05b1/0e1734e7-6479-5038-8bf4-20788a49f023"
 					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "R_2")
-		(lib_id "PrototypeR0:R")
-		(at 156.21 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ff4d448a-942b-4b08-84af-fd1c5a2d5676")
-		(property "Reference" "R95"
-			(at 160.02 158.75 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 160.02 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "EVT1:R_0402_1005Metric"
-			(at 156.21 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 156.21 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TNPW0402100KBEED"
-			(at 156.21 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Vishay"
-			(at 156.21 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "AssemblyDomain" "MAIN_T"
-			(at 156.21 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1f20ee3e-a668-4905-9c1c-09fd26bff2c8")
-		)
-		(pin "1"
-			(uuid "5fbb92ce-4573-4a4e-b7b0-6aa5625a8b76")
-		)
-		(instances
-			(project "compass-one-board"
-				(path "/6cd3f177-dbbc-5f4d-ae7f-8944df2c05b1/0e1734e7-6479-5038-8bf4-20788a49f023"
-					(reference "R95")
 					(unit 1)
 				)
 			)
