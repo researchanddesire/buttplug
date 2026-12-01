@@ -23,7 +23,7 @@ Add one shine-through addressable RGB LED in the plug for charge status and othe
 - Use continuous silicone over the status light, with an internal optical path to the visible flange surface.
 - Create a full-scale inert exterior mockup for Lucy's Bambu P2S with a 0.4 mm nozzle. Keep the current product geometry; use two flat-print halves and loose alignment pins for dry size/handling checks.
 - Width is no longer tied to the 88 x 32 mm flange tray; the flange is redesigned around the new board. Its 32 mm height is set by the 24 AF thin nut's rotation well, not the board.
-- Retain the ESP32 antenna keepout and the J3/J8 connector facing from the first article.
+- Retain the ESP32 antenna keepout and the J3 connector facing from the first article (J8 has since been removed).
 - The nose cap, M18x1 stub, thin nut and the keyed collar socket are unchanged from the manufacturing-layout study. On 2026-11-18 Lucy asked for the body's neck to flow into the bulb without the shoulder crease (tangent contour, revolved 360); the bore transition now follows that outside at 2.2 mm wall, the pack keeps 1.2 mm of room. The study folder is untouched.
 - Flange comfort (2026-11-18): the silicone's body side is one continuous hull: from the side walls it curves in and runs tangent into the neck ramp on the long sides (for the crack) and on the ends; the printed tray under it has an R 10 round-over at the ends and only a small one on the long sides because of the nut well.
 - The dock face carries a raised arrow, the magnetometer calibration reference the first article had. Since 2026-11-20 (Lucy) it points toward the flange end nearest the buttons (-X), which is "up".

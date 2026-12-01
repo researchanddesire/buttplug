@@ -4,17 +4,18 @@
 
 For AJ and other collaborators: start with [Project status](developer-docs/docs/status.md).
 
-Compass is a smart plug and charging dock. The device is a turned stainless
-steel body and nose cap with a cast silicone flange. One 52 × 20 mm board in the
-flange carries the ESP32-C3, charger, motor driver, temperature sensing and
-compass. A protected LiPo and the vibration motor sit in the bulb. The clamshell
-dock charges it through four contacts, connects it to a computer over USB, and
-has a screen, three buttons and UV-C LEDs.
+Compass is a smart plug. The device is a turned stainless steel body and nose
+cap with a cast silicone flange. One 52 × 20 mm board in the flange carries the
+ESP32-C3, charger, motor driver, temperature sensing, compass and an RGB status
+light. A protected LiPo and the vibration motor sit in the bulb. It charges and
+talks USB through four flush contacts on the flange, using a finished USB-C
+magnetic cable. The clamshell charging dock (screen, three buttons, UV-C) is
+deferred.
 
 ![Compass device](developer-docs/docs/assets/device/device-hero.jpg)
 
-**Status:** EVT1 design in CAD and KiCad. The current device and dock still
-need assembly and bench commissioning. See [Project status](developer-docs/docs/status.md).
+**Status:** EVT1 design in CAD and KiCad. The current device still needs
+assembly and bench commissioning; the dock is deferred. See [Project status](developer-docs/docs/status.md).
 
 | Start here | |
 | --- | --- |
