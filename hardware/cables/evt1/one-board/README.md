@@ -11,9 +11,9 @@ flange contacts) and do not apply to this board.
 
 | Source | Interface | Conductors | Stock |
 | --- | --- | --- | --- |
-| `pack-one-board.yml` | Pack's factory JST SH 3P plug into the J2 SM03B header | 3 factory leads (red P+, black P−, white/yellow NTC) | none bought; nominal paths about 70 mm |
-| `motor-one-board.yml` | J3 (SH2 side entry) to the NFP-E1015 motor | 2 × 28 AWG pigtails to the OEM leads | 120 mm blanks; nominal path 98.8 mm |
-| `tip-one-board.yml` | J5 (SH2 side entry, like J3) to the TDK B57540G1103F000 bead | 2 × 32 AWG pigtails to the OEM leads | 150 mm blanks; nominal paths about 130 mm |
+| `pack-one-board.yml` | Pack's factory JST SH 3P plug into the J2 SM03B header | 3 factory leads (red P+, black P−, white/yellow NTC) | none bought; nominal paths about 66 mm |
+| `motor-one-board.yml` | J3 (SH2 side entry) to the NFP-E1015 motor | 2 × 28 AWG pigtails to the OEM leads | 120 mm blanks; nominal paths about 95 mm |
+| `tip-one-board.yml` | J5 (SH2 side entry, like J3) to the TDK B57540G1103F000 bead | 2 × 32 AWG pigtails to the OEM leads | 160 mm blanks; nominal paths about 131 mm |
 | `service-one-board.yml` | J4 (SH6 side entry) to the bench programming fixture | 6 × 28 AWG, bench only | 150 mm blanks; no installed route |
 
 Nominal paths are centreline lengths from the mechanical internals model
@@ -32,11 +32,11 @@ edge. It is assembled by the fab, so nobody solders the battery: plug it in
 after the cap is threaded. Pin 1 is PACK_P (red), 2 GND (black) and 3
 PACK_NTC (white or yellow). There is no polarity standard for 3-pin battery
 plugs, so order that pinout and check it with a meter before the first mate.
-The leads follow the motor wires through the wire trough to the neck; the
-modelled path is about 70 mm, so order leads of at least 90 mm. SH contacts
-are rated 1 A (see the open item below). The pack and its plug are
-a human-owned BOM/RFQ line and the child BOM buys nothing.
-The pack request is `hardware/pcb/evt1/one-board/PACK-RFQ.md` (BC-PACK-EVT1-002). The SH contacts are rated 1 A, below the 1.5 A continuous load carried over from the earlier request, so measure the real battery current before ordering.
+The pack leads use the lower neck bore. The modeled route is about 66 mm.
+The pack and factory plug are a human-owned BOM/RFQ line.
+See [BC-PACK-EVT1-002](../../../pcb/evt1/one-board/PACK-RFQ.md) for the requested
+length and ratings. Measure the battery current before ordering to reconcile
+the 1 A SH rating with the 1.5 A continuous load request.
 
 ## Motor, tip and service
 
