@@ -1,0 +1,60 @@
+2026-11-18 01:56:50.002 INFO   Freerouting v2.5.0 (build-date: 2026-10-05)
+2026-11-18 01:56:50.312 INFO   Hardware: 10 CPU cores, 250 CPU score, 4096 MB RAM
+2026-11-18 01:56:51.379 INFO   Opening '../compact-route-nognd.dsn'...
+2026-11-18 01:56:51.406 WARN   Layer 'In1.Cu' is declared as a power layer but no plane is defined for it. It will be treated as a signal layer.
+2026-11-18 01:56:52.112 INFO   [64FCD6\28A6E4] Loading board file 'compact-route-nognd.dsn'...
+2026-11-18 01:56:52.116 WARN   Layer 'In1.Cu' is declared as a power layer but no plane is defined for it. It will be treated as a signal layer.
+2026-11-18 01:56:57.484 INFO   [64FCD6\28A6E4] Starting routing of 'compact-route-nognd' on 9 threads...
+2026-11-18 01:56:57.522 INFO   [64FCD6\28A6E4] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=9.
+2026-11-18 01:56:57.568 INFO   [64FCD6\28A6E4] Fanout stage started on board '3834442d1648f08c3a6691d135c604a4' with 223 of 369 SMD pins needing fanout (25 already connected, 121 netless).
+2026-11-18 01:57:00.459 INFO   [64FCD6\28A6E4] Fanout pass #1 on board '07778926cefd71f17d37513ee32f4f49' completed in 2.83 seconds with 136 SMD pins fanouted, 77 not routed, 0 insert errors, +33 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-11-18 01:57:01.530 INFO   [64FCD6\28A6E4] Fanout pass #2 on board 'f2687bec33eee3e718690cdf3784c871' completed in 1.05 seconds with 14 SMD pins fanouted, 51 not routed, 0 insert errors, +2 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-11-18 01:57:01.995 INFO   [64FCD6\28A6E4] Fanout pass #3 on board '20f26fe47c77d386560d9e3022ab0fbf' completed in 0.45 seconds with 7 SMD pins fanouted, 17 not routed, 0 insert errors, +2 extra vias (0 SMD pins still to check in pass, ripup costs=300).
+2026-11-18 01:57:02.216 INFO   [64FCD6\28A6E4] Fanout pass #4 on board '1b40287932e864cca01c757dd6092f93' completed in 0.21 seconds with 1 SMD pin fanouted, 7 not routed, 0 insert errors, +1 extra via (0 SMD pins still to check in pass, ripup costs=400).
+2026-11-18 01:57:02.285 INFO   [64FCD6\28A6E4] Fanout pass #5 on board '1b40287932e864cca01c757dd6092f93' completed in 0.05 seconds with 0 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=500).
+2026-11-18 01:57:02.299 INFO   [64FCD6\28A6E4] Fanout stage completed: started with 248 total SMD pins, completed in 4.70 seconds, escaped pins: 158/248 (63.7%), using 4.64 total CPU seconds, 2.42 GB total allocated, and 158.8 MB peak heap usage.
+2026-11-18 01:57:02.390 INFO   [64FCD6\28A6E4] Auto-routing stage started on board '1b40287932e864cca01c757dd6092f93' with baseline score 418.60 for 75 unrouted items.
+2026-11-18 01:57:16.016 INFO   [64FCD6\28A6E4] Auto-routing pass #1 on board '1b40287932e864cca01c757dd6092f93' was completed in 13.57 seconds with score 697.67 (39 unrouted and 0 violations), using 17.79 CPU seconds and the job allocated 13.64 GB of memory so far.
+2026-11-18 01:57:26.787 INFO   [64FCD6\28A6E4] Auto-routing pass #2 on board '404582fede4a752e3ac8ccb063cc04de' was completed in 10.72 seconds with score 829.46 (22 unrouted and 0 violations), using 28.71 CPU seconds and the job allocated 24.34 GB of memory so far.
+2026-11-18 01:57:34.077 INFO   [64FCD6\28A6E4] Auto-routing pass #3 on board '6592e03e72c0fcf82753539f64715492' was completed in 7.23 seconds with score 860.47 (18 unrouted and 0 violations), using 35.65 CPU seconds and the job allocated 30.94 GB of memory so far.
+2026-11-18 01:57:40.739 INFO   [64FCD6\28A6E4] Auto-routing pass #4 on board 'e61928272e4dbd893900c5a354aea1e9' was completed in 6.61 seconds with score 914.73 (11 unrouted and 0 violations), using 42.61 CPU seconds and the job allocated 37.60 GB of memory so far.
+2026-11-18 01:57:47.128 INFO   [64FCD6\28A6E4] Auto-routing pass #5 on board 'e906fd1203fd679f51f182cc0e616a65' was completed in 6.33 seconds with score 930.23 (9 unrouted and 0 violations), using 48.55 CPU seconds and the job allocated 43.18 GB of memory so far.
+2026-11-18 01:57:52.044 INFO   [64FCD6\28A6E4] Auto-routing pass #6 on board 'e7ffcabba4cf807cc62be64837761e55' was completed in 4.85 seconds with score 945.74 (7 unrouted and 0 violations), using 53.51 CPU seconds and the job allocated 47.87 GB of memory so far.
+2026-11-18 01:57:57.913 INFO   [64FCD6\28A6E4] Auto-routing pass #7 on board '3a444e12451047ef4cc5c8d7c50654c1' was completed in 5.81 seconds with score 953.49 (6 unrouted and 0 violations), using 59.45 CPU seconds and the job allocated 53.56 GB of memory so far.
+2026-11-18 01:58:01.467 INFO   [64FCD6\28A6E4] Auto-routing pass #8 on board '8be06badfc4d08ffa0832eb7200b8aeb' was completed in 3.49 seconds with score 961.24 (5 unrouted and 0 violations), using 62.44 CPU seconds and the job allocated 56.32 GB of memory so far.
+2026-11-18 01:58:04.935 INFO   [64FCD6\28A6E4] Auto-routing pass #9 on board 'd666e426f4508105b266c98be5ca8b6b' was completed in 3.40 seconds with score 961.24 (5 unrouted and 0 violations), using 66.40 CPU seconds and the job allocated 60.04 GB of memory so far.
+2026-11-18 01:58:07.504 INFO   [64FCD6\28A6E4] Auto-routing pass #10 on board '962a96a4cb40332bb2f62182cab7b1a4' was completed in 2.50 seconds with score 968.99 (4 unrouted and 0 violations), using 68.38 CPU seconds and the job allocated 61.81 GB of memory so far.
+2026-11-18 01:58:11.098 INFO   [64FCD6\28A6E4] Auto-routing pass #11 on board '38723f8c1ccebe17d23877c871237a5a' was completed in 3.53 seconds with score 968.99 (4 unrouted and 0 violations), using 72.29 CPU seconds and the job allocated 65.41 GB of memory so far.
+2026-11-18 01:58:13.840 INFO   [64FCD6\28A6E4] Auto-routing pass #12 on board '38723f8c1ccebe17d23877c871237a5a' was completed in 0.00 seconds with score 968.99 (4 unrouted and 0 violations), using 75.27 CPU seconds and the job allocated 68.05 GB of memory so far.
+2026-11-18 01:58:16.999 INFO   [64FCD6\28A6E4] Auto-routing pass #13 on board '38723f8c1ccebe17d23877c871237a5a' was completed in 3.15 seconds with score 968.99 (4 unrouted and 0 violations), using 78.24 CPU seconds and the job allocated 71.06 GB of memory so far.
+2026-11-18 01:58:19.460 INFO   [64FCD6\28A6E4] Auto-routing pass #14 on board '21f3da9bc08ede0d724484a6534ed8b2' was completed in 2.40 seconds with score 961.24 (5 unrouted and 0 violations), using 80.22 CPU seconds and the job allocated 72.97 GB of memory so far.
+2026-11-18 01:58:23.835 INFO   [64FCD6\28A6E4] Auto-routing pass #15 on board 'd4798e44537c73b81afed77e2c365732' was completed in 4.26 seconds with score 953.49 (6 unrouted and 0 violations), using 84.19 CPU seconds and the job allocated 77.05 GB of memory so far.
+2026-11-18 01:58:26.239 INFO   [64FCD6\28A6E4] Auto-routing pass #16 on board '57121051dc4620280ea06e68560f2236' was completed in 2.34 seconds with score 968.99 (4 unrouted and 0 violations), using 87.16 CPU seconds and the job allocated 79.89 GB of memory so far.
+2026-11-18 01:58:29.422 INFO   [64FCD6\28A6E4] Auto-routing pass #17 on board '8aec1be268c6158444a3522f7d65bb4d' was completed in 3.13 seconds with score 961.24 (5 unrouted and 0 violations), using 90.14 CPU seconds and the job allocated 82.80 GB of memory so far.
+2026-11-18 01:58:32.064 INFO   [64FCD6\28A6E4] Auto-routing pass #18 on board 'f13a91f0253a95b52b5236e507bed513' was completed in 2.58 seconds with score 976.74 (3 unrouted and 0 violations), using 93.11 CPU seconds and the job allocated 85.67 GB of memory so far.
+2026-11-18 01:58:35.255 INFO   [64FCD6\28A6E4] Auto-routing pass #19 on board 'a4736ac5c7f7813a32fe89c1909b6985' was completed in 3.13 seconds with score 976.74 (3 unrouted and 0 violations), using 96.09 CPU seconds and the job allocated 88.68 GB of memory so far.
+2026-11-18 01:58:37.493 INFO   [64FCD6\28A6E4] Auto-routing pass #20 on board 'a4736ac5c7f7813a32fe89c1909b6985' was completed in 0.00 seconds with score 976.74 (3 unrouted and 0 violations), using 98.08 CPU seconds and the job allocated 90.51 GB of memory so far.
+2026-11-18 01:58:40.684 INFO   [64FCD6\28A6E4] Auto-routing pass #21 on board 'a4736ac5c7f7813a32fe89c1909b6985' was completed in 3.18 seconds with score 976.74 (3 unrouted and 0 violations), using 101.04 CPU seconds and the job allocated 93.57 GB of memory so far.
+2026-11-18 01:58:43.281 INFO   [64FCD6\28A6E4] Auto-routing pass #22 on board '2f6fd85d87365a695d7d290292c78edc' was completed in 2.54 seconds with score 968.99 (4 unrouted and 0 violations), using 104.01 CPU seconds and the job allocated 96.41 GB of memory so far.
+2026-11-18 01:58:43.343 INFO   [64FCD6\28A6E4] Last-mile rip-up removed 24 blocking trace(s) or via(s) around 4 remaining connection(s).
+2026-11-18 01:58:50.877 INFO   [64FCD6\28A6E4] Auto-routing pass #23 on board '699e6b3b099e1c124bd4ca6a38152fb3' was completed in 7.48 seconds with score 937.98 (8 unrouted and 0 violations), using 110.95 CPU seconds and the job allocated 103.37 GB of memory so far.
+2026-11-18 01:58:55.779 INFO   [64FCD6\28A6E4] Auto-routing pass #24 on board 'a4736ac5c7f7813a32fe89c1909b6985' was completed in 0.00 seconds with score 976.74 (3 unrouted and 0 violations), using 115.89 CPU seconds and the job allocated 108.17 GB of memory so far.
+2026-11-18 01:58:58.982 INFO   [64FCD6\28A6E4] Auto-routing pass #25 on board 'a4736ac5c7f7813a32fe89c1909b6985' was completed in 3.19 seconds with score 976.74 (3 unrouted and 0 violations), using 118.87 CPU seconds and the job allocated 111.23 GB of memory so far.
+2026-11-18 01:59:01.706 INFO   [64FCD6\28A6E4] Auto-routing pass #26 on board '4c4b31aaeade4c0d652837868b3a3d01' was completed in 2.66 seconds with score 968.99 (4 unrouted and 0 violations), using 121.84 CPU seconds and the job allocated 114.08 GB of memory so far.
+2026-11-18 01:59:01.758 INFO   [64FCD6\28A6E4] Last-mile rip-up removed 24 blocking trace(s) or via(s) around 4 remaining connection(s).
+2026-11-18 01:59:09.293 INFO   [64FCD6\28A6E4] Auto-routing pass #27 on board 'b671f028b3d5a64e8f40fad9c03e62f6' was completed in 7.48 seconds with score 937.98 (8 unrouted and 0 violations), using 129.78 CPU seconds and the job allocated 122.13 GB of memory so far.
+2026-11-18 01:59:14.562 INFO   [64FCD6\28A6E4] Auto-routing pass #28 on board 'a4736ac5c7f7813a32fe89c1909b6985' was completed in 0.00 seconds with score 976.74 (3 unrouted and 0 violations), using 134.73 CPU seconds and the job allocated 126.99 GB of memory so far.
+2026-11-18 01:59:14.575 INFO   [64FCD6\28A6E4] The router's best score (976.74) has not improved by more than 0.5 points since pass #18. Stopping the auto-router after 28 passes (3 items still unconnected).
+The following connections could not be routed -- please review your design (e.g. check pad clearances, trace width rules, and available routing space):
+  Net 'DOCK_PRESENT_N' (1 unrouted connection):
+    - R4-2  ->  U4-6
+  Net 'USB_DP' (1 unrouted connection):
+    - R76-2  ->  J4-3
+  Net 'MOTOR_P' (1 unrouted connection):
+    - U5-2  ->  J3-1
+2026-11-18 01:59:14.717 INFO   [64FCD6\28A6E4] Auto-routing stage completed: started with 172 unrouted nets, completed in 137.23 seconds, final score: 976.74 (3 unrouted and 0 violations), using 134.73 total CPU seconds, 126.99 GB total allocated, and 360.2 MB peak heap usage.
+2026-11-18 01:59:14.828 INFO   [64FCD6\28A6E4] Starting optimization on 9 threads...
+2026-11-18 01:59:14.887 INFO   [64FCD6\28A6E4] Skipping optimization stage: the board has 3 unrouted connection(s) (optimizer only runs on completely routed boards).
+2026-11-18 01:59:14.937 INFO   [64FCD6\28A6E4] Optimization was completed in 0.11 seconds with the score of 976.74 (3 unrouted and 0 violations).
+2026-11-18 01:59:15.046 INFO   Saving '../compact-nognd.ses'...
+2026-11-18 01:59:15.073 INFO   Saved 89296 bytes to '../compact-nognd.ses'.

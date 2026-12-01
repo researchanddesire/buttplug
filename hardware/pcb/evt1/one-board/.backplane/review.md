@@ -1,6 +1,6 @@
 # Design review
 
-issues · scope save · 43 must change, 1 should, 19 notes
+issues · scope save · 44 must change, 1 should, 26 notes
 
 ## Must change
 
@@ -25,6 +25,7 @@ issues · scope save · 43 must change, 1 should, 19 notes
 - **J4: no manufacturer part number** (bom: J4) SERVICE_USB_BOOT Selected:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal has no MPN field, so it cannot be bought or assembled. Fix: Find the part (prefer the fab's basic or preferred parts: pcbparts jlc_search) and set the symbol's MPN field.
 - **L1, L2: no manufacturer part number** (bom: L1, L2) 1.5uH / Isat>=4A candidate PrototypeR0:L_Coilcraft_XxL4020 has no MPN field, so it cannot be bought or assembled. Fix: Find the part (prefer the fab's basic or preferred parts: pcbparts jlc_search) and set the symbol's MPN field.
 - **Q1: no manufacturer part number** (bom: Q1) AO3400A PrototypeR0:SOT-23 has no MPN field, so it cannot be bought or assembled. Fix: Find the part (prefer the fab's basic or preferred parts: pcbparts jlc_search) and set the symbol's MPN field.
+- **R1 (TC0210B8871TCC) is out of stock: 5 needed** (bom: R1) Checked 1796057660. Fix: Choose an alternative in stock (pcbparts jlc_find_alternatives) and update the MPN.
 - **R3, R4, R5: no manufacturer part number** (bom: R3, R4, R5) 10k PrototypeR0:R_0402_1005Metric has no MPN field, so it cannot be bought or assembled. Fix: Find the part (prefer the fab's basic or preferred parts: pcbparts jlc_search) and set the symbol's MPN field.
 - **R12, R22: no manufacturer part number** (bom: R12, R22) 100k 0.1% PrototypeR0:Vishay_TNPW0603_IEC_Reflow has no MPN field, so it cannot be bought or assembled. Fix: Find the part (prefer the fab's basic or preferred parts: pcbparts jlc_search) and set the symbol's MPN field.
 - **R13, R26: no manufacturer part number** (bom: R13, R26) 10k PrototypeR0:Vishay_TNPW0603_IEC_Reflow has no MPN field, so it cannot be bought or assembled. Fix: Find the part (prefer the fab's basic or preferred parts: pcbparts jlc_search) and set the symbol's MPN field.
@@ -54,14 +55,16 @@ issues · scope save · 43 must change, 1 should, 19 notes
 
 ## Notes
 
-- **The narrowest track, 0.1 mm meets the fab's 0.09 mm, under the recommended 0.127 mm** (fab: MCU_EN) Not a must-change. Source of the fab's limit: https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-11-21. Fix: Widen it where there is room.
-- **The smallest via hole, 0.2 mm meets the fab's 0.2 mm, under the recommended 0.3 mm** (fab: GND) Not a must-change. Source of the fab's limit: https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-11-21. Fix: Widen it where there is room.
+- **The narrowest track, 0.1 mm meets the fab's 0.09 mm, under the recommended 0.127 mm** (fab: MCU_EN) Not a must-change. Source of the fab's limit: https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-11-30. Fix: Widen it where there is room.
+- **The smallest via hole, 0.2 mm meets the fab's 0.2 mm, under the recommended 0.3 mm** (fab: STRAP8) Not a must-change. Source of the fab's limit: https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-11-30. Fix: Widen it where there is room.
 - **No Gerber and drill files in mfg/ yet** (outputs) A buy thread exports them when it orders; nothing to check before. Fix: Export Gerbers and drill files into mfg/<date>/ (kicad-cli pcb export gerbers / drill).
-- **Parts on both sides (75 on top, 27 on the bottom)** (assembly: L1, C23, L2, C13) Only the standard assembly service places both sides: it costs more and needs edge rails and fiducials. Fix: Move the bottom parts to the top where they fit, or order the standard service.
+- **Parts on both sides (81 on top, 33 on the bottom)** (assembly: L1, C23, L2, C13) Only the standard assembly service places both sides: it costs more and needs edge rails and fiducials. Fix: Move the bottom parts to the top where they fit, or order the standard service.
 - **C1, C2, C3 (GRM21BR71C475KE51L) is an extended part of the fab's stock** (bom: C1, C2, C3) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **C33 (CGA3E1X7R1V105KT000N) is an extended part of the fab's stock** (bom: C33) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **C83 (MSASL21GBB5476MTNA01) is an extended part of the fab's stock** (bom: C83) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **C88 (GRM155R71H103KA88D) is an extended part of the fab's stock** (bom: C88) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **C91, C93, C94, C95 (GRM155R71C104KA88D) is an extended part of the fab's stock** (bom: C91, C93, C94, C95) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **D91 (WS2812C-2020-V6) is an extended part of the fab's stock** (bom: D91) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **J2 (SM03B-SRSS-TB(LF)(SN)) is an extended part of the fab's stock** (bom: J2) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **J5 (SM02B-SRSS-TB(LF)(SN)) is an extended part of the fab's stock** (bom: J5) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **R1 (TC0210B8871TCC) is an extended part of the fab's stock** (bom: R1) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
@@ -71,11 +74,17 @@ issues · scope save · 43 must change, 1 should, 19 notes
 - **R46 (RT0402BRD0711KL) is an extended part of the fab's stock** (bom: R46) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **R75, R76 (RC0402FR-0722RL) is an extended part of the fab's stock** (bom: R75, R76) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **R88 (TNPW040210K0BEED) is an extended part of the fab's stock** (bom: R88) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **R91, R93 (TNPW0402100KBEED) is an extended part of the fab's stock** (bom: R91, R93) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **R92 (RC0402FR-07100RL) is an extended part of the fab's stock** (bom: R92) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **U6 (ESP32-C3-MINI-1-H4X) is an extended part of the fab's stock** (bom: U6) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **U9 (TPS3808G33QDBVRQ1) is an extended part of the fab's stock** (bom: U9) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U91 (SN74AUP1G04DCKR) is an extended part of the fab's stock** (bom: U91) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U92 (TPS22917DBVR) is an extended part of the fab's stock** (bom: U92) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U93 (SN74LVC1T45DCKR) is an extended part of the fab's stock** (bom: U93) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 
 ## Not checked
 
+- BOM stock: 1 lines not checked (no lookup key or no answer)
 - mech/ButtonPlunger.fab.json: walls, flanges and inside radii need the model (agent-judged review)
 - mech/FlangeTray.fab.json: walls, flanges and inside radii need the model (agent-judged review)
 - mech/RearCover.fab.json: walls, flanges and inside radii need the model (agent-judged review)

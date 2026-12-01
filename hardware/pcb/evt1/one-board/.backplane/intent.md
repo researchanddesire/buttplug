@@ -1,5 +1,6 @@
 # Goal
-Compass EVT1 device board: charger, two regulators, motor driver, sensors, ESP32-C3 and four dock contacts on one small four-layer board, in a turned metal plug body with a plastic flange under a silicone skin. Lucy asked on 2026-11-18 to make it much smaller and narrower than the 82 x 26 mm first article, and then to model the plug the board goes into.
+Build the compact Compass around a finished USB-C magnetic cable at 2,000 devices per year. Use a catalog assembly or source directly from a cable manufacturer. Adapt the device to the chosen cable and keep the exposed charging contacts flush with the silicone. Defer the dock.
+Add one shine-through addressable RGB LED in the plug for charge status and other device feedback.
 
 # Parts
 - compass-one-board (this folder): the device PCB, 52 x 20 mm, 4 layers, two-sided assembly, to be ordered.
@@ -13,11 +14,16 @@ Compass EVT1 device board: charger, two regulators, motor driver, sensors, ESP32
 - MotorThermistorCap, ThinRearNut (mech/): nose cap and M18 thin nut, copied unchanged from the study; not yet to be ordered.
 - CapFaceSeal (mech/): rubber face O-ring between the metal body and nose cap, in the existing nose gland; nominal 32 mm ID x 1 mm section, shown at installed squeeze. Stock/material and sealing remain unqualified; not ordered.
 - compass-device (mech/): the assembly STEP of all of the above with the board.
+- Magnetic charging cable: finished assembly from a catalog or cable manufacturer, purchase with its mating specification once qualified.
+- Wired dock (hardware/cad/evt1-assembly/evt1-wired/): deferred clamshell prototype with charging, screen, controls and UV-C.
+- Compass cable head (boards/compass-cable-head/): custom protection and fit reference.
 
 # Notes
+- Contact and keeper positions may follow the selected cable. Preserve USB recovery access and evaluate magnetometer error with the new interface. The 6 mm pitch and actuator datums describe the custom cable reference.
+- Use continuous silicone over the status light, with an internal optical path to the visible flange surface.
 - Create a full-scale inert exterior mockup for Lucy's Bambu P2S with a 0.4 mm nozzle. Keep the current product geometry; use two flat-print halves and loose alignment pins for dry size/handling checks.
 - Width is no longer tied to the 88 x 32 mm flange tray; the flange is redesigned around the new board. Its 32 mm height is set by the 24 AF thin nut's rotation well, not the board.
-- Dock contact pitch (6 mm), ESP32 antenna keepout and the J3/J8 connector facing are kept from the first article.
+- Retain the ESP32 antenna keepout and the J3/J8 connector facing from the first article.
 - The nose cap, M18x1 stub, thin nut and the keyed collar socket are unchanged from the manufacturing-layout study. On 2026-11-18 Lucy asked for the body's neck to flow into the bulb without the shoulder crease (tangent contour, revolved 360); the bore transition now follows that outside at 2.2 mm wall, the pack keeps 1.2 mm of room. The study folder is untouched.
 - Flange comfort (2026-11-18): the silicone's body side is one continuous hull: from the side walls it curves in and runs tangent into the neck ramp on the long sides (for the crack) and on the ends; the printed tray under it has an R 10 round-over at the ends and only a small one on the long sides because of the nut well.
 - The dock face carries a raised arrow, the magnetometer calibration reference the first article had. Since 2026-11-20 (Lucy) it points toward the flange end nearest the buttons (-X), which is "up".
@@ -32,3 +38,5 @@ Compass EVT1 device board: charger, two regulators, motor driver, sensors, ESP32
 
 - Interior support (2026-11-21, Lucy): design a 3D printed cradle to locate the battery, guide the cables and retain the motor in its existing bore. Preserve the accepted metal/flange geometry and show any clash-driven geometry change before adopting it.
 - Interior cradle candidate: battery loads into the lower frame before the four-screw wire guide is fitted. Two soft support-pad envelopes fill the nominal 1.2 mm shelf gap. Body taper and motor stop capture the frame with about 0.49 mm combined nominal axial play; no preload is credited. Seven guided wire paths clear nominally. Printed fit, soft goods, screw retention, cap/free-tail assembly and motor terminals remain to qualify.
+- Charger USB control (2026-11-30): BQ24074 EN1/EN2 are tied (CHG_EN1), pulled down by R94 and driven by the LSM303AGR INT_MAG pad so firmware can put the charger in USB suspend; no I2C expander fits the board. USB100 is the only input limit.
+- Cable (Lucy, 2026-11-30): a 5 V-only cable build is not required; the head must simply not carry a PD trigger that could ask for more than the device's 5 V input.
