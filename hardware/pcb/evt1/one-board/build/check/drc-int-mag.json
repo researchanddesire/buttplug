@@ -1,0 +1,85 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T13:23:25",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "compass-one-board.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone [GND] on F.Cu, priority 0",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 90.0
+                    },
+                    "uuid": "ba04498a-dc13-499b-90a6-960f589a3906"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 90.0
+                    },
+                    "uuid": "3d14e5be-b05b-4275-bd18-d61606f7db94"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Footprint 'Espressif_ESP32-C3-MINI-1_53Pads' does not match copy in library 'Selected'",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 87.7,
+                        "y": 100.0
+                    },
+                    "uuid": "cd6a01dc-2c8f-4448-846f-1fa4956facf7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Reference field of R94",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 82.7
+                    },
+                    "uuid": "8467750f-0da8-49be-b145-68229a34fb83"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        },
+        {
+            "description": "Non-Mirrored text on back layer",
+            "items": [
+                {
+                    "description": "Value field of R94 (100k)",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 85.3
+                    },
+                    "uuid": "985f19a0-86d8-4f52-88c1-aeba29149d07"
+                }
+            ],
+            "severity": "warning",
+            "type": "nonmirrored_text_on_back_layer"
+        }
+    ]
+}

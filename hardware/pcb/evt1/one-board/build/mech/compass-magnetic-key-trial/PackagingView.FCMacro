@@ -1,0 +1,29 @@
+from pathlib import Path
+import os, traceback
+import FreeCAD as App
+import ImportGui
+
+folder = Path.cwd() / "build/mech/compass-magnetic-key-trial"
+try:
+    App.ParamGet("User parameter:BaseApp/Preferences/Mod/Import").SetInt("ImportMode", 0)
+    doc = App.newDocument("PackagingView")
+    ImportGui.insert(str(Path.cwd() / "mech/CompassMagneticCableKeyTrialPackaging.step"), doc.Name)
+    items = [obj for obj in doc.Objects if obj.TypeId == "Part::Feature" and obj.Shape.Solids]
+    result = []
+    for obj in items:
+        copy = doc.addObject("Part::Feature", "Render" + obj.Name)
+        copy.Label = obj.Label
+        shape = obj.Shape.copy()
+        shape.rotate(App.Vector(), App.Vector(0, 0, 1), 180)
+        copy.Shape = shape
+        copy.ViewObject.ShapeColor = obj.ViewObject.ShapeColor
+        copy.ViewObject.DiffuseColor = obj.ViewObject.DiffuseColor
+        result.append(copy)
+    assert result
+    doc.recompute()
+    ImportGui.export(result, str(folder / "PackagingMatingFace.step"))
+    (folder / "packaging-view.log").write_text(f"Exported {len(result)} shapes.\n")
+except Exception:
+    (folder / "packaging-view.log").write_text(traceback.format_exc())
+    os._exit(1)
+os._exit(0)

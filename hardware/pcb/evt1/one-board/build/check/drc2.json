@@ -1,0 +1,185 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-23T12:05:38",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [
+        {
+            "description": "Pad net (PACK_GUARD) doesn't match net given by schematic (unconnected-(R43-Pad1))",
+            "items": [
+                {
+                    "description": "Pad 1 [PACK_GUARD] of R43 on F.Cu",
+                    "pos": {
+                        "x": 118.7,
+                        "y": 91.4
+                    },
+                    "uuid": "52979f6a-cb83-42c9-ac30-8b0a6351b927"
+                }
+            ],
+            "severity": "warning",
+            "type": "net_conflict"
+        }
+    ],
+    "source": "compass-one-board.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [CHARGE_CE_N] on In1.Cu, length 0.3000 mm",
+                    "pos": {
+                        "x": 123.9,
+                        "y": 96.5
+                    },
+                    "uuid": "90c81129-6bdf-4e04-bac1-2e15a6a9e201"
+                },
+                {
+                    "description": "Pad 2 [CHARGE_CE_N] of R3 on B.Cu",
+                    "pos": {
+                        "x": 124.31,
+                        "y": 97.2
+                    },
+                    "uuid": "db2c92d3-2ea4-41d4-9904-83edb6d60436"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Clearance violation (zone clearance 0.1500 mm; actual 0.1493 mm)",
+            "items": [
+                {
+                    "description": "Track [CHARGE_PERMIT] on B.Cu, length 2.3170 mm",
+                    "pos": {
+                        "x": 106.1,
+                        "y": 94.3
+                    },
+                    "uuid": "30bb9240-d552-4852-b97d-db90fb036a60"
+                },
+                {
+                    "description": "Zone [GND] on B.Cu, priority 0",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 90.0
+                    },
+                    "uuid": "3d14e5be-b05b-4275-bd18-d61606f7db94"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [3V3] on F.Cu, length 0.2988 mm",
+                    "pos": {
+                        "x": 105.0267,
+                        "y": 91.011
+                    },
+                    "uuid": "e2fc7d02-ac2c-422d-87cd-cad134b17372"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [MOTOR_3V7] on In1.Cu, length 0.1441 mm",
+                    "pos": {
+                        "x": 101.4783,
+                        "y": 91.0069
+                    },
+                    "uuid": "ecac4d1d-24a9-40d7-a32e-ab274d424d2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [MOTOR_ARM] on In1.Cu, length 0.5076 mm",
+                    "pos": {
+                        "x": 95.9448,
+                        "y": 96.7332
+                    },
+                    "uuid": "5d8f6ebe-0409-4fe0-8b32-62e810a68bbb"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [MOTOR_ARM] on In1.Cu, length 3.1315 mm",
+                    "pos": {
+                        "x": 94.1934,
+                        "y": 98.3738
+                    },
+                    "uuid": "b74df89b-afcc-4fd3-b8c6-58ccd4d78864"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [PACK_NTC] on F.Cu, length 1.0497 mm",
+                    "pos": {
+                        "x": 117.25,
+                        "y": 99.1
+                    },
+                    "uuid": "17b81507-7a48-4a36-94f3-ce1ef3eee544"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [UART_TX] on In1.Cu, length 2.1025 mm",
+                    "pos": {
+                        "x": 103.385,
+                        "y": 94.9198
+                    },
+                    "uuid": "d732fb80-2535-40b3-b9c5-41f616ba2d4a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Footprint 'Espressif_ESP32-C3-MINI-1_53Pads' does not match copy in library 'Selected'",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 87.7,
+                        "y": 100.0
+                    },
+                    "uuid": "cd6a01dc-2c8f-4448-846f-1fa4956facf7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

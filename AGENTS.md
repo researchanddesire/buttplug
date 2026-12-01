@@ -62,33 +62,77 @@ docs; do not copy child cable BOM details into `hardware/bom.csv`.
 ## Workflow
 
 - Do not auto-commit changes unless explicitly asked.
+- Author and review the product as editable FreeCAD multi-body assemblies.
+  Use component bodies and linked source geometry, including KiCad StepUp PCB
+  models. STL is a derived print export. Replace bounding-box fit proxies with
+  models of the selected parts, with manufacturer geometry/provenance recorded.
+  Use the existing UTM FreeCAD Linux VM when native macOS FreeCAD is unstable.
+- The dock is deferred (2026-11-30). When it resumes, it follows
+  `developer-docs/docs/assets/overmold-cradle-concept.png`: rounded clamshell,
+  orange upper and dark lower shell, cream inner chamber, blue three-button
+  controls, a working screen and UV-C LEDs with a hardware lid cutoff. Do not
+  claim sterilization. Plastics target MJF or SLA; metal parts follow
+  CNC-lathe or casting constraints.
 - Keep changes reviewable and scoped to the request.
+- Advance the actual EVT PCB and FreeCAD assembly directly. Keep earlier
+  fixture and routing studies as reference evidence.
+- Use the existing Compass doc in the R+D project Drive folder for design
+  reviews and physical bench results. Identify the Git commit and the specific
+  native assembly or board revision in each entry.
+- Bring physical geometry decisions to the owner in chat with labeled views,
+  sections or motion overlays. When a clash or fit issue could drive a layout
+  change, show the current geometry, the issue and the proposed options before
+  changing the accepted direction. Continue unrelated verification meanwhile.
 - Do not commit `.DS_Store`, `cable-export/`, or generated cable render outputs.
 - Prefer existing project patterns over new abstractions.
 - If you learn lasting project-specific context, add it here.
 
 ## Current Work
 
-- Start with `developer-docs/docs/index.md`, then the current build proposal.
-  Exact source paths are in `developer-docs/docs/hardware.md`.
-- Current mechanical direction: `hardware/cad/manufacturing-layout/`. P1 and
-  R35F are prior references; the old fit-kit recommendation is withdrawn.
-- Use two CNC-turned metal pieces: body and cap. Preserve the 15 mm neck. The cap holds the motor on a
-  metal stop beside an offset potted NTC, with a foam-supported body PCB.
-  Prewire that rotating module; connect flange tails only after threading it.
-- Target four main mechanical pieces plus silicone boot/standard soft goods.
-  No rigid scaffold, separate motor clamp/tip carrier, pack lid or button plungers.
-- Rear joint: turned shoulder/spigot + standard ring; bonded socket resists
-  torque, bonded boot cuff covers the wet side. Cover screws close plastic only.
-- Discussion ahead of CAD: keyed collar + short thread/thin nut replaces reliance
-  on ring clearance/socket bond. Tab washer is a candidate lock, not selected;
-  no separate compression limiter. See `COLLABORATION.md` before revising the joint.
-- Read the current CAD `DFM.md` for sources, setup/tool candidates and fit limits.
-  No supplier/handbook acceptance or physical manufacturing proof is claimed.
-- NTC circuit/firmware, PCB tabs, cap thread qualification, loom, boot/seals and charger
-  need integration. DFM study is not a build/tooling release. Battery and BOM OPEN.
+Build from the latest choices. Do not bring back a superseded direction
+without the owner's OK; earlier directions live in Git history and
+`developer-docs/docs/archive/`, not here.
+
+- **Source of truth for the device:** `hardware/pcb/evt1/one-board/.backplane/intent.md`
+  (goal, parts, dated owner choices). Read it before any device change and
+  record new owner choices there. Status and open questions:
+  `developer-docs/docs/status.md`. The published site (`developer-docs/`,
+  `assembly-docs/`) describes the device as built.
+- **Goal (2026-11-30):** the compact Compass charges from a finished USB-C
+  magnetic cable bought from a catalog or cable maker, at about 2,000 devices
+  a year. Adapt the device to the chosen cable and keep the exposed contacts
+  flush with the silicone. One shine-through addressable RGB LED (D91) shows
+  status. The cable head must not carry a PD trigger that could ask for more
+  than 5 V. The dock is deferred.
+- **Board:** `hardware/pcb/evt1/one-board/compass-one-board.kicad_pro`, 52 × 20 mm,
+  4 layers, two-sided assembly, 0.1 mm track/clearance and 0.45/0.2 mm vias.
+  Edit it in KiCad. `compact_layout.py` and `build/pipeline.sh` are retired:
+  they rebuild the board from an old source and would discard the hand routing.
+  Keep the U6 ESP32 antenna keepout and the J3 connector facing. BQ24074
+  EN1/EN2 are tied (CHG_EN1), pulled down by R94 and driven by the LSM303AGR
+  INT_MAG pad for USB suspend; USB100 is the only input limit.
+- **Battery:** a factory-protected 3-wire pack with its own NTC is mandatory
+  (BC-PACK-EVT1-002, `one-board/PACK-RFQ.md`, 1S LiPo baseline) on J2, a
+  JST SH 3-pin header. Its NTC drives the charger TS cutoff and is read on
+  AIN2. J8, TH2, TH3 and the pack-guard land are gone; U8 and R43–R45 are DNP.
+  Open: the SH contacts' 1 A rating against the 1.5 A load request.
+- **Mechanics (`one-board/mech/`, FreeCAD):** turned metal body with the smooth
+  neck-to-bulb contour and an M18×1 stub, nose cap and 24 AF thin rear nut from
+  the manufacturing-layout study, CapFaceSeal O-ring, printed FlangeTray
+  56 × 32 mm (its height is set by the nut's rotation well), RearCover, two
+  sliding ButtonPlungers under the continuous silicone, InternalCradle and
+  CradleWireGuide, and the FlangeSkin, whose ramp runs into the neck. The
+  battery is in the bulb and its leads pass through the 12 mm neck bore. The
+  dock face carries a raised arrow pointing toward the button end (−X, "up")
+  as the compass reference. Show the owner any geometry change a clash drives
+  before adopting it.
+- **Firmware:** build the `evt1-one-board` profile. It has not run on hardware;
+  the battery thermistor still needs the TS-shared conversion.
+- **Rad app plug templates:** `developer-docs/docs/plug-templates.md`. Compass
+  is secondary to the template UI; wear telemetry and Lockbox reductions stay
+  disabled until wear detection is qualified.
 - Keep current developer docs short and update them in place. Do not append
   revision logs or duplicate history. Use `developer-docs/docs/archive/` only
   for a specific historical question; do not load the whole archive for context.
-- Preserve unique uncommitted research when archiving. Use Git history for
-  subsequent changes; do not auto-commit. Publication and licenses remain pending.
+- Do not commit backups (`backup/` folders, `*-before-*` copies); Git history
+  keeps earlier revisions. Publication and licenses remain pending.

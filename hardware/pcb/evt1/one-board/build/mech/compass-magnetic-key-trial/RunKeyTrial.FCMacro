@@ -1,0 +1,3 @@
+from pathlib import Path
+path = Path.cwd() / "mech/compass_magnetic_cable_key_trial.py"
+exec(compile(path.read_bytes(), str(path), "exec"))
