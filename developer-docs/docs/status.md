@@ -1,8 +1,14 @@
 # Project status
 
-The next build is an **unpowered compact device trial** and a **wired-dock
-bench build**. An earlier inert appearance mockup printed. The compact PCB
-and complete device/dock assembly still need physical commissioning.
+The next build is an **unpowered compact device trial**. An earlier inert
+appearance mockup printed. The compact PCB and complete device assembly still
+need physical commissioning.
+
+**Direction (Nov 30):** the device charges from a finished USB-C magnetic cable
+bought from a catalog or cable maker, at about 2,000 devices a year. The
+contacts follow the chosen cable and stay flush with the silicone, and the
+cable head must not carry a PD trigger asking for more than 5 V. One
+shine-through RGB LED shows status. The dock is deferred.
 
 ## Device
 
@@ -35,6 +41,8 @@ and complete device/dock assembly still need physical commissioning.
   charger's TS pin and needs a different conversion.
 
 ## Charging dock
+
+**Deferred since Nov 30.** This is where it stood.
 
 | Area | Where it is | What is next |
 | --- | --- | --- |

@@ -1,0 +1,47 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-23T12:35:55",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "compass-one-board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [MOTOR_3V7] on In2.Cu, length 1.6000 mm",
+                    "pos": {
+                        "x": 101.4,
+                        "y": 93.3
+                    },
+                    "uuid": "878172d7-7d3d-4fa7-aa89-fbb5aa625afd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Footprint 'Espressif_ESP32-C3-MINI-1_53Pads' does not match copy in library 'Selected'",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 87.7,
+                        "y": 100.0
+                    },
+                    "uuid": "cd6a01dc-2c8f-4448-846f-1fa4956facf7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

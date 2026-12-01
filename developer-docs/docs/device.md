@@ -72,9 +72,11 @@ the flange cannot rotate on the body. A thin nut on the stub clamps the tray's
 
 [![The dock face of the flange](assets/device/device-dockface.jpg)](assets/device/device-dockface.jpg)
 
-The flange's outer face is what sits against the dock. The four contact targets
-(GND, D−, D+, 5 V at 6 mm pitch) mate to spring pins in the proposed compact
-dock. The wired integration dock needs a revised seat and contact head.
+The flange's outer face carries the charging contacts. The four contact
+targets (GND, D−, D+, 5 V at 6 mm pitch) mate with a finished USB-C magnetic
+cable head; their positions and the keepers may move to suit the cable chosen.
+The 6 mm pitch describes the custom cable reference. The deferred dock would
+use the same face.
 The two buttons are rigid plungers under the silicone: you press the skin, the
 plunger slides in the cover and clicks the switch on the board. The raised
 arrow points to the button end and marks "up" for compass calibration.

@@ -7,7 +7,7 @@ search:
 
 These are dated snapshots, superseded concepts and detailed investigation
 records. Their phrases such as “current” or “latest” refer to the time they
-were written. They do not override the [current build proposal](../prototype-build-handoff.md).
+were written. They do not override [Project status](../status.md). The [Nov 3 collaboration checkpoint](collaboration-checkpoint-2026-11-03.md) is the superseded CNC/R35F handoff.
 
 | Topic | Selected historical records |
 | --- | --- |

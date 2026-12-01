@@ -1,0 +1,467 @@
+{
+  "scope": "Mechanical placement trial only; no PCB release. Nominal rigid-body geometry.",
+  "coordinate_frame": {
+    "pcb_FCu_xy_mm": [
+      114.9,
+      92.2
+    ],
+    "device_xz_mm": [
+      14.9,
+      7.8
+    ],
+    "lens_faces": "-Y",
+    "section_keeps": "-X from the optical axis"
+  },
+  "source_sha256": {
+    "mech/CompactFlushContactSection.FCStd": "99bfecc24108b97131a69f435d5538622c8984c4a32df1e34dbdd27feaf6f2de",
+    "mech/FlangeSkin.FCStd": "00d22097f9cb4b8030de59be5cb60f98618c257e8bde8b469124b66e97e764a0",
+    "mech/CompassMagneticCableKeyTrial.FCStd": "384689d763240b7d8eb2b848ebd412f8a601a374567538cd1cca19cab7cbf71f",
+    "mech/compass-device.FCStd": "d2f2b637df8e4e4c9563e18baeef7bbb3eb5e97fa31fa57708ec482e9628d988",
+    "mech/compass_datums.py": "2cc0a756778b56173491fad499aec932f2e7b90bfede486f6e66932df03760bf",
+    "compass-one-board.kicad_pcb": "4b5f77c92c1cc0dc775b451a71ec2a5fe481cf380deaa08faaad7d98f70e991b",
+    "KiCad populated exchange": "6f7452ecdeed5f588bda68ac2e7c83f57f8266e92f5f42cc8f5cd7f3a0879da4",
+    "KiCad populated positions": "c7a2a4250da1e1b3cceb0c6793a9e2247faabc955e9e7a88dc9f269ed0d1883d",
+    "KiCad STEP export log": "c3e0d0247f7bc217f1c29ddc3a85ff740325cd8b1984a11ec96ec6e168b945b0",
+    "Bivar PLPC2-XXX rev F": "55aae30a4b331f57b5655086de94e6c30b4f1e19f1cd07ee3c4554a53cb05119",
+    "CompassStatusLightTrial.py": "c1a18afc862e16026fb82b396b34001ef8a17599c7d42ccc5dc360570a748ae2",
+    "child study/compass-led-section.svg": "83d745848bb2aa11cf9233d576a80daf238ba043a77b2a40d2de18cac606be41",
+    "child study/probe-quick.py": "bad6df0e18d7590aff1faf0df7b55c7a602c706a7fd35397dbbb0675e0516535"
+  },
+  "manufacturer": {
+    "part": "Bivar PLPC2-100",
+    "drawing": "https://www.bivar.com/parts_content/Datasheets/PLPC2-XXX.pdf",
+    "revision": "F",
+    "family": "https://www.bivar.com/light-pipes/rigid-panel-press-fit/plpc/",
+    "geometry": "1:1 nominal drawing reconstruction. Rib width, run, and lead-in are undimensioned approximations.",
+    "pipe_length_mm": 2.54,
+    "shaft_diameter_mm": 1.8795999999999997,
+    "lens_diameter_mm": 2.2605999999999997,
+    "lens_taper_length_mm": 0.329956,
+    "rib_reference_diameter_mm": 2.1336,
+    "recommend_panel_thickness_mm": [
+      1.1938,
+      2.3621999999999996
+    ]
+  },
+  "axial_stack": {
+    "skin_outer_Y_mm": -25.9,
+    "lens_face_Y_mm": -24.6,
+    "cover_inner_Y_mm": -23.0,
+    "pipe_end_Y_mm": -22.06,
+    "LED_body_mm": [
+      2.2,
+      2.0,
+      0.84
+    ],
+    "LED_top_Y_mm": -21.925,
+    "LED_bottom_Y_mm": -21.085,
+    "mount_allowance_mm": 0.085,
+    "mechanical_gap_rounded_2p5_mm_pipe": 0.175,
+    "mechanical_gap_inch_derived_mm": 0.135,
+    "mechanical_gap_with_pipe_length_tolerance_only_mm": [
+      0.008,
+      0.262
+    ]
+  },
+  "seat": {
+    "through_diameter_mm": 1.9811999999999999,
+    "bore_limits_mm": [
+      1.9304,
+      2.0065999999999997
+    ],
+    "included_angle_deg": 60.0,
+    "drawing_depth_mm": 0.2032,
+    "trial_lens_matched_depth_mm": 0.241967,
+    "drawing_mouth_diameter_mm": 2.215835,
+    "trial_mouth_diameter_mm": 2.2605999999999997,
+    "drawing_depth_lens_protrusion_mm": 0.038767,
+    "drawing_cut_flush_core_intersection_mm3": 0.033025,
+    "drawing_cut_seated_core_skin_intersection_mm3": 0.152538,
+    "nominal_rib_diametral_interference_mm": 0.1524,
+    "shaft_diametral_clearance_limits_mm": [
+      -0.0762,
+      0.254
+    ],
+    "assessment": "Catalog lens-matched nominal only. No positive worst-case gap after the full stack or qualified installation fit."
+  },
+  "wall": {
+    "through_panel_thickness_mm": 1.6,
+    "full_thickness_witness_radius_mm": 7.42098,
+    "minimum_radial_web_witnessed_mm": 6.29068,
+    "removed_cover_volume_mm3": 5.042633,
+    "post_cut_solid_count": 1
+  },
+  "mechanical": {
+    "silicone": {
+      "axial_intervals_y_mm": {
+        "flush_contact_skin": [
+          [
+            -25.9,
+            -24.6
+          ]
+        ],
+        "icon_deboss_skin": [
+          [
+            -25.9,
+            -24.6
+          ]
+        ],
+        "key_trial_skin": [
+          [
+            -25.9,
+            -24.6
+          ]
+        ],
+        "cover_before_cut": [
+          [
+            -24.6,
+            -23.0
+          ]
+        ]
+      },
+      "unchanged_full_thickness_over_mark_mm": 1.3,
+      "full_coverage_witness_diameter_mm": 2.5,
+      "pipe_intersection_mm3": 0.0
+    },
+    "seated_cable": {
+      "TrialShell": {
+        "projection_clearance_mm": 7.99578,
+        "projection_intersection_mm3": 0.0,
+        "pipe_clearance_mm": 8.312702
+      },
+      "UpperKey": {
+        "projection_clearance_mm": 3.35,
+        "projection_intersection_mm3": 0.0,
+        "pipe_clearance_mm": 4.030052
+      },
+      "RearLid": {
+        "projection_clearance_mm": 11.65,
+        "projection_intersection_mm3": 0.0,
+        "pipe_clearance_mm": 14.373181
+      },
+      "Stops": {
+        "projection_clearance_mm": 15.202571,
+        "projection_intersection_mm3": 0.0,
+        "pipe_clearance_mm": 15.377321
+      },
+      "Boot": {
+        "projection_clearance_mm": 49.830769,
+        "projection_intersection_mm3": 0.0,
+        "pipe_clearance_mm": 50.196579
+      },
+      "Cable": {
+        "projection_clearance_mm": 61.533955,
+        "projection_intersection_mm3": 0.0,
+        "pipe_clearance_mm": 61.86754
+      }
+    },
+    "mechanical_neighbors": {
+      "flange_tray": {
+        "pipe_clearance_mm": 5.57125,
+        "LED_envelope_clearance_mm": 5.065983
+      },
+      "target_1": {
+        "pipe_clearance_mm": 17.294696,
+        "LED_envelope_clearance_mm": 17.162209
+      },
+      "target_2": {
+        "pipe_clearance_mm": 14.066121,
+        "LED_envelope_clearance_mm": 14.100032
+      },
+      "target_3": {
+        "pipe_clearance_mm": 12.608648,
+        "LED_envelope_clearance_mm": 12.990892
+      },
+      "target_4": {
+        "pipe_clearance_mm": 13.409816,
+        "LED_envelope_clearance_mm": 13.528507
+      }
+    },
+    "LED_body_to_cover_mm": 1.075,
+    "pipe_to_LED_nominal_mm": 0.135,
+    "smooth_lens_and_shaft_to_cover_intersection_mm3": 0.0,
+    "rib_press_fit_intersection_mm3": 0.027455
+  },
+  "current_board": {
+    "board_FCu_Y_mm": -21.0,
+    "land_reserve_xz_mm": [
+      2.6,
+      2.6
+    ],
+    "land_reserve_supported_fraction": 1.0,
+    "LED_envelope_to_laminate_mm": 0.0,
+    "pipe_to_laminate_mm": 1.06,
+    "local_population_clearances": [
+      {
+        "bounds_xz_mm": [
+          12.2,
+          13.8,
+          4.6,
+          5.4
+        ],
+        "LED_clearance_mm": 1.4,
+        "pipe_clearance_mm": 1.712357,
+        "LED_intersection_mm3": 0.0,
+        "pipe_intersection_mm3": 0.0
+      }
+    ],
+    "modelled_population_solid_count": 204,
+    "missing_model_references": {
+      "C91": {
+        "side": "top",
+        "center_distance_mm": 22.111083
+      },
+      "C92": {
+        "side": "top",
+        "center_distance_mm": 22.345022
+      },
+      "C93": {
+        "side": "top",
+        "center_distance_mm": 23.27445
+      },
+      "C94": {
+        "side": "top",
+        "center_distance_mm": 23.977072
+      },
+      "C95": {
+        "side": "top",
+        "center_distance_mm": 25.292291
+      },
+      "R91": {
+        "side": "top",
+        "center_distance_mm": 22.138202
+      },
+      "R92": {
+        "side": "top",
+        "center_distance_mm": 22.726636
+      },
+      "R93": {
+        "side": "top",
+        "center_distance_mm": 26.322994
+      },
+      "U91": {
+        "side": "top",
+        "center_distance_mm": 18.101105
+      },
+      "U92": {
+        "side": "top",
+        "center_distance_mm": 18.494594
+      },
+      "U93": {
+        "side": "top",
+        "center_distance_mm": 19.709135
+      }
+    },
+    "populated_step_excludes_DNP": true
+  },
+  "native_verification_targets": {
+    "BivarPLPC2100": {
+      "solid_count": 1,
+      "volume_mm3": 7.290563,
+      "bounds_mm": [
+        13.7697,
+        16.0303,
+        -24.6,
+        -22.06,
+        6.6697,
+        8.9303
+      ]
+    },
+    "SiliconeSkin": {
+      "solid_count": 1,
+      "volume_mm3": 17172.658143,
+      "bounds_mm": [
+        -29.605864,
+        29.605864,
+        -26.4,
+        8.0,
+        -20.014354,
+        20.014354
+      ]
+    },
+    "TrialCover": {
+      "solid_count": 1,
+      "volume_mm3": 2575.829181,
+      "bounds_mm": [
+        -27.864921,
+        27.864921,
+        -24.6,
+        -21.0,
+        -16.005734,
+        16.005734
+      ]
+    },
+    "ProposedLED": {
+      "solid_count": 1,
+      "volume_mm3": 3.696,
+      "bounds_mm": [
+        13.8,
+        16.0,
+        -21.925,
+        -21.085,
+        6.8,
+        8.8
+      ]
+    },
+    "MountAllowance": {
+      "solid_count": 1,
+      "volume_mm3": 0.374,
+      "bounds_mm": [
+        13.8,
+        16.0,
+        -21.085,
+        -21.0,
+        6.8,
+        8.8
+      ]
+    },
+    "Laminate": {
+      "solid_count": 1,
+      "volume_mm3": 936.641728,
+      "bounds_mm": [
+        -26.0,
+        26.0,
+        -21.0,
+        -20.09,
+        -10.0,
+        10.0
+      ]
+    },
+    "SeatedShell": {
+      "solid_count": 1,
+      "volume_mm3": 5788.93099,
+      "bounds_mm": [
+        -32.5,
+        39.5,
+        -33.9,
+        -22.4,
+        -22.2,
+        -0.75
+      ]
+    },
+    "SeatedKey": {
+      "solid_count": 1,
+      "volume_mm3": 521.15,
+      "bounds_mm": [
+        19.5,
+        24.5,
+        -30.6,
+        -23.1,
+        -4.1,
+        22.05
+      ]
+    },
+    "StockPipeSection": {
+      "solid_count": 1,
+      "volume_mm3": 3.645282,
+      "bounds_mm": [
+        13.7697,
+        14.9,
+        -24.6,
+        -22.06,
+        6.6697,
+        8.9303
+      ]
+    },
+    "SiliconeSkinSection": {
+      "solid_count": 1,
+      "volume_mm3": 124.8,
+      "bounds_mm": [
+        8.5,
+        14.9,
+        -25.9,
+        -24.6,
+        -1.5,
+        13.5
+      ]
+    },
+    "TrialCoverSection": {
+      "solid_count": 1,
+      "volume_mm3": 151.078682,
+      "bounds_mm": [
+        8.5,
+        14.9,
+        -24.6,
+        -23.0,
+        -1.5,
+        13.5
+      ]
+    },
+    "ProposedLEDSection": {
+      "solid_count": 1,
+      "volume_mm3": 1.848,
+      "bounds_mm": [
+        13.8,
+        14.9,
+        -21.925,
+        -21.085,
+        6.8,
+        8.8
+      ]
+    },
+    "MountAllowanceSection": {
+      "solid_count": 1,
+      "volume_mm3": 0.187,
+      "bounds_mm": [
+        13.8,
+        14.9,
+        -21.085,
+        -21.0,
+        6.8,
+        8.8
+      ]
+    },
+    "LaminateSection": {
+      "solid_count": 1,
+      "volume_mm3": 66.976,
+      "bounds_mm": [
+        8.5,
+        14.9,
+        -21.0,
+        -20.09,
+        -1.5,
+        10.0
+      ]
+    },
+    "SeatedShellSection": {
+      "solid_count": 1,
+      "volume_mm3": 115.601315,
+      "bounds_mm": [
+        19.5,
+        25.3,
+        -33.9,
+        -26.4,
+        -4.5,
+        -0.75
+      ]
+    },
+    "SeatedKeySection": {
+      "solid_count": 1,
+      "volume_mm3": 317.675,
+      "bounds_mm": [
+        19.5,
+        24.5,
+        -30.6,
+        -26.65,
+        -4.1,
+        13.5
+      ]
+    }
+  },
+  "STEP_section_solid_count": 8,
+  "unverified": [
+    "Actual component, PCB and cover stack tolerances, rib deflection, seating force and retention.",
+    "Land pattern, DNP footprint disposition, routing and build authorization.",
+    "Optical output and viewing angle through actual silicone, and sealing."
+  ],
+  "cold_readback": {
+    "native_path": "/Users/lucianchapar/Backplane/buttplug-compass/hardware/pcb/evt1/one-board/mech/CompassStatusLightTrial.FCStd",
+    "STEP_path": "/Users/lucianchapar/Backplane/buttplug-compass/hardware/pcb/evt1/one-board/mech/CompassStatusLightTrial.step",
+    "native_sha256": "ab99af09b3ec8dafdc1f71a6b1559f2203f1e4010d44d10c345f12f91712ad16",
+    "STEP_sha256": "a9bdebf096eff5c0907416944c315d9e9cbce98b2d792a19ee05d35e877568a3",
+    "native_checked_shape_count": 16,
+    "STEP_valid_solid_count": 8,
+    "STEP_section_volume_error_mm3": 0.0,
+    "reopened_pipe_LED_gap_mm": 0.135
+  }
+}

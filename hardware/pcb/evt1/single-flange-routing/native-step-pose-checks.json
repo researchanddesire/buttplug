@@ -1,0 +1,1420 @@
+{
+  "status": "pass",
+  "native_board_sha256": "bd1d834974698c49e7bfe886a0ead1d0fb34d7bce1f324bef01f03695cfb707a",
+  "raw_native_STEP_sha256": "bd6eaba8ec2eadfbe67fc10e68853dfa4d9575d310245305abebf9df8898b117",
+  "normalized_STEP_sha256": "4f471c2a935bc842bb5bfcec6e9204f5eb15d05cf3005cfa8193b232779aceae",
+  "FreeCAD_sha256": "3b222bb0cf4f61427b42bca78e4c8089ec9e59f23050ddafc6aa18b4473b7230",
+  "package_references": 39,
+  "expected_package_solids": 141,
+  "raw_native_solids": 142,
+  "normalized_native_solids": 142,
+  "cold_FreeCAD_solids": 142,
+  "raw_native_missing": [],
+  "raw_native_remaining_board": [
+    {
+      "signature": [
+        1840.5815047337235,
+        4281.042239181115,
+        1.4013515377113215,
+        -26.407,
+        -0.01615982133599495,
+        104401.21064965875,
+        1060803.2608703356,
+        956656.0811446883,
+        7.275957614183426e-12,
+        -396.25841781008717,
+        -2.2382096176443156e-13
+      ]
+    }
+  ],
+  "normalized_missing": [],
+  "normalized_remaining_board": [
+    {
+      "signature": [
+        2022.6170381689262,
+        4304.363925616159,
+        1.4013515377113237,
+        -26.452000000000012,
+        -0.01615982133599525,
+        114755.57909858506,
+        1165717.8690882805,
+        1051299.3928293865,
+        -2.3283064365386963e-10,
+        -435.448810780321,
+        1.8530954548623413e-11
+      ]
+    }
+  ],
+  "cold_FreeCAD_missing": [],
+  "cold_FreeCAD_remaining_board": [
+    {
+      "signature": [
+        2022.6170381689362,
+        4304.363925616177,
+        1.4013515377113177,
+        -26.452,
+        -0.016159821335993984,
+        114755.57909858777,
+        1165717.8690882868,
+        1051299.392829395,
+        7.958078640513122e-12,
+        -435.44881078032495,
+        -1.9539925233402755e-13
+      ]
+    }
+  ],
+  "maximum_absolute_metric_errors": {
+    "raw_native": [
+      1.438849039914203e-13,
+      1.1368683772161603e-12,
+      3.410605131648481e-13,
+      7.105427357601002e-15,
+      1.5987211554602254e-13,
+      3.637978807091713e-12,
+      1.4551915228366852e-11,
+      3.637978807091713e-12,
+      2.464226739329334e-13,
+      1.8189894035458565e-12,
+      1.7053025658242404e-13
+    ],
+    "normalized_STEP": [
+      6.721734280290548e-12,
+      4.313704948799568e-11,
+      9.109157872444484e-12,
+      5.112354983793921e-12,
+      1.504130153762162e-12,
+      9.345058060716838e-11,
+      7.601386187161552e-11,
+      1.7053025658242404e-10,
+      3.949907068090397e-11,
+      2.112202079906922e-11,
+      8.86224427176785e-12
+    ],
+    "cold_FreeCAD": [
+      8.526512829121202e-14,
+      1.7053025658242404e-13,
+      2.1316282072803006e-14,
+      7.105427357601002e-15,
+      3.907985046680551e-14,
+      3.524291969370097e-12,
+      7.432277016050648e-12,
+      5.4569682106375694e-12,
+      6.163958232718869e-13,
+      2.704753088167422e-12,
+      6.252776074688882e-13
+    ]
+  },
+  "metric_order": [
+    "volume_mm3",
+    "area_mm2",
+    "COM_x_mm",
+    "COM_y_mm",
+    "COM_z_mm",
+    "Ixx_mm5",
+    "Iyy_mm5",
+    "Izz_mm5",
+    "Ixy_mm5",
+    "Ixz_mm5",
+    "Iyz_mm5"
+  ],
+  "absolute_comparison_tolerance": 1e-05,
+  "raw_export_seating_delta_productY_mm": {
+    "F": 0.005,
+    "B": 0.085
+  },
+  "raw_export_note": "KiCad exports FR4Z0...0.91, FmodelZ0.995/BmodelZ\u22120.085. Its mask/copper/solder model seating differs from the agreed finished1mmPCB. Exact side offsets are explicit; no single rigid whole-STEP fit is claimed.",
+  "comparison": "every actual package solid volume,area,centre-of-mass and full central inertia tensor matches with absolute error<=1e-5 in mm-derived units; source/native pad positions independently constrain electrical orientation; exactly1PCB solid remains. Full BReps are retained. Raw spline bounding optimization is not used as a pose proxy.",
+  "parts": [
+    {
+      "ref": "CT1",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "f5fd0bac157346b937ba0e408945dffc4b5c7ba9d160ed27a018b7758d7964bb",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -16.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -26.952
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.005
+    },
+    {
+      "ref": "CT4",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "f5fd0bac157346b937ba0e408945dffc4b5c7ba9d160ed27a018b7758d7964bb",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -26.952
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.005
+    },
+    {
+      "ref": "SW2",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "587521eeb9e74a89206aa30ba175b56ce2e6906ce77ce09af076fdddba9bd5d6",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -9.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -26.952
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.005
+    },
+    {
+      "ref": "SW1",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "587521eeb9e74a89206aa30ba175b56ce2e6906ce77ce09af076fdddba9bd5d6",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -17.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -26.952
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.005
+    },
+    {
+      "ref": "CT3",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "f5fd0bac157346b937ba0e408945dffc4b5c7ba9d160ed27a018b7758d7964bb",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -4.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -26.952
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.005
+    },
+    {
+      "ref": "CT2",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "f5fd0bac157346b937ba0e408945dffc4b5c7ba9d160ed27a018b7758d7964bb",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -10.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          -26.952
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          10.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.005
+    },
+    {
+      "ref": "U71",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "61bf9ccef024ce8a71b4968776fbfe67acaca641481762d12dab3c0a21a12213",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -7.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "F1",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "5e6dcbe286696143d35a8ea37d91eef4b54ff3d1bd7c2c2b4dedda83d3f8e203",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          5.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R36",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -12.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R75",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+      "pose_matrix4": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          -18.8
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          3.5
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "D71",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "6c72b6baeee0baa9075c149ba2e76f711328315273e81580dbd57fb36a86c1e3",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          7.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -6.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "U75",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "9491de18305b16fe125ee3d603109a29edd837d50d22305b6f929886492ce755",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          6.3
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          9.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R33",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -12.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          5.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "C31",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+      "pose_matrix4": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          -32.4
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          1.0,
+          -0.0,
+          0.0,
+          9.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "J4",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "470db6ec39ba9d16e8d1dde845be2fd86ecf9e8280643d8e226b3ef821c9716e",
+      "pose_matrix4": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          -15.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          -8.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "C71",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -9.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "C84",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          36.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -3.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "C83",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+      "pose_matrix4": [
+        [
+          0.0,
+          -1.0,
+          0.0,
+          30.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          -1.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "U81",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "5e6c16287491528f89c09590e0d5dace14debf478226f74b45504eb906119145",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R31",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -18.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          5.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "C34",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "pose_matrix4": [
+        [
+          0.0,
+          -1.0,
+          0.0,
+          12.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          -1.0,
+          -0.0,
+          0.0,
+          -4.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "J7",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "ff33172378d63a6a8e51e18f421337f1e5972a2c5b026c0f217347e4be9be191",
+      "pose_matrix4": [
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -7.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          -1.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "D1",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "4413b86c5a559a63b29f1f53fd235ffe38dd235d3c16750a8a78e855c9a802ef",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          9.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          5.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R76",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+      "pose_matrix4": [
+        [
+          -1.0,
+          0.0,
+          0.0,
+          -18.8
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.5
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R71",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "91507e5af4251cb4ef38e04889c9b98da29904432bd83786bba13ae9b605eacb",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -7.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "D73",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "6c72b6baeee0baa9075c149ba2e76f711328315273e81580dbd57fb36a86c1e3",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -3.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "C33",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -18.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -4.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R37",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -18.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "C32",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "pose_matrix4": [
+        [
+          0.0,
+          1.0,
+          0.0,
+          -29.9
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          1.0,
+          -0.0,
+          0.0,
+          9.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R39",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          13.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          5.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "D72",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "6c72b6baeee0baa9075c149ba2e76f711328315273e81580dbd57fb36a86c1e3",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R38",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -15.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R40",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "ded342cdb394fb45395227beaaa75cc390613cf2581b29cd6d22c12abd6103b2",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          13.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R32",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -15.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          5.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "U6",
+      "valid": true,
+      "actual_solids": 103,
+      "model_sha256": "a4ed075447476cb39cbee4f5889f163ff8abae111efcf27c3559b8dafa1085aa",
+      "pose_matrix4": [
+        [
+          0.0,
+          -1.0,
+          0.0,
+          -24.4
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          -1.0,
+          -0.0,
+          0.0,
+          6.6
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R35",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -15.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "R34",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -18.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          2.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "C82",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          36.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    },
+    {
+      "ref": "C81",
+      "valid": true,
+      "actual_solids": 1,
+      "model_sha256": "03e44c4b2b727b8d4b6b1fd598cbd12dd5e614f1dfeefa96a92a07e3a3b312a2",
+      "pose_matrix4": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          33.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -25.952
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          3.0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "raw_native_export_productY_offset_mm": 0.085
+    }
+  ],
+  "all_native_geometry_valid": true,
+  "PCB_native_sketch_fully_constrained": true,
+  "PCB_finished_Pad_mm": 1,
+  "physical_fit_or_process_acceptance": false
+}

@@ -1,6 +1,6 @@
 # Source files
 
-Browse the [hardware development branch](https://github.com/researchanddesire/buttplug/tree/backplane/trial) for the checked-in design sources.
+Browse the [repository](https://github.com/researchanddesire/buttplug/tree/main) for the checked-in design sources.
 
 Paths are repository-relative. Use native CAD and KiCad sources for changes;
 reports apply only to the revision they bind.

@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-18T13:38:27",
+    "ignored_checks": [],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "compass-one-board.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1857 mm)",
+            "items": [
+                {
+                    "description": "Track [PACK_NTC] on In1.Cu, length 1.9799 mm",
+                    "pos": {
+                        "x": 95.2,
+                        "y": 107.7
+                    },
+                    "uuid": "ab8e54d8-682d-40c8-8a13-c6564a22333b"
+                },
+                {
+                    "description": "NPTH pad of MH1",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 108.4
+                    },
+                    "uuid": "6376866e-06da-43a8-ae3d-ecc8e3f5d816"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "Hole clearance violation (board setup constraints hole clearance 0.2000 mm; actual 0.1880 mm)",
+            "items": [
+                {
+                    "description": "Track [PACK_NTC] on In1.Cu, length 1.9000 mm",
+                    "pos": {
+                        "x": 93.3,
+                        "y": 107.7
+                    },
+                    "uuid": "924c4e71-477a-483a-9395-112ca7f0f82d"
+                },
+                {
+                    "description": "NPTH pad of MH1",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 108.4
+                    },
+                    "uuid": "6376866e-06da-43a8-ae3d-ecc8e3f5d816"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}
