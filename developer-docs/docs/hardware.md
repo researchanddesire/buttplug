@@ -10,9 +10,7 @@ reports apply only to the revision they bind.
 | Subsystem | Editable source | Evidence / specification |
 | --- | --- | --- |
 | Integrated PCB | `boards/compass-one-board/compass-one-board.kicad_pro` | Footprints and 3D models in the same folder (`lib/`, `3dmodels/`) |
-| Magnetic cable head | `boards/compass-cable-head/compass-cable-head.kicad_pro`; `mech/CompassMagneticCable*.FCStd` | `compass-magnetic-cable-fit.json`, `compass-magnetic-cable-key-trial-fit.json` |
-| Status light trials | `mech/CompassStatusLightTrial.FCStd`, `CompassStatusLightTrimTrial.FCStd` | Adjacent `.fit.json` |
-| Flush contact section | `mech/CompactFlushContactSection.FCStd` | `compact-flush-contact-fit.json` |
+| Magnetic cable head | `boards/compass-cable-head/compass-cable-head.kicad_pro`; `mech/CompassMagneticCable.FCStd` | `compass-magnetic-cable-fit.json` |
 | Metal DFM study | `mech/metal-dfm/` | `README.md`, `DFM.md`, `review.json` |
 | Full assembly | `mech/compass-device.FCStd` | `device-fit.json`, cutaway/open STEP exports |
 | Named mechanical parts | Same `mech/` folder: `compass_datums.py` and one script/native per part | `README.md`, `body-profile.json`, `cap-seal-fit.json` |

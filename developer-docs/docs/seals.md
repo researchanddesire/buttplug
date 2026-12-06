@@ -87,5 +87,5 @@ an open path into the flange.
 surface, keeping the 6 mm pitch. The head bears on the cover and an individual
 1.8 × 0.4 mm ring sits in a 0.30 mm deep face gland for 25% nominal squeeze.
 An inside clip locates the stem. Check mold flash, clip retention, unmated wash
-sealing, wet bridging and USB before adopting it. See
-`mech/compact-flush-contact-fit.json`.
+sealing, wet bridging and USB before adopting it. The section model is in Git history
+(`CompactFlushContactSection`, before the Dec 6 trial cleanup).
