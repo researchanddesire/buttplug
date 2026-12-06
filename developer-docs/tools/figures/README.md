@@ -15,7 +15,7 @@ Requirements: FreeCAD 1.1 (`/Applications/FreeCAD.app`), Blender 3.5+
 | Dock meshes | `/Applications/FreeCAD.app/Contents/Resources/bin/freecadcmd -c "exec(compile(open('export_dock.py').read(), 'export_dock.py', 'exec'), {'__file__': 'export_dock.py'})"` | `.cache/figures/dock.obj`, `dock-parts.json` |
 | Device renders | `./render_all_device.sh`, or `blender -b --python render_device.py -- <shot>` | `.cache/figures/raw/<shot>.png` + anchor JSON |
 | Dock renders | `./render_all_dock.sh` | `.cache/figures/raw/dock-<shot>.png` |
-| Labels | `python3 make_device_figures.py`, `python3 make_dock_figures.py` | `docs/assets/device/`, `docs/assets/dock/`, `assembly-docs/assets/assembly/` |
+| Labels | `python3 make_device_figures.py` | `docs/assets/device/`, `assembly-docs/assets/assembly/` |
 | PCB | `python3 make_pcb_figures.py` | `assembly-docs/assets/pcb/pcb-*.jpg` |
 | Sections | `freecadcmd -c "exec(compile(open('extract_sections.py').read(), 'extract_sections.py', 'exec'), {'__file__': 'extract_sections.py'})"` | `.cache/figures/drawings/geom.json` |
 | Drawings | `python3 make_drawings.py` | `docs/assets/drawings/*.svg`, `.pdf`, `.png` |

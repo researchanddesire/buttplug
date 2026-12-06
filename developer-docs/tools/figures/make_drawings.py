@@ -4,7 +4,7 @@ Run (system python): python3 make_drawings.py
 Needs developer-docs/.cache/figures/drawings/geom.json from extract_sections.py (FreeCAD).
 Writes developer-docs/docs/assets/drawings/*.svg, *.pdf and *.png.
 Every dimension is the CAD value (measured from MetalBody.step, MotorThermistorCap.step,
-ThinRearNut.step and CapFaceSeal.step in hardware/pcb/evt1/one-board/mech/).
+ThinRearNut.step and CapFaceSeal.step in mech/).
 """
 import json, os, math, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -174,7 +174,7 @@ def sheet_body():
     S.title_block({'title': 'Metal body', 'subtitle': 'Turned body: M18×1 rear stub, Ø15 neck, Ø28 nose bore, M30×1.5 nose thread',
                    'number': 'MetalBody', 'material': 'Stainless 304 (316L alt.)', 'finish': 'Polished, see note 7',
                    'scale': '2:1', 'rev': 'EVT1', 'date': DATE, 'sheet': '1 / 3', 'units': 'mm',
-                   'source': 'hardware/pcb/evt1/one-board/mech/MetalBody.step'})
+                   'source': 'mech/MetalBody.step'})
     finish_sheet(S, 'metal-body')
 
 
@@ -249,7 +249,7 @@ def sheet_cap():
     S.title_block({'title': 'Nose cap', 'subtitle': 'Turned cap: motor pocket, offset sensor drill, M30×1.5 spigot',
                    'number': 'MotorThermistorCap', 'material': 'Stainless 304 (316L alt.)', 'finish': 'Polished dome',
                    'scale': '2.5:1', 'rev': 'EVT1', 'date': DATE, 'sheet': '2 / 3', 'units': 'mm',
-                   'source': 'hardware/pcb/evt1/one-board/mech/MotorThermistorCap.step'})
+                   'source': 'mech/MotorThermistorCap.step'})
     finish_sheet(S, 'nose-cap')
 
 
@@ -313,7 +313,7 @@ def sheet_assembly():
     S.title_block({'title': 'Metal assembly and joints', 'subtitle': 'Body, nose cap, nose O-ring and rear nut',
                    'number': 'compass-device (metal)', 'material': 'See parts list', 'finish': '—',
                    'scale': '1.5:1', 'rev': 'EVT1', 'date': DATE, 'sheet': '3 / 3', 'units': 'mm',
-                   'source': 'hardware/pcb/evt1/one-board/mech/compass-device.FCStd'})
+                   'source': 'mech/compass-device.FCStd'})
     finish_sheet(S, 'metal-assembly')
 
 

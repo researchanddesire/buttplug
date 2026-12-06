@@ -16,24 +16,9 @@ platformio_private.ini
 # Local browser captures and diagram-generation scratch files
 /artifacts/
 
-# WireViz review renders/child BOMs are regenerated from the editable sources.
-/hardware/cables/prototype-r0/*.svg
-/hardware/cables/prototype-r0/*.png
-/hardware/cables/prototype-r0/*.html
-/hardware/cables/prototype-r0/*.bom.tsv
-
-# Regenerable manufacturing-study view meshes and section cache
-/hardware/cad/manufacturing-layout/*-view.stl
-/hardware/cad/manufacturing-layout/section-data.json
-/hardware/cad/manufacturing-layout/overmold-trial/*-view.stl
-/hardware/cad/manufacturing-layout/charging-dock/*-view.stl
-
-# Generated cable artifacts are rebuilt from WireViz recipes.
-/hardware/cables/**/*.svg
-/hardware/cables/**/*.png
-/hardware/cables/**/*.html
-/hardware/cables/**/*.bom.tsv
-/cable-export/
+# Scratch output from the mech/mockup FreeCAD scripts and KiCad local history
+/build/
+**/.history/
 
 # Docs figure pipeline caches (meshes, raw renders); regenerate with developer-docs/tools/figures/
 /developer-docs/.cache/

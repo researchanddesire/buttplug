@@ -170,8 +170,8 @@ lag before predicting a cooling wait or selecting the fan. Include fan start,
 stall and blocked-vent cases. Any vents must preserve opaque UV containment;
 no direct light path or defeated lid cutoff is acceptable.
 
-Use the matching revision of
-`hardware/pcb/evt1/dock-safety/power-budget.json` for the source allocation.
+The dock power budget (`power-budget.json`, in Git history with the deferred
+dock) gave the source allocation.
 A fan has no qualified allowance. Charging-only/cooldown scheduling may free
 UV allocation, but source, startup and transient limits need separate budgets.
 No fan part, airflow route or cooldown time is selected. Compare passive
@@ -237,8 +237,9 @@ Source hashes, passive temperature bounds, energy balance and a high-conductivit
 comparison against `tau_bulk=rho*cp*V/(h*A)` pass. The latter's maximum mean
 temperature error is 0.00021°C. Sensor lag is separate from that bulk time constant.
 
-Inputs, source hashes, full curves and threshold CSV live in
-`hardware/design/thermal-presence/`. Regenerate from the repository root with a
+The study's inputs, source hashes, full curves, threshold CSV and its script
+(`tools/study_thermal_presence.py`) were removed from the working tree in the
+Dec 6 cleanup and are in Git history. To rerun it, restore them and use a
 Python environment containing NumPy, SciPy and Matplotlib:
 
 ```sh

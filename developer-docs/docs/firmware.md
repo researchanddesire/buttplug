@@ -1,14 +1,8 @@
 # Firmware
 
-Three processors run code in the product:
-
-| Processor | Where | Code | Job |
-| --- | --- | --- | --- |
-| ESP32-C3 | Device board | `firmware/` (ESP-IDF, PlatformIO) | Sensors, motor, buttons, USB console |
-| STM32L071 | Dock Main | `dock-firmware/` | Screen, buttons, UV cycle, interlock monitoring |
-| RP2040 | Dock Main | `dock-firmware/wired-main/` | USB host in local mode |
-
-None of it has run on EVT1 hardware yet.
+The device's ESP32-C3 runs `firmware/` (ESP-IDF, PlatformIO): sensors, motor,
+buttons and the USB console. It has not run on EVT1 hardware yet. The deferred
+dock's STM32 and RP2040 firmware is in Git history.
 
 ## Build
 
@@ -16,26 +10,18 @@ None of it has run on EVT1 hardware yet.
 # Device (from the repository root)
 python -m pip install -r firmware/requirements-build.txt
 pio run -d firmware -e evt1-one-board
-
-# Dock controller (STM32), host tests then the ARM build
-make -C dock-firmware test
-make -C dock-firmware PROFILE=wired CROSS=/path/to/arm-none-eabi-
 ```
 
-The RP2040 host builds with the Pico SDK; see `dock-firmware/wired-main/README.md`.
 `evt1-one-board` is the profile for the current device board. The `evt1` and
 `prototype-r0` profiles are for earlier boards.
 
 ## Flash
 
-The device is programmed over its own USB, through the dock contacts. Put the
-dock in PC mode (the default), connect the computer to the dock's USB-C port
-and flash the images from `firmware/.pio/build/evt1-one-board/` with esptool,
+The device is programmed over its own USB, through the flange contacts and the
+magnetic USB-C cable (or the J4 bench service cable). Flash the images from `firmware/.pio/build/evt1-one-board/` with esptool,
 using the offsets in `flasher_args.json`. If the firmware is not responding,
 enter the ROM bootloader: hold **Mode** while holding **Power** for 7.5 s to
-reset. The full procedure is in `dock-firmware/wired-main/BRINGUP.md`.
-
-The STM32 is programmed over SWD (Tag-Connect pads J202 on Main).
+reset.
 
 ## What the device firmware does
 
@@ -64,7 +50,6 @@ The STM32 is programmed over SWD (Tag-Connect pads J202 on Main).
 ```sh
 sh firmware/tests/run_host_tests.sh
 sh firmware/tests/run_evt_console_tests.sh
-make -C dock-firmware test
 ```
 
 ## Known gap

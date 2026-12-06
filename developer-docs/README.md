@@ -14,9 +14,8 @@ Open <http://127.0.0.1:8000/>. The preview reloads when documentation changes.
 Generated output goes to the ignored `developer-docs/site/` directory; do not
 commit it.
 
-Navigation is defined in `docs/.pages`; current pages and the archive index
-are listed explicitly. Update those current pages in place. Archived studies remain available
-for targeted lookup and are excluded from normal search. Figures under
+Navigation is defined in `docs/.pages`; current pages are listed explicitly.
+Update them in place; earlier studies are in Git history. Figures under
 `docs/assets/` are copied into the rendered site. `assembly_source.py` renders
 `assembly-docs/assembly-guide.md` as the site’s assembly guide and watches its
 source during preview; edit that source rather than maintaining a duplicate.

@@ -8,8 +8,10 @@ Guidance for agents working in this product repository.
 - Developer documentation lives in `developer-docs/docs/`.
 - End-user documentation lives in the separate `simple-docs` repository.
 - BOM data lives in `hardware/bom.csv` and is human-owned.
-- Hardware source folders are `hardware/cad/`, `hardware/pcb/`, and
-  `hardware/cables/`.
+- Boards (one KiCad project each) live in `boards/<name>/`, mechanical parts in
+  `mech/`, harness sources in `cables/`, things designed here but never ordered
+  in `extra/`, and generated manufacturing files in `mfg/` (never edit by hand).
+  `hardware/` holds only `bom.csv`, at the path the org BOM tooling expects.
 
 Do not commit generated assembly-site output to this repo. The assembly docs
 aggregator renders `hardware/bom.csv` into the copied `assembly-docs/bom.md`
@@ -53,7 +55,7 @@ docs; do not copy child cable BOM details into `hardware/bom.csv`.
   behavior changes.
 - Update `assembly-docs/` with build steps, assembly photos, tools, hardware
   source links, and BOM page prose.
-- Update `assembly-docs/cable-harnesses.md` when `hardware/cables/` gains or
+- Update `assembly-docs/cable-harnesses.md` when `cables/` gains or
   changes Wireviz sources.
 - Open a change in `simple-docs` for customer-facing quick starts,
   troubleshooting, FAQs, and support content.
@@ -90,10 +92,9 @@ docs; do not copy child cable BOM details into `hardware/bom.csv`.
 ## Current Work
 
 Build from the latest choices. Do not bring back a superseded direction
-without the owner's OK; earlier directions live in Git history and
-`developer-docs/docs/archive/`, not here.
+without the owner's OK; earlier directions live in Git history, not here.
 
-- **Source of truth for the device:** `hardware/pcb/evt1/one-board/.backplane/intent.md`
+- **Source of truth for the device:** `.backplane/intent.md`
   (goal, parts, dated owner choices). Read it before any device change and
   record new owner choices there. Status and open questions:
   `developer-docs/docs/status.md`. The published site (`developer-docs/`,
@@ -104,7 +105,7 @@ without the owner's OK; earlier directions live in Git history and
   flush with the silicone. One shine-through addressable RGB LED (D91) shows
   status. The cable head must not carry a PD trigger that could ask for more
   than 5 V. The dock is deferred.
-- **Board:** `hardware/pcb/evt1/one-board/compass-one-board.kicad_pro`, 52 × 20 mm,
+- **Board:** `boards/compass-one-board/compass-one-board.kicad_pro`, 52 × 20 mm,
   4 layers, two-sided assembly, 0.1 mm track/clearance and 0.45/0.2 mm vias.
   Edit it in KiCad. `compact_layout.py` and `build/pipeline.sh` are retired:
   they rebuild the board from an old source and would discard the hand routing.
@@ -132,7 +133,6 @@ without the owner's OK; earlier directions live in Git history and
   is secondary to the template UI; wear telemetry and Lockbox reductions stay
   disabled until wear detection is qualified.
 - Keep current developer docs short and update them in place. Do not append
-  revision logs or duplicate history. Use `developer-docs/docs/archive/` only
-  for a specific historical question; do not load the whole archive for context.
+  revision logs or duplicate history. Earlier studies are in Git history only.
 - Do not commit backups (`backup/` folders, `*-before-*` copies); Git history
   keeps earlier revisions. Publication and licenses remain pending.

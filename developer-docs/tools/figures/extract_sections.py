@@ -11,7 +11,7 @@ import TechDraw
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
-MECH = os.path.join(os.environ.get('COMPASS_DESIGN_ROOT', REPO), 'hardware/pcb/evt1/one-board/mech')
+MECH = os.path.join(os.environ.get('COMPASS_DESIGN_ROOT', REPO), 'mech')
 OUT = os.path.join(os.path.dirname(os.path.dirname(HERE)), '.cache', 'figures', 'drawings')
 os.makedirs(OUT, exist_ok=True)
 sys.path.insert(0, MECH)

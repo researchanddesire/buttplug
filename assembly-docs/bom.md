@@ -15,7 +15,7 @@ The assembly-docs aggregator renders the CSV here at build time. Do not hand-edi
 
 | Item | Used for | Status |
 | --- | --- | --- |
-| Two-jaw driver for the 24 AF × 4 mm thin nut | Rear nut, device step 1 | Proposal: `hardware/cad/manufacturing-layout/evt1-integration/rear-joint-trial/TwoJawDriver.step` |
+| Two-jaw driver for the 24 AF × 4 mm thin nut | Rear nut, device step 1 | Proposal: `extra/jigs/TwoJawDriver.step` |
 | Loctite 243 | Rear nut thread | Candidate |
 | JST SH crimp tool | Motor and tip-sensor plugs | Required |
 | JST GH crimp tool | Dock UV and Hall harnesses | Required |

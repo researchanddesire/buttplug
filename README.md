@@ -9,29 +9,40 @@ cap with a cast silicone flange. One 52 × 20 mm board in the flange carries the
 ESP32-C3, charger, motor driver, temperature sensing, compass and an RGB status
 light. A protected LiPo and the vibration motor sit in the bulb. It charges and
 talks USB through four flush contacts on the flange, using a finished USB-C
-magnetic cable. The clamshell charging dock (screen, three buttons, UV-C) is
-deferred.
+magnetic cable.
 
 ![Compass device](developer-docs/docs/assets/device/device-hero.jpg)
 
 **Status:** EVT1 design in CAD and KiCad. The current device still needs
-assembly and bench commissioning; the dock is deferred. See [Project status](developer-docs/docs/status.md).
+assembly and bench commissioning. See [Project status](developer-docs/docs/status.md).
 
 | Start here | |
 | --- | --- |
 | How the device works | [developer-docs/docs/device.md](developer-docs/docs/device.md) |
 | Step-by-step assembly | [assembly-docs/assembly-guide.md](assembly-docs/assembly-guide.md) |
 | Metal part drawings | [developer-docs/docs/drawings.md](developer-docs/docs/drawings.md) |
-| Charging dock | [developer-docs/docs/charging-dock.md](developer-docs/docs/charging-dock.md) |
-| Device CAD (FreeCAD scripts, STEP) | [hardware/pcb/evt1/one-board/mech/](hardware/pcb/evt1/one-board/mech/README.md) |
-| Device board (KiCad) | [hardware/pcb/evt1/one-board/](hardware/pcb/evt1/one-board/README.md) |
-| Dock CAD | [hardware/cad/evt1-assembly/evt1-wired/](hardware/cad/evt1-assembly/evt1-wired/README.md) |
+| Device CAD (FreeCAD scripts, STEP) | [mech/](mech/README.md) |
+| Device board (KiCad) | [boards/compass-one-board/](boards/compass-one-board/README.md) |
 | Firmware | [developer-docs/docs/firmware.md](developer-docs/docs/firmware.md) |
 | Requirements | [developer-docs/docs/prd.md](developer-docs/docs/prd.md) |
 | Human-owned BOM | [hardware/bom.csv](hardware/bom.csv) |
 
-Use Git history and [archived studies](developer-docs/docs/archive/index.md)
-for earlier work.
+## Layout
+
+| Folder | What it holds |
+| --- | --- |
+| `boards/compass-one-board/` | Device PCB (KiCad), with its own footprint libraries and 3D models |
+| `boards/compass-cable-head/` | Magnetic cable head reference board (not ordered) |
+| `mech/` | Device mechanical parts: FreeCAD scripts, natives and STEP, plus the magnetic cable and status light trials |
+| `cables/` | WireViz harness sources |
+| `extra/` | Designed here but never ordered (the inert print mockup) |
+| `mfg/` | Generated manufacturing files; never edit by hand |
+| `firmware/` | Device firmware (ESP32-C3) |
+| `hardware/bom.csv` | Human-owned BOM, at the path the org tooling expects |
+| `developer-docs/`, `assembly-docs/` | Developer site and assembly guide |
+
+Earlier studies, the two-board EVT1, the deferred charging dock and its
+firmware are in Git history.
 The docs build automatically when changes land on `main`. See [developer site setup](developer-docs/README.md).
 
 Forked from [researchanddesire/rad-project-template](https://github.com/researchanddesire/rad-project-template).

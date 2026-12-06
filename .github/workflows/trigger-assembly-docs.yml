@@ -12,8 +12,9 @@ on:
       - 'assembly-docs/**'
       - 'hardware/bom.csv'
       - 'hardware/**/bom.csv'
-      - 'hardware/pcb/**'
-      - 'hardware/cables/**'
+      - 'boards/**'
+      - 'cables/**'
+      - 'mfg/cables/**'
 
 jobs:
   dispatch:

@@ -9,27 +9,18 @@ reports apply only to the revision they bind.
 
 | Subsystem | Editable source | Evidence / specification |
 | --- | --- | --- |
-| Integrated PCB | `hardware/pcb/evt1/one-board/compass-one-board.kicad_pro` | Adjacent layout reports; refresh after edits |
-| Full assembly | `hardware/pcb/evt1/one-board/mech/compass-device.FCStd` | `device-fit.json`, cutaway/open STEP exports |
+| Integrated PCB | `boards/compass-one-board/compass-one-board.kicad_pro` | Footprints and 3D models in the same folder (`lib/`, `3dmodels/`) |
+| Magnetic cable head | `boards/compass-cable-head/compass-cable-head.kicad_pro`; `mech/CompassMagneticCable*.FCStd` | `compass-magnetic-cable-fit.json`, `compass-magnetic-cable-key-trial-fit.json` |
+| Status light trials | `mech/CompassStatusLightTrial.FCStd`, `CompassStatusLightTrimTrial.FCStd` | Adjacent `.fit.json` |
+| Flush contact section | `mech/CompactFlushContactSection.FCStd` | `compact-flush-contact-fit.json` |
+| Metal DFM study | `mech/metal-dfm/` | `README.md`, `DFM.md`, `review.json` |
+| Full assembly | `mech/compass-device.FCStd` | `device-fit.json`, cutaway/open STEP exports |
 | Named mechanical parts | Same `mech/` folder: `compass_datums.py` and one script/native per part | `README.md`, `body-profile.json`, `cap-seal-fit.json` |
 | Pack support and wiring | `InternalCradle.FCStd`, `CradleWireGuide.FCStd`, `Internals.FCStd` in that folder | `cradle-fit.json`, `cradle-installation-fit.json`, `internals-fit.json` |
-| Pack | `hardware/pcb/evt1/one-board/pack-spec.json` | Adjacent `PACK-RFQ.md`, BC-PACK-EVT1-002 |
-| Harnesses | `hardware/pcb/evt1/one-board/build_harnesses.py` | Generated `hardware/cables/evt1/one-board/` |
+| Pack | `boards/compass-one-board/pack-spec.json` | Adjacent `PACK-RFQ.md`, BC-PACK-EVT1-002 |
+| Harnesses | `cables/*.yml` (WireViz) | Generated BOMs and diagrams in `mfg/cables/` |
 | Plug firmware | `firmware/` | `platformio.ini`, `main/`, `tests/` |
 | Metal drawings | `developer-docs/tools/figures/make_drawings.py` | Sheets in `developer-docs/docs/assets/drawings/` (SVG, PDF, PNG) |
-
-## Dock
-
-| Subsystem | Editable source | Evidence / specification |
-| --- | --- | --- |
-| Wired assembly | `hardware/cad/evt1-assembly/evt1-wired/DockAssembly.FCStd` | Adjacent `README.md`, linked `pcb/` and `sources/`, fit reports |
-| Main PCB | `hardware/pcb/evt1/case-telemetry-study/wired-main/dock-wired-system.kicad_pro` | `active-routing.json`, package/parity records |
-| System tracing | `dock-wired-transport.kicad_pro` in that same folder | Shared leaf sheets and system netlist |
-| USB host and UI | `dock-firmware/wired-main/`, `dock-firmware/` | Target READMEs, `BRINGUP.md`, build reports |
-| Compact dock fit studies | `hardware/pcb/evt1/one-board/mech/CompactDockFit.FCStd`, `CompactMagneticDock.FCStd`, `CompactFlushContactSection.FCStd` | Adjacent fit JSON files and STEP exports |
-| Hall cutoff | `hardware/pcb/evt1/dock-safety/wired-hall-head/` | Head, Main receiver and fault-budget studies |
-| UV modules | `hardware/pcb/evt1/dock-uv/` | Matched population and power-budget sources |
-| Enclosure quote | `hardware/design/evt1-bench-ordering/dock-enclosure/` | Re-export after geometry changes |
 
 ## Shared records
 
@@ -39,5 +30,5 @@ reports apply only to the revision they bind.
 - Reviews and physical bench records: existing Compass doc in R+D Drive; identify Git, board and native assembly revisions.
 - Images: every render, drawing and diagram on this site is regenerated from the CAD by the scripts in `developer-docs/tools/figures/` (see its README).
 
-Earlier manufacturing, split-board and single-flange studies remain references;
-their fit counts and quote packages do not describe the compact device.
+Earlier studies, the two-board EVT1 and the deferred charging dock are in Git
+history.

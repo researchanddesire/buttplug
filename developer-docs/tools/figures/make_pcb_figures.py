@@ -1,7 +1,7 @@
 """PCB figures: kicad-cli renders of both faces with labelled parts.
 
 Run (system python): python3 make_pcb_figures.py
-Renders hardware/pcb/evt1/one-board/compass-one-board.kicad_pcb (read only) into
+Renders boards/compass-one-board/compass-one-board.kicad_pcb (read only) into
 .cache/figures/pcb/ and writes assembly-docs/assets/pcb/pcb-front.jpg, pcb-back.jpg, pcb-angle.jpg.
 """
 import os, sys, json, subprocess
@@ -10,7 +10,7 @@ import annotate, pngutil
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
-BOARD = os.path.join(os.environ.get('COMPASS_DESIGN_ROOT', REPO), 'hardware/pcb/evt1/one-board/compass-one-board.kicad_pcb')
+BOARD = os.path.join(os.environ.get('COMPASS_DESIGN_ROOT', REPO), 'boards/compass-one-board/compass-one-board.kicad_pcb')
 DOCS = os.path.abspath(os.path.join(HERE, '..', '..'))
 CACHE = os.path.join(DOCS, '.cache', 'figures', 'pcb')
 OUT = os.path.join(os.path.dirname(DOCS), 'assembly-docs', 'assets', 'pcb')

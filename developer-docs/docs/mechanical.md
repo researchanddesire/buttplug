@@ -1,7 +1,7 @@
 # Mechanical design
 
 Every device part is a FreeCAD script with its dimensions as named parameters,
-in `hardware/pcb/evt1/one-board/mech/`. Shared numbers (flange size, board
+in `mech/`. Shared numbers (flange size, board
 position, joint datums) are in `compass_datums.py`. Each part has a native
 `.FCStd`, a `.STEP` export and, where it is to be ordered, a `.fab.json`.
 

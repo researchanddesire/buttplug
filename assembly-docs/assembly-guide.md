@@ -1,10 +1,8 @@
 # Assembly guide
 
-Proposed trial sequence for the compact device and the wired integration dock.
+Proposed trial sequence for the compact device.
 Click an illustration for the full-size CAD view. Part numbers match the
 [exploded view](../developer-docs/docs/device.md).
-
-[Device assembly](#device-assembly) · [Dock assembly](#dock-assembly)
 
 !!! danger "Build the first one without a battery"
     Do the first assembly with a dummy battery and no power, to check fits and
@@ -39,7 +37,7 @@ Click an illustration for the full-size CAD view. Part numbers match the
   their faces. Leave JP1 open for now (charging disabled).
 - **Pigtails:** crimp the motor pigtail (2 × 28 AWG) and the tip-sensor pigtail
   (2 × 32 AWG) into JST SHR-02V-S housings and splice them to the parts' leads.
-  Recipes are in `hardware/cables/evt1/one-board/`.
+  Recipes are in `cables/`.
 
 ## Device assembly
 
@@ -180,150 +178,6 @@ M1.4 × 4 screws (14).
 ### Inspect the trial build
 
 Check both buttons through the skin, then inspect the neck bond and seals.
-Use the matching bench or direct-PC fixture for enumeration and recovery.
-The wired dock needs a compact seat and contact head before it can be used for
-those tests. Use the [firmware and calibration instructions](../developer-docs/docs/firmware.md)
+Use the bench service cable or a magnetic USB-C cable for enumeration and
+recovery. Use the [firmware and calibration instructions](../developer-docs/docs/firmware.md)
 on the powered bench build.
-
-## Dock assembly
-
-These steps illustrate the wired integration dock. Fit the base from the bottom
-up because each layer covers the one below it. The compact magnetic dock is a
-separate concept. See [Charging dock](../developer-docs/docs/charging-dock.md#compact-fit-studies).
-
-### Step D1: Fit the Main board
-
-[![Fit the Main board — CAD illustration](assets/assembly/dock-d1.jpg)](assets/assembly/dock-d1.jpg)
-
-**You need:** lower shell, Main board, six M2 × 4 screws (NBK SNSS-M2-4).
-
-1. Drill the six printed pilot holes in the shell's bosses to Ø1.6 mm and tap
-   them M2, using the board as a guide.
-2. Set Main on the bosses with its USB-C port in the opening in the front wall.
-3. Fit the six screws.
-
-### Step D2: Fit the contact head
-
-[![Fit the contact head — CAD illustration](assets/assembly/dock-d2.jpg)](assets/assembly/dock-d2.jpg)
-
-**You need:** contact carrier and retainer, four spring pins (Mill-Max 0906),
-two magnets and their springs, the pin board, two M2 × 6 screws, two M3 × 12
-countersunk screws.
-
-1. Put the four spring pins, the two magnets and their springs into the carrier.
-2. Preterminate the four J94 leads while the pin-board pads are accessible.
-   Fit the pin board and retainer, then secure the retainer with two M2 × 6 screws.
-3. Stand the carrier at the front of the shell and screw it down from under the
-   shell floor with the two M3 × 12 countersunk screws.
-
-### Step D3: Fit the base UV module
-
-[![Fit the base UV module — CAD illustration](assets/assembly/dock-d3.jpg)](assets/assembly/dock-d3.jpg)
-
-**You need:** base UV board, aluminium spreader with its insulators, thermostat
-and pressure bar, NTC and clip, four M2 × 6 screws, the 8-wire UV harness.
-
-1. Build the thermal module: insulator pads on the spreader, thermostat under
-   its pressure bar, NTC in its clip.
-2. Screw the UV board and spreader onto the four bosses behind Main.
-3. Plug the 8-wire harness into J401 on the UV board and J621 on Main.
-4. Plug the two Hall looms into J630 and J650 on Main and leave their other
-   ends loose. (These two connectors are planned but not yet on the Main board.)
-
-!!! warning "Keep the UV LEDs disconnected"
-    Leave the UV harness unplugged at Main whenever the dock is powered open.
-    UV-C light is harmful to eyes and skin.
-
-### Step D4: Fit the lower liner
-
-[![Fit the lower liner — CAD illustration](assets/assembly/dock-d4.jpg)](assets/assembly/dock-d4.jpg)
-
-**You need:** lower liner, four M2 × 6 countersunk screws.
-
-1. Thread the three loose Hall wires on each side up through the liner's side
-   openings.
-2. Lower the liner into the shell. The pocket in its floor clears the J401 plug.
-3. Fit the four screws through the liner floor.
-
-### Step D5: Wire the contact head
-
-[![Wire the contact head — CAD illustration](assets/assembly/dock-d5.jpg)](assets/assembly/dock-d5.jpg)
-
-**You need:** four 28 AWG wires, 150 mm (Accu-Glass 100690).
-
-1. Dress the preterminated J94 leads and solder the Main J102 ends: pin 1 GND,
-   2 D−, 3 D+, 4 5 V. The illustration hides the liner so you can see the path.
-2. Mark each wire at both ends and check continuity and that no two are shorted.
-
-These wires stop the liner lifting, so unsolder them before removing it later.
-
-### Step D6: Fit the lid sensors
-
-[![Fit the lid sensors — CAD illustration](assets/assembly/dock-d6.jpg)](assets/assembly/dock-d6.jpg)
-
-**You need:** two Hall boards, two brackets, four PEEK spacers, four M2 × 8
-screws (NBK SPE-M2-8-C).
-
-1. Slide each Hall board, components up, under the lip of its bracket.
-2. Screw each bracket into its seat in the liner with two screws and spacers.
-3. Solder the three loose wires from Main to each Hall board.
-4. Fit the front latch: two magnets in the lower latch plug, held by its
-   M2 × 6 screw. Stick the seat pads on the chamber floor.
-
-### Step D7: Fit the bezel and buttons to the lid
-
-[![Fit the bezel and buttons to the lid — CAD illustration](assets/assembly/dock-d7.jpg)](assets/assembly/dock-d7.jpg)
-
-**You need:** upper shell (lid), bezel, three button caps and springs, four
-M2 × 6 screws.
-
-1. Put the three button caps and their springs through the bezel.
-2. Set the bezel on the lid and screw it on from inside the lid.
-
-### Step D8: Fit the screen, UI board and lid UV module
-
-[![Fit the screen, UI board and lid UV module — CAD illustration](assets/assembly/dock-d8.jpg)](assets/assembly/dock-d8.jpg)
-
-**You need:** LCD with its retention carriers and foam, UI board, four
-1.5 mm shims, four M2 × 6 screws, two lid magnets in their carriers, lid UV
-board and spreader with four M2 × 6 screws, upper liner with four M2 × 6
-countersunk screws.
-
-1. Seat the LCD in the bezel on its foam and retention carriers.
-2. Fold the LCD's ribbon into J302 on the UI board, then screw the UI board in
-   on the four shims.
-3. Fit the two Hall magnets in their carriers at the lid's front corners.
-4. Build and fit the lid UV module the same way as the base one.
-5. Screw the upper liner into the lid, and fit the upper latch plug with its
-   two magnets and M2 × 8 screw.
-
-### Step D9: Join the halves
-
-[![Join the halves — CAD illustration](assets/assembly/dock-d9.jpg)](assets/assembly/dock-d9.jpg)
-
-**You need:** the 20-way hinge flex, hinge pin, M2 washer, M2 × 4 screw.
-
-1. Plug the hinge flex into J201 on Main and J301 on the UI board, through the
-   liner passages.
-2. Dry-fit a dummy J622–J501 lead bundle. The proposed fixed legs hit both
-   saved liners and cross the J401 trunk. Resolve the passages and retention
-   before installing a live harness.
-3. Line up the lid's hinge eyes with the base, push the pin through, and fit
-   the washer and screw on the end of the pin. The lid must swing freely.
-
-!!! note "Trial note"
-    The route for the lid UV harness through the hinge is not finished in the
-    CAD, and the hinge flex has not been bend-tested. Open and close the lid
-    slowly and watch both cables on the first build.
-
-### Commission the dock
-
-With the UV harnesses unplugged:
-
-1. Verify stable USB-C power and the startup screen `COMPASS DOCK EVT`.
-2. Use a bench USB fixture to check PC enumeration, deliberate local handoff
-   and the hardware PC lock. Check tip telemetry clears on disconnect.
-3. With dummy loads, verify both lid channels, thermal permits and fault
-   shutdown. Keep the emitters isolated until the independent hardware
-   cutoffs and power budget pass. Run leakage, heat and optical tests only
-   in the qualified closed fixture. See the [dock firmware guide](../developer-docs/docs/firmware.md).

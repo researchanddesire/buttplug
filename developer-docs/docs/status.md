@@ -16,7 +16,7 @@ shine-through RGB LED shows status. The dock is deferred.
 | --- | --- | --- |
 | Mechanical CAD | Saved assembly and nominal hard-part checks | Trial cap threading, lead routing and rear-nut access with inert parts |
 | Metal parts | [Drawings](drawings.md) ready; alloy and tolerances not agreed | Machinist review and quote |
-| Board | 52 × 20 mm. Nov 23: zero opens or parity findings, one U6 library-footprint warning | Resolve antenna geometry and refresh the board STEP and fabrication outputs |
+| Board | 52 × 20 mm. Nov 23: zero opens or parity findings, one U6 library-footprint warning | Resolve antenna geometry and generate fabrication outputs into `mfg/` |
 | Battery | Spec and RFQ written (BC-PACK-EVT1-002) | Find a supplier and get samples |
 | Seals | O-ring, skin bond and button domes designed | Seal the contact window; develop the casting |
 | Assembly | [Illustrated trial sequence](assembly-guide.md) | Verify the access and assembly dependencies on the first inert build |
@@ -24,8 +24,8 @@ shine-through RGB LED shows status. The dock is deferred.
 
 ### Open questions
 
-- **Antenna clearance.** The Nov 23 `build/check/drc-final.json` flags a U6
-  library-footprint mismatch. Verify the antenna clearance before release.
+- **Antenna clearance.** DRC flags U6 (and four other parts) as differing
+  from their library footprints. Verify the antenna clearance before release.
 - **Contact interface.** The baseline target faces recess 1.77 mm below the
   skin and their cover openings remain unsealed. A separate [flush-contact
   section](seals.md#6-contact-window) proposes cover support and individual rings.
@@ -42,17 +42,8 @@ shine-through RGB LED shows status. The dock is deferred.
 
 ## Charging dock
 
-**Deferred since Nov 30.** This is where it stood.
-
-| Area | Where it is | What is next |
-| --- | --- | --- |
-| Main board | Schematic complete; 13 connections still to route | Finish routing and checks, then order |
-| Lid sensors | Hall boards designed; their receivers are not on Main yet | Add the receivers and connectors J630 and J650 |
-| UV-C | Boards designed; LEDs stay disabled until the lid sensors pass | Leakage, heat and light tests |
-| Lid wiring | Display flex designed; lid UV harness route not finished | Liner passages and a bend test |
-| Device seat | Saved wired seat interferes with the compact flange. A revised row clears the retained case in CAD | Design a matching carrier, retainer and seat |
-| Compact magnetic concept | Separate CAD with integral nest and fixed side UV rails | Integrate contacts, rail PCBs, thermal paths and lid cutoffs |
-| Firmware | STM32 UI/UV and RP2040 host code written; host tests pass | First power-up |
+Deferred since Nov 30. Its boards, CAD and firmware were removed from the
+working tree on Dec 6 and are in Git history (before that cleanup commit).
 
 ## After the first build
 

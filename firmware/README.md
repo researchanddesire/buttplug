@@ -36,8 +36,7 @@ sh firmware/tests/run_case_radio_tests.sh
 Use `prototype-r0` for the earlier TMP117/MC3635 boards. For an EVT1 board,
 use the generated `firmware/.pio/build/evt1/` bootloader, partition table and
 application images from the same build. `flasher_args.json` records their
-flash offsets. For docked USB programming and recovery, follow the [wired dock acceptance
-procedure](../dock-firmware/wired-main/BRINGUP.md).
+flash offsets. For USB programming and recovery, see the [firmware page](../developer-docs/docs/firmware.md#flash).
 
 Use `evt1-one-board` on the bulb battery product PCB and its debug PCB. This
 profile samples the dry pack monitor thermistor on ADS1115 AIN2 and reports

@@ -1,7 +1,7 @@
 # Engineering drawings
 
 Drawings of the two turned stainless parts and how they go together. Each sheet
-is generated from the STEP files in `hardware/pcb/evt1/one-board/mech/`, so the
+is generated from the STEP files in `mech/`, so the
 dimensions are the CAD values. The STEP file is the master for the free-form
 outer surfaces; the drawings give the turned features, threads, seal groove and
 datums, plus a profile table for inspection.

@@ -49,23 +49,19 @@ and what is open.
 
     Board layout, block diagram, connectors and pinouts.
 
-- **[Charging dock](charging-dock.md)**
-
-    What is inside, how charging, USB and UV-C work, and the controls.
-
 </div>
-
-![Charging dock](assets/dock/dock-hero.jpg)
 
 ## Repository map
 
 | Folder | Contents |
 | --- | --- |
-| `hardware/pcb/evt1/one-board/` | Device KiCad project; `mech/` holds every device CAD part as a FreeCAD script, native file and STEP |
-| `hardware/cad/evt1-assembly/evt1-wired/` | Dock FreeCAD assembly |
-| `hardware/pcb/evt1/case-telemetry-study/wired-main/` | Dock Main board KiCad project |
-| `hardware/cables/evt1/` | Harness definitions (WireViz) |
-| `firmware/`, `dock-firmware/` | Device and dock firmware |
+| `boards/compass-one-board/` | Device KiCad project |
+| `boards/compass-cable-head/` | Magnetic cable head reference board |
+| `mech/` | Every device CAD part as a FreeCAD script, native file and STEP |
+| `cables/` | Harness definitions (WireViz) |
+| `extra/` | The inert print mockup |
+| `mfg/` | Generated manufacturing files |
+| `firmware/` | Device firmware |
 | `developer-docs/tools/figures/` | Scripts that regenerate every image and drawing on this site from the CAD |
 
 All images on this site are renders of the CAD, not photographs.

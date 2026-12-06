@@ -29,7 +29,6 @@ The same four contacts provide power and native ESP32-C3 USB in both dock modes.
 Main switches the data pair between the PC and a local RP2040 host; the STM32
 owns the dock UI and UV controls. PC is the reset default, with a hardware
 recovery lock. This gives standalone telemetry without adding a dock radio.
-The [dock page](charging-dock.md#usb-pc-mode-and-local-mode) explains the paths and switching.
 
 ## Compass mode
 
@@ -49,8 +48,7 @@ the wired host can replay same-boot records. Reboot/deep sleep discards them.
 The required Charging → Charged—cooling → Ready flow additionally needs
 confirmed charge state, contact-region temperatures and qualified thermal
 criteria that include UV heat. The current screen's UV-arm READY state is a
-different state. Details are in the [dock page](charging-dock.md#screen-and-buttons)
-and [thermal study](thermal-presence-study.md#charging-case-baseline-and-cooldown).
+different state. Details are in the [thermal study](thermal-presence-study.md#charging-case-baseline-and-cooldown).
 
 The [Rad template integration](plug-templates.md) controls the app-facing design.
 No qualified wear classifier or live Lockbox credit follows from temperature,

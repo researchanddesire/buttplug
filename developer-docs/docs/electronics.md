@@ -2,7 +2,7 @@
 
 All of the device electronics are on one board: 52 × 20 mm, four layers,
 1.0 mm thick, ENIG finish, with parts on both sides. The KiCad project is
-`hardware/pcb/evt1/one-board/compass-one-board.kicad_pro`.
+`boards/compass-one-board/compass-one-board.kicad_pro`.
 
 [![Board, front side](assets/pcb/pcb-front.jpg)](assets/pcb/pcb-front.jpg)
 
@@ -42,9 +42,8 @@ through a three-input AND gate (U4): PWM from the MCU, the arm signal, and
 the firmware does.
 
 **USB.** The dock contacts carry USB D− and D+ straight to the ESP32-C3's
-native USB port, through a USBLC6 ESD clamp (U75). The dock decides whether a
-computer or its own USB host is on the other end; see
-[Charging dock](charging-dock.md#usb-pc-mode-and-local-mode).
+native USB port, through a USBLC6 ESD clamp (U75). The magnetic USB-C cable
+connects them to a computer or charger.
 
 **Sensing.** An ADS1115 16-bit ADC (U7) reads the tip thermistor (on AIN0,
 through a 10 kΩ 0.1 % divider) and the battery thermistor (on AIN2). An
@@ -106,4 +105,4 @@ Three short pigtails connect the board to the parts in the bulb. The battery
 comes with its own JST SH 3-pin plug. The motor and tip-sensor pigtails are
 JST SHR-02V-S housings crimped onto Accu-Glass wire (28 AWG for the motor,
 32 AWG for the sensor) and spliced to the part's own leads. WireViz sources,
-lengths and stock are in `hardware/cables/evt1/one-board/`.
+lengths and stock are in `cables/`.

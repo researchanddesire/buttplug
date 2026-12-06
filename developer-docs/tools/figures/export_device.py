@@ -1,14 +1,14 @@
 """Export the device CAD to glTF for the docs renders (FreeCAD GUI, offscreen).
 
 Run: QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD export_device.py
-Reads the assembly STEPs in hardware/pcb/evt1/one-board/mech/ (read-only) and writes
+Reads the assembly STEPs in mech/ (read-only) and writes
 developer-docs/.cache/figures/device.glb, device-cutaway.glb and screws.glb.
 Screws are not in the CAD; they are modelled here at the datum positions.
 """
 import os, sys, json, traceback
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
-MECH = os.path.join(os.environ.get('COMPASS_DESIGN_ROOT', REPO), 'hardware/pcb/evt1/one-board/mech')
+MECH = os.path.join(os.environ.get('COMPASS_DESIGN_ROOT', REPO), 'mech')
 DOCS = os.path.abspath(os.path.join(HERE, '..', '..'))
 CACHE = os.path.join(DOCS, '.cache', 'figures')
 
