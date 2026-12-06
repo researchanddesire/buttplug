@@ -33,7 +33,7 @@ assembly and bench commissioning. See [Project status](developer-docs/docs/statu
 | --- | --- |
 | `boards/compass-one-board/` | Device PCB (KiCad), with its own footprint libraries and 3D models |
 | `boards/compass-cable-head/` | Magnetic cable head reference board (not ordered) |
-| `mech/` | Device mechanical parts: FreeCAD scripts, natives and STEP, plus the magnetic cable model |
+| `mech/` | Device mechanical parts: FreeCAD scripts, natives and STEP, plus the magnetic cable model and its inputs |
 | `cables/` | WireViz harness sources |
 | `extra/` | Designed here but never ordered (the inert print mockup) |
 | `mfg/` | Generated manufacturing files; never edit by hand |

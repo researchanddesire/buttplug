@@ -147,3 +147,28 @@ withdrawal, the buttons at full travel (must clear the cover and touch only thei
 against the metal, tray and board, and wire crossings. Re-export the board STEP after any layout change.
 
 The nose face seal sits between Y 63.22 and 64.00 in the unchanged metal gland (ID 31.6 / OD 34.8). The nominal 32 x 1 mm ring is shown at 22% axial squeeze with its free volume preserved; the elliptical installed section is a geometry reference. `cap-seal-fit.json` records the saved ring geometry, and `device-fit.json` checks that it touches both metal pieces without solid overlap. Rubber grade, purchased tolerances, surface finish, final closure and leak testing remain open. A focused section is exported to `sections/cap-seal-joint-section.step`.
+
+## Magnetic cable head
+
+`compass_magnetic_cable.py` builds `CompassMagneticCable.FCStd`, its STEP and the
+25° peel pose (`CompassMagneticCablePeel.step`), and writes
+`compass-magnetic-cable-fit.json`. It reads `compass-device.FCStd`, the
+flush-contact section (`CompactFlushContactSection.FCStd`, built by
+`compact_flush_contact_section.py`, with `compact-flush-contact-fit.json`) and
+the saved compact dock (`CompactMagneticDock.FCStd` with
+`compact-magnetic-dock-fit.json`), which only checks that a mated cable blocks
+docking. The dock is deferred: its generator and UV boards are in Git history,
+and these two files are kept as frozen inputs.
+
+```
+F=/home/lucy/.backplane/hub/freecad/1.1.4/usr/bin
+export COMPASS_CABLE_MECH=$PWD/mech COMPASS_FLUSH_MECH=$PWD/mech
+# optional: rebuild the section first
+COMPASS_FLUSH_PREPARE=1 $F/freecadcmd mech/compact_flush_contact_section.py
+QT_QPA_PLATFORM=offscreen $F/freecad mech/compact_flush_contact_section.py
+# the cable
+COMPASS_CABLE_PREPARE=1 $F/freecadcmd mech/compass_magnetic_cable.py
+QT_QPA_PLATFORM=offscreen $F/freecad mech/compass_magnetic_cable.py
+```
+
+Each step writes `run.log` under `build/mech/` (ignored by Git).

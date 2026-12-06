@@ -18,8 +18,6 @@ import Part
 MECH = Path(os.environ["COMPASS_CABLE_MECH"])
 BUILD = MECH.parent / "build" / "mech" / "compass-magnetic-cable"
 DEVICE = MECH / "compass-device.FCStd"
-# SECTION and DOCK were removed in the Dec 6 cleanup (they are in Git history), so this
-# script no longer reruns as-is. CompassMagneticCable.FCStd/.step are the saved results.
 SECTION = MECH / "CompactFlushContactSection.FCStd"
 SECTION_FIT = MECH / "compact-flush-contact-fit.json"
 DOCK = MECH / "CompactMagneticDock.FCStd"
