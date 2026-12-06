@@ -55,14 +55,12 @@ BOARD_B_Y = BOARD_F_Y + BOARD_T
 BOARD_CLEAR = 0.4          # board edge to cavity wall (X); Z has spare room
 F_PART_H = 1.68            # tallest F.Cu part other than the dock contacts (SW1/SW2 actuator tops, as placed)
 B_PART_H = 3.05            # tallest B.Cu part (J4 housing); J3/J8/J5 ~3.0
-CONTACT_H, CONTACT_SQ = 3.13, 3.2   # dock contacts CT1..CT4 above F.Cu
 STEP_BOARD_T = 0.91        # board solid thickness in the KiCad STEP export
 
 def dev(kx, ky):
     """KiCad board coordinates -> device (X, Z). Board centre (100, 100) -> (0, 0)."""
     return (kx - 100.0, 100.0 - ky)
 
-CONTACTS = [dev(x, 107.5) for x in (102.0, 108.0, 114.0, 120.0)]   # CT1..CT4, 6 mm pitch
 SWITCHES = [dev(83.0, 100.0), dev(91.0, 100.0)]                     # SW1 power, SW2 mode: Omron B3U-1000P, 3 x 2.5 body (4.0 over the leads), 8 mm pitch
 MOUNT_HOLES = [dev(96.0, 108.4), dev(124.0, 91.7)]                  # MH1, MH3: O1.6, provisional M1.4
 MOUNT_HOLE_D = 1.6
@@ -92,7 +90,99 @@ COVER_SCREW_PASS_D = 2.3
 COVER_SCREW_HEAD_D, COVER_SCREW_HEAD_H = 4.0, 1.2
 MOUNT_BOSS_D = 3.4
 MOUNT_PILOT_D = 1.15       # thread-forming M1.4 in PA12; or ream for an insert
-CONTACT_HOLE_SQ = 3.8      # square opening for the 3.2 mm square contact bodies (0.3 per side)
+
+# --- Magnetic cable interface (2026-12-06). The contract is mech/magnetic-interface.json; read it, don't copy it. ---
+# ATTEND 303C-C4115-30-04 receptacle, inserted from outside through a body-size window in the cover; its face
+# flange rests on a 0.3 mm land raised on the cover's outer face, its face flush with the skin's dock face.
+# A 0.8 mm FR4 contact carrier is soldered to its four tails; four BW0041BG springs on F.Cu press on it.
+import json as _json
+MAGNETIC = _json.load(open(MECH + '/magnetic-interface.json'))
+_RC, _CA, _SP = MAGNETIC['receptacle'], MAGNETIC['carrier'], MAGNETIC['springs']
+RECEPT_FACE_Y = COVER_OUT_Y - 1.3                    # = COVER_OUT_Y - SKIN_T_FACE (asserted below)
+RECEPT_FLANGE_T = _RC['flange_thickness']            # 1.0
+RECEPT_FLANGE_UNDER_Y = RECEPT_FACE_Y + RECEPT_FLANGE_T   # -24.9 = land top
+RECEPT_BACK_Y = _RC['back_plane_y']                  # -22.748, pin collars = carrier top
+RECEPT_TAIL_END_Y = _RC['tails_and_magnets_end_y']   # -21.798
+RECEPT_PIN_Z = _RC['pin_row_center_xz'][1]           # -7.5
+RECEPT_PINS = {k: (x, RECEPT_PIN_Z) for k, x in _RC['pins_x'].items()}          # '1_VBUS' ... '4_GND'
+RECEPT_MAGNETS = {k: (x, RECEPT_PIN_Z) for k, x in _RC['magnets_x'].items()}    # 'N' (+X), 'S'
+RECEPT_MAGNET_D = _RC['magnet_diameter']
+RECEPT_PEG_XZ = tuple(_RC['peg_xz'])
+LAND_H = _RC['land_height']                          # 0.3, cover outer face -24.6 -> -24.9
+LAND_MARGIN = _RC['land_margin_around_flange']       # 0.4
+WINDOW_CLEAR = _RC['window_clearance_around_body']   # 0.15
+RECEPT_STEP = MECH + '/vendor/attend/303C-C4115-30-04_C_2.step'
+CABLE_BLOCK_STEP = MECH + '/vendor/attend/303C-321018-30-04_C_1.step'
+VENDOR_FACE_Y, VENDOR_ROW_X, VENDOR_ROW_Z = -2.842, 0.733, -4.166   # both vendor models: face plane, pin-row centre
+CARRIER_X, CARRIER_Z = tuple(_CA['outline_x']), tuple(_CA['outline_z'])
+CARRIER_TOP_Y, CARRIER_BOTTOM_Y, CARRIER_T = _CA['top_y'], _CA['bottom_y'], _CA['thickness']
+CARRIER_R, CARRIER_DRILL = _CA['corner_r'], _CA['pth']['drill']
+CARRIER_PAD_Z, CARRIER_PAD_XZ = _CA['target_pads_bottom']['z'], tuple(_CA['target_pads_bottom']['size_xz'])
+SPRINGS = {ref: tuple(_SP['apex_xz'][ref]) for ref in ('CT1', 'CT2', 'CT3', 'CT4')}   # contact apex (X, Z) on the carrier pads
+SPRING_BASES = {ref: tuple(_SP['base_centre_xz'][ref]) for ref in SPRINGS}
+SPRING_FREE_H, SPRING_WORK_H = _SP['free_height'], _SP['nominal_working_height']
+SPRING_WORK_RANGE = (_SP['limit_working_height'], _SP['normal_working_height'])
+SPRING_BASE_XZ = tuple(_SP['base_xz'])
+assert abs(RECEPT_FACE_Y - _RC['face_y']) < 1e-9 and abs(RECEPT_FLANGE_UNDER_Y - _RC['flange_underside_y']) < 1e-9
+assert abs((BOARD_F_Y - CARRIER_BOTTOM_Y) - SPRING_WORK_H) < 1e-6, 'carrier bottom must sit at the springs\' working height'
+
+def receptacle_placement():
+    """Vendor STEP frame -> device: 180 deg about Y, pin row to (9.0, -7.5), face to RECEPT_FACE_Y."""
+    import FreeCAD as App
+    x0, z0 = _RC['pin_row_center_xz']
+    return App.Placement(App.Vector(x0 + VENDOR_ROW_X, RECEPT_FACE_Y - VENDOR_FACE_Y, z0 + VENDOR_ROW_Z),
+                         App.Rotation(App.Vector(0, 1, 0), 180))
+
+def cable_mated_placement():
+    """Pogo block STEP frame -> device, mated: 180 deg about X, faces touching at RECEPT_FACE_Y."""
+    import FreeCAD as App
+    x0, z0 = _RC['pin_row_center_xz']
+    return App.Placement(App.Vector(x0 - VENDOR_ROW_X, RECEPT_FACE_Y + VENDOR_FACE_Y, z0 + VENDOR_ROW_Z),
+                         App.Rotation(App.Vector(1, 0, 0), 180))
+
+def receptacle_shape():
+    """The vendor receptacle solid, placed rigidly (Placement, no geometry transform)."""
+    import Part
+    s = Part.Shape(); s.read(RECEPT_STEP)
+    s.Placement = receptacle_placement()
+    return s
+
+def _xz_face(wire, y):
+    """A planar wire in the XZ plane at y -> face; helper for offsets."""
+    import Part
+    return Part.Face(wire)
+
+def receptacle_outlines():
+    """(flange outline wire at its widest, body outline wire at its widest between the flange and the back plane),
+    both as planar wires in device XZ, plus the Y each was taken at."""
+    rec = receptacle_shape()
+    best = {}
+    ys = [RECEPT_FACE_Y + 0.002 + i * 0.02 for i in range(int((RECEPT_FLANGE_T - 0.004) / 0.02) + 1)]
+    yb = [RECEPT_FLANGE_UNDER_Y + 0.01 + i * 0.02 for i in range(int((RECEPT_BACK_Y - RECEPT_FLANGE_UNDER_Y - 0.02) / 0.02) + 1)]
+    for key, rng in (('flange', ys), ('body', yb)):
+        for y in rng:
+            import FreeCAD as App
+            wires = rec.slice(App.Vector(0, 1, 0), y)
+            outer = max(wires, key=lambda w: w.BoundBox.XLength * w.BoundBox.ZLength)
+            area = abs(_xz_face(outer, y).Area)
+            if key not in best or area > best[key][2] + 1e-6:
+                best[key] = (outer, y, area)
+    return best['flange'][:2], best['body'][:2]
+
+def receptacle_land_and_window():
+    """Land (flange outline + LAND_MARGIN, Y COVER_OUT_Y .. RECEPT_FLANGE_UNDER_Y) and window cutter
+    (widest body section + WINDOW_CLEAR, through the cover and land)."""
+    import FreeCAD as App, Part
+    (fw, fy), (bw, by) = receptacle_outlines()
+    def prism(wire, off, y0, y1):
+        f = Part.Face(wire).makeOffset2D(off, join=0)
+        f.translate(App.Vector(0, y0 - f.BoundBox.YMin, 0))
+        return f.extrude(App.Vector(0, y1 - y0, 0))
+    land = prism(fw, LAND_MARGIN, RECEPT_FLANGE_UNDER_Y, COVER_OUT_Y)
+    window = prism(bw, WINDOW_CLEAR, RECEPT_FLANGE_UNDER_Y - 0.2, COVER_IN_Y + 0.2)
+    return land, window, dict(flange_section_y=round(fy, 3), body_section_y=round(by, 3),
+                              flange_bbox=[round(v, 3) for v in (fw.BoundBox.XMin, fw.BoundBox.XMax, fw.BoundBox.ZMin, fw.BoundBox.ZMax)],
+                              body_bbox=[round(v, 3) for v in (bw.BoundBox.XMin, bw.BoundBox.XMax, bw.BoundBox.ZMin, bw.BoundBox.ZMax)])
 
 # --- Buttons: rigid plungers that slide in the cover and are pressed through the silicone ---
 # Each plunger is inserted from the cover's inner side: its flange seats in a counterbore on the
@@ -123,6 +213,7 @@ SKIN_DOME_R, SKIN_DOME_H = 3.5, 0.5                               # finger-locat
 SKIN_T_SIDE = 1.6          # over the flange ends (X)
 SKIN_T_Z = 4.0             # over the flange's long sides (Z): room for the ramp to clear the O21 ring
 SKIN_T_FACE = 1.3
+assert abs(RECEPT_FACE_Y - (COVER_OUT_Y - SKIN_T_FACE)) < 1e-9, 'receptacle face must stay flush with the dock face'
 SKIN_FRONT_Y = -6.4        # 1.6 over the tray's front face
 # Body-side hull (2026-11-18, second sketch): no flat body-side face; from SKIN_HULL_Y0 up, the skin's
 # side walls curve in and run tangent into the neck ramp as one surface. Two profiles (half size, Y),

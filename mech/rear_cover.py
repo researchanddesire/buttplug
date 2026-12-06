@@ -1,6 +1,7 @@
 """RearCover: dock-side cover for the flange tray, its outer edge carrying the end
 of the flange's dock-side round-over. Carries the two M1.4
-board bosses (MH1, MH3), the dock-contact openings, the bores, counterbores and
+board bosses (MH1, MH3), the window and 0.3 mm land for the ATTEND magnetic
+receptacle (inserted from outside, flange bonded on the land), the bores, counterbores and
 inner guide boss for the two sliding button plungers, and the two M2 screws into
 the tray.
 
@@ -44,9 +45,10 @@ try:
     for (x, z) in COVER_SCREWS:                                            # M2 passage + head counterbore
         cover = cover.cut(cyl_y(COVER_SCREW_PASS_D / 2, PLATE_IN_Y + SCREW_BOSS_H + 0.1, PLATE_OUT_Y - 0.1, x, z))
         cover = cover.cut(cyl_y(COVER_SCREW_HEAD_D / 2, PLATE_OUT_Y - 0.1, PLATE_OUT_Y + COVER_SCREW_HEAD_H, x, z))
-    for (x, z) in CONTACTS:                                                # dock contacts show through (square bodies)
-        h = CONTACT_HOLE_SQ / 2
-        cover = cover.cut(box_xyz(x - h, x + h, PLATE_IN_Y + 0.1, PLATE_OUT_Y - 0.1, z - h, z + h))
+    # Magnetic receptacle (ATTEND 303C-C4115-30-04): a land raised LAND_H on the outer face (flange outline +
+    # LAND_MARGIN) carries its face flange; a window through land and plate (widest body section + WINDOW_CLEAR).
+    land, window, rinfo = receptacle_land_and_window()
+    cover = cover.fuse(land).removeSplitter().cut(window).removeSplitter()
     # Button plungers (ButtonPlunger.step) slide here: a boss on the inner face around each switch
     # (the two merge at 8 mm pitch), a counterbore for the retention flange, a through bore for the head.
     for (x, z) in SWITCHES:
@@ -61,8 +63,28 @@ try:
     cover = cover.cut(box_xyz(r['x'][0], r['x'][1], PLATE_IN_Y + 0.1, PLATE_IN_Y - r['depth'], r['z'][0], r['z'][1])).removeSplitter()
     log(name, 'C30 recess', r, 'web left', round(COVER_T - r['depth'], 2))
     obj, feats = finish(doc, name, cover, COLOR, FAB)
-    tip = BOARD_F_Y - CONTACT_H
-    log(name, 'contact tips at Y', round(tip, 2), 'cover outer face', PLATE_OUT_Y, '-> tips', round(PLATE_OUT_Y - tip, 2), 'mm inside the cover face (negative = proud)')
+    log(name, 'receptacle sections', rinfo)
+    # Walls from the window and the land to their neighbours, in the cover's own solid geometry.
+    walls = {}
+    for (x, z) in COVER_SCREWS:
+        if x > 0:   # the (20, -13) screw is the one near the receptacle
+            cb = cyl_y(COVER_SCREW_HEAD_D / 2, PLATE_OUT_Y - 0.1, PLATE_OUT_Y + COVER_SCREW_HEAD_H, x, z)
+            walls['window_to_screw_counterbore'] = window.distToShape(cb)[0]
+            walls['land_to_screw_counterbore'] = land.distToShape(cb)[0]
+    x, z = MOUNT_HOLES[0]
+    walls['window_to_MH1_boss'] = window.distToShape(cyl_y(MOUNT_BOSS_D / 2, PLATE_IN_Y, BOSS_TOP_Y, x, z))[0]
+    walls['window_to_MH1_pilot'] = window.distToShape(cyl_y(MOUNT_PILOT_D / 2, PLATE_IN_Y, BOSS_TOP_Y - MOUNT_PILOT_DEPTH, x, z))[0]
+    r = C30_RECESS
+    walls['window_to_C30_recess'] = window.distToShape(box_xyz(r['x'][0], r['x'][1], PLATE_IN_Y, PLATE_IN_Y - r['depth'], r['z'][0], r['z'][1]))[0]
+    edge = Part.Compound([f for f in shell.Faces if f.BoundBox.YMax < PLATE_IN_Y + 1 and f.BoundBox.YLength > 1e-3])
+    plate_band = box_xyz(-OUT_HX - 1, OUT_HX + 1, PLATE_OUT_Y, PLATE_IN_Y, -OUT_HZ - 1, OUT_HZ + 1)
+    walls['window_to_cover_edge'] = window.common(plate_band).distToShape(edge)[0]
+    walls['land_to_cover_edge'] = land.distToShape(edge)[0]
+    walls = {k: round(v, 3) for k, v in walls.items()}
+    log(name, 'receptacle walls', walls)
+    import json
+    with open(BUILD + '/RearCover-walls.json', 'w') as f:
+        f.write(json.dumps(dict(walls, **rinfo), indent=2) + '\n')
     log(name, 'button boss underside at Y', round(PLATE_IN_Y + BUTTON_BOSS_H, 2), '=', round(BOARD_F_Y - (PLATE_IN_Y + BUTTON_BOSS_H), 2), 'above F.Cu; head guide', round(COVER_T - BUTTON_FLANGE_T, 2),
         'web between the counterbores', round(abs(SWITCHES[1][0] - SWITCHES[0][0]) - BUTTON_CBORE_D, 2))
     log(name, 'web under the M1.4 pilots', round(COVER_T + SCREW_BOSS_H - 0 - (MOUNT_PILOT_DEPTH - (BOSS_TOP_Y - PLATE_IN_Y)), 2),
