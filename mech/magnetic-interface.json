@@ -1,0 +1,160 @@
+{
+  "purpose": "Shared datums for the off-the-shelf magnetic cable interface (2026-12-06). Device frame of compass_datums.py: X across the flange, Y the body axis (dock face toward -Y), Z up. KiCad: kx = X + 100, ky = 100 - Z.",
+  "cable": {
+    "mpn": "ATTEND US-4P4P-2148002",
+    "head_connector": "ATTEND 303C-321018-30-04",
+    "plug": "USB 2.0 Type-A",
+    "length_mm": 760,
+    "pinout": {
+      "1": "VBUS",
+      "2": "D-",
+      "3": "D+",
+      "4": "GND"
+    },
+    "head_face_mm": [
+      21.9,
+      5.8
+    ],
+    "head_depth_mm": 5.8,
+    "pogo_free_protrusion_mm": 0.55,
+    "pogo_full_stroke_mm": 0.6,
+    "pogo_force_gf_at_0p4": [
+      20,
+      60
+    ],
+    "cable_exit": "-Z, from the middle of the head's long side, when mated",
+    "vendor_step": "mech/vendor/attend/303C-321018-30-04_C_1.step",
+    "step_to_device_mated": "X = 9.0 + (x - 0.733); Y = -25.9 - (y + 2.842); Z = -7.5 - (z + 4.166)  (180 deg about X, then translate)"
+  },
+  "receptacle": {
+    "mpn": "ATTEND 303C-C4115-30-04",
+    "vendor_step": "mech/vendor/attend/303C-C4115-30-04_C_2.step",
+    "step_to_device": "X = 9.0 - (x - 0.733); Y = y - 23.058; Z = -7.5 - (z + 4.166)  (180 deg about Y, then translate)",
+    "pin_row_center_xz": [
+      9.0,
+      -7.5
+    ],
+    "orientation": "N magnet, pin 1 (VBUS) and locating peg toward +X; cable then leaves toward -Z",
+    "face_y": -25.9,
+    "face_rule": "flush with the skin's dock face (COVER_OUT_Y - SKIN_T_FACE)",
+    "flange_thickness": 1.0,
+    "flange_underside_y": -24.9,
+    "back_plane_y": -22.748,
+    "tails_and_magnets_end_y": -21.798,
+    "pins_x": {
+      "1_VBUS": 13.502,
+      "2_DM": 10.501,
+      "3_DP": 7.499,
+      "4_GND": 4.498
+    },
+    "magnets_x": {
+      "N": 17.004,
+      "S": 0.996
+    },
+    "magnet_diameter": 3.0,
+    "magnet_boss_diameter": 3.3,
+    "peg_xz": [
+      15.0,
+      -8.936
+    ],
+    "mount": "inserted from outside through a body-size window in the rear cover; the face flange sits on a 0.3 mm land raised on the cover's outer face and is bonded there; the skin is cast around the flange and land, face left bare by the mould",
+    "land_height": 0.3,
+    "land_margin_around_flange": 0.4,
+    "window_clearance_around_body": 0.15,
+    "never_reflow": true
+  },
+  "carrier": {
+    "what": "boards/compass-contact-carrier: 0.8 mm 2-layer FR4, hand-soldered to the receptacle tails before the receptacle goes into the cover",
+    "thickness": 0.8,
+    "outline_x": [
+      3.45,
+      14.55
+    ],
+    "outline_z": [
+      -9.7,
+      -5.3
+    ],
+    "corner_r": 0.4,
+    "top_y": -22.748,
+    "bottom_y": -21.948,
+    "pth": {
+      "drill": 0.7,
+      "pad": 1.0,
+      "xz": "each receptacle pin at Z -7.5"
+    },
+    "target_pads_bottom": {
+      "size_xz": [
+        1.6,
+        1.2
+      ],
+      "z": -6.15,
+      "x": "each pin's X",
+      "finish": "ENIG (hard gold preferred)"
+    },
+    "peg": "the receptacle's locating peg (X 15.0, Z -8.936, dia 0.5) stays clear of the carrier's +X end (0.2 mm); no notch"
+  },
+  "springs": {
+    "mpn": "BAT WIRELESS BW0041BG-L2.5W1.0H1.5",
+    "fab_part": "C2826541",
+    "refs": {
+      "CT1": "GND",
+      "CT2": "USB_DM_CONTACT",
+      "CT3": "USB_DP_CONTACT",
+      "CT4": "DOCK_5V"
+    },
+    "free_height": 1.5,
+    "normal_working_height": 1.0,
+    "limit_working_height": 0.7,
+    "nominal_working_height": 0.948,
+    "base_xz": [
+      2.5,
+      1.0
+    ],
+    "solder_pad_xz": [
+      2.1,
+      1.0
+    ],
+    "contact_apex": "0.70 from the base centre along X, toward -X (free end toward -X)",
+    "apex_xz": {
+      "CT1": [
+        4.498,
+        -6.15
+      ],
+      "CT3": [
+        7.499,
+        -6.15
+      ],
+      "CT2": [
+        10.501,
+        -6.15
+      ],
+      "CT4": [
+        13.502,
+        -6.15
+      ]
+    },
+    "base_centre_xz": {
+      "CT1": [
+        5.198,
+        -6.15
+      ],
+      "CT3": [
+        8.199,
+        -6.15
+      ],
+      "CT2": [
+        11.201,
+        -6.15
+      ],
+      "CT4": [
+        14.202,
+        -6.15
+      ]
+    },
+    "note": "refs keep their schematic nets; along +X the order is GND, D+, D-, VBUS (receptacle pins 4, 3, 2, 1)"
+  },
+  "board_keepouts_on_FCu": {
+    "magnets": "no parts within r 1.8 of (X 0.996, Z -7.5) and (X 17.004, Z -7.5): magnet ends 0.8 above F.Cu",
+    "carrier": "only CT1-CT4 under X 3.45..14.55, Z -9.7..-5.3: tail joints hang to about 0.5 above F.Cu"
+  }
+}
