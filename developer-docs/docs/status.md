@@ -17,7 +17,7 @@ RGB LED shows status. The dock is deferred.
 | --- | --- | --- |
 | Mechanical CAD | Saved assembly and nominal hard-part checks | Trial cap threading, lead routing and rear-nut access with inert parts |
 | Metal parts | [Drawings](drawings.md) ready; alloy and tolerances not agreed | Machinist review and quote |
-| Board | 52 × 20 mm. Dec 6: CT1–CT4 are SMT spring contacts for the receptacle carrier; DRC and parity clean apart from five library-footprint warnings | Resolve antenna geometry and generate fabrication outputs into `mfg/` |
+| Board | 52 × 20 mm. Dec 6: CT1–CT4 are SMT spring contacts for the receptacle carrier; U6 at the board edge with its antenna inside the keepout; DRC and parity clean apart from five library-footprint warnings (C93, C94, U93, R92, R93) | Generate fabrication outputs into `mfg/` |
 | Contact carrier | `boards/compass-contact-carrier/`, 11.95 × 4.4 mm, DRC clean, keyed so the receptacle fits one way | Order with the board; buy receptacles and cables (Digi-Key) |
 | Battery | Spec and RFQ written (BC-PACK-EVT1-002) | Find a supplier and get samples |
 | Seals | O-ring, skin bond, button domes and the flush receptacle designed | Trial the receptacle bond, potting and mould shut-off; develop the casting |
@@ -26,8 +26,10 @@ RGB LED shows status. The dock is deferred.
 
 ### Open questions
 
-- **Antenna clearance.** DRC flags U6 (and four other parts) as differing
-  from their library footprints. Verify the antenna clearance before release.
+- **Antenna.** U6 uses the refreshed library footprint and sits at X 85.0,
+  flush with the board's left edge, with its antenna inside the 74–79.4 ×
+  93.4–106.6 mm keepout; DRC finds no copper, vias or pour in it. Check the
+  radio range on hardware.
 - **Charging receptacle.** Flush in the skin and bonded to the cover; the
   mould shut-off, the receptacle's own pin seal and silicone adhesion to its
   housing need trials ([seal 6](seals.md#6-charging-receptacle)). Its magnets

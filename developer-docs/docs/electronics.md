@@ -96,9 +96,9 @@ for bench work with the flange open; it carries no power.
 | CT1–CT4 | BAT WIRELESS BW0041BG-L2.5W1.0H1.5 | Spring contacts (gold, 60–80 gf) pressing on the receptacle carrier; fitted by the fab |
 | (carrier) J1 | ATTEND 303C-C4115-30-04 | Magnetic USB receptacle on `boards/compass-contact-carrier/`, hand-soldered |
 
-The ESP32-C3 antenna sits at the end of the board, about 7 mm clear of the nut
-in the CAD. Verify the module’s full antenna clearance after resolving the U6
-library-footprint mismatch. See [Project status](status.md#device).
+The ESP32-C3 antenna sits at the end of the board, flush with its edge and
+about 7 mm clear of the nut in the CAD, inside a keepout with no copper on any
+layer. Check its range on hardware. See [Project status](status.md#device).
 
 ## Ordering the board
 
