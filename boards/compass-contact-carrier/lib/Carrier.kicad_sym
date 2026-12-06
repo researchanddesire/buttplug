@@ -1,0 +1,23 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator "kicad_symbol_editor")
+  (generator_version "9.0")
+  (symbol "ATTEND_303C-C4115-30-04"
+    (pin_names (offset 1.016))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "J" (at 0 8.89 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "303C-C4115-30-04" (at 0 -8.89 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "Carrier:ATTEND_303C-C4115-30-04_Carrier" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Datasheet" "https://www.attend.com.tw/data/download/file/1789085730274120603.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "Description" "ATTEND magnetic pogo receptacle, 4P, 3.0 mm pitch, flat machine-pin targets and N/S magnets; mates the US-4P4P-2148002 cable head. Hand solder only." (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (property "ki_keywords" "magnetic pogo receptacle USB charging" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+    (symbol "ATTEND_303C-C4115-30-04_0_1"
+      (rectangle (start -5.08 6.35) (end 2.54 -6.35) (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "ATTEND_303C-C4115-30-04_1_1"
+      (pin passive line (at 5.08 3.81 180) (length 2.54) (name "VBUS" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at 5.08 1.27 180) (length 2.54) (name "D-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at 5.08 -1.27 180) (length 2.54) (name "D+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+      (pin passive line (at 5.08 -3.81 180) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))))
+    (embedded_fonts no)))

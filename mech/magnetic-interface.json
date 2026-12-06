@@ -91,7 +91,13 @@
       "x": "each pin's X",
       "finish": "ENIG (hard gold preferred)"
     },
-    "peg": "the receptacle's locating peg (X 15.0, Z -8.936, dia 0.5) stays clear of the carrier's +X end (0.2 mm); no notch"
+    "peg": "the receptacle's locating peg (X 15.0, Z -8.936, dia 0.5) stays clear of the carrier's +X end (0.2 mm); no notch",
+    "target_nets_by_x": {
+      "4.498": "GND (receptacle pin 4)",
+      "7.499": "D- (from receptacle pin 2 at X 10.501)",
+      "10.501": "D+ (from receptacle pin 3 at X 7.499)",
+      "13.502": "VBUS (receptacle pin 1)"
+    }
   },
   "springs": {
     "mpn": "BAT WIRELESS BW0041BG-L2.5W1.0H1.5",
@@ -120,11 +126,11 @@
         4.498,
         -6.15
       ],
-      "CT3": [
+      "CT2": [
         7.499,
         -6.15
       ],
-      "CT2": [
+      "CT3": [
         10.501,
         -6.15
       ],
@@ -138,11 +144,11 @@
         5.198,
         -6.15
       ],
-      "CT3": [
+      "CT2": [
         8.199,
         -6.15
       ],
-      "CT2": [
+      "CT3": [
         11.201,
         -6.15
       ],
@@ -151,7 +157,7 @@
         -6.15
       ]
     },
-    "note": "refs keep their schematic nets; along +X the order is GND, D+, D-, VBUS (receptacle pins 4, 3, 2, 1)"
+    "note": "Along +X the springs are GND, D-, D+, VBUS (CT1, CT2, CT3, CT4). The receptacle pins along +X are GND, D+, D-, VBUS (4, 3, 2, 1), so the carrier crosses D+ and D- (one via). This keeps D- on its old straight F.Cu corridor to U75 pin 1 on the main board."
   },
   "board_keepouts_on_FCu": {
     "magnets": "no parts within r 1.8 of (X 0.996, Z -7.5) and (X 17.004, Z -7.5): magnet ends 0.8 above F.Cu",
