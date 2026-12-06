@@ -4,7 +4,8 @@ Device frame (same as hardware/cad/manufacturing-layout): Y is the body axis,
 +Y toward the tip, Z up, X across the flange. The flange's dock face faces -Y.
 All lengths in mm.
 """
-PROJECT = '/Users/lucianchapar/Backplane/buttplug-compass/hardware/pcb/evt1/one-board'
+import os as _os
+PROJECT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))   # this checkout's one-board folder
 MECH = PROJECT + '/mech'
 BUILD = PROJECT + '/build/mech'
 METAL = MECH               # turned body, cap and thin nut: copies of hardware/cad/manufacturing-layout (DFM study, unchanged)

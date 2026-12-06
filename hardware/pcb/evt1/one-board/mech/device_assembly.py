@@ -8,7 +8,7 @@ Run:  QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD
 Needs mech/FlangeTray.step, mech/RearCover.step, mech/ButtonPlunger.step, mech/FlangeSkin.step, mech/Internals.step, mech/compass-one-board.step.
 """
 import sys, os, json, itertools
-sys.path.insert(0, '/Users/lucianchapar/Backplane/buttplug-compass/hardware/pcb/evt1/one-board/mech')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else os.getcwd())
 import FreeCAD as App, Part
 from compass_datums import *
 
