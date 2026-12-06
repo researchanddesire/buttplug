@@ -16,7 +16,7 @@ shine-through RGB LED shows status. The dock is deferred.
 | --- | --- | --- |
 | Mechanical CAD | Saved assembly and nominal hard-part checks | Trial cap threading, lead routing and rear-nut access with inert parts |
 | Metal parts | [Drawings](drawings.md) ready; alloy and tolerances not agreed | Machinist review and quote |
-| Board | 52 × 20 mm. Nov 23: zero opens or parity findings, one U6 library-footprint warning | Resolve antenna geometry and refresh the board STEP and fabrication outputs |
+| Board | 52 × 20 mm. Dec 6: U6 at the board edge, antenna keepout clear, 0 DRC, unconnected or parity findings | Refresh the board STEP and fabrication outputs |
 | Battery | Spec and RFQ written (BC-PACK-EVT1-002) | Find a supplier and get samples |
 | Seals | O-ring, skin bond and button domes designed | Seal the contact window; develop the casting |
 | Assembly | [Illustrated trial sequence](assembly-guide.md) | Verify the access and assembly dependencies on the first inert build |
@@ -24,8 +24,12 @@ shine-through RGB LED shows status. The dock is deferred.
 
 ### Open questions
 
-- **Antenna clearance.** The Nov 23 `build/check/drc-final.json` flags a U6
-  library-footprint mismatch. Verify the antenna clearance before release.
+- **Antenna clearance.** Resolved on Dec 6. U6 uses the refreshed library
+  footprint and now sits at X 85.0, flush with the left board edge, with its
+  antenna inside the 74–79.4 × 93.4–106.6 mm keepout. No copper, vias or pour
+  are in the keepout. Full DRC with schematic parity shows 0 violations,
+  0 unconnected items and 0 parity issues. Still to do: refresh the board STEP
+  and fabrication outputs, and check antenna performance on hardware.
 - **Contact interface.** The baseline target faces recess 1.77 mm below the
   skin and their cover openings remain unsealed. A separate [flush-contact
   section](seals.md#6-contact-window) proposes cover support and individual rings.
