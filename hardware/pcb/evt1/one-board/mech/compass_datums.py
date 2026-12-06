@@ -74,7 +74,8 @@ CONNECTORS = {
     'J5': (dev(119.35, 93.6), 4.0, 5.0, 3.0),    # tip NTC, JST SM02B side entry like J3 (2026-11-20; was a vertical BM02B)
 }
 CONNECTOR_WITHDRAW = 3.0   # straight +Z withdrawal checked for the mating plug
-ANTENNA_END_X = -20.6      # ESP32-C3 antenna end (module X -20.6..-4.4 on B.Cu); keep metal away
+ANTENNA_END_X = -26.0      # ESP32-C3 antenna end, flush with the board's -X edge (U6 at kx 85 rot -90 on B.Cu: module X -26.0..-9.4, Z +-6.6); keep metal away
+U6_HALF_Z = 6.6            # module half width across the board; the tray's -X end ledges stop short of it
 
 # --- Rear cover ---
 COVER_T = 1.6

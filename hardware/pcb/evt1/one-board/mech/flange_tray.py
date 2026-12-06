@@ -10,7 +10,7 @@ Run:  QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD
 Writes mech/FlangeTray.FCStd, mech/FlangeTray.step, mech/FlangeTray.fab.json; log in build/mech/.
 """
 import sys, os, math
-sys.path.insert(0, '/Users/lucianchapar/Backplane/buttplug-compass/hardware/pcb/evt1/one-board/mech')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else os.getcwd())
 import FreeCAD as App, Part
 from compass_datums import *
 
@@ -27,6 +27,7 @@ LEDGE_Y = BOARD_B_Y + 0.05                                        # board rests 
 LEDGE_T = 1.0                                                     # ledge thickness along Y
 LEDGE_W = 0.7                                                     # ledge width in from the cavity wall
 LEDGE_L = 4.0                                                     # ledge leg length along each edge from the corner
+LEDGE_L_ANT = BOARD_Z / 2 - U6_HALF_Z - 0.4                       # 3.0: -X end legs stop 0.4 short of the ESP32 module, flush with that edge
 SOCKET_CHAMFER = 0.5
 PILOT_DEPTH = 6.0
 COLOR = (0.16, 0.16, 0.18)                                        # black PA12
@@ -73,7 +74,8 @@ try:
             x_wall = sx * IN_HX; z_wall = sz * IN_HZ
             x_in = sx * (BOARD_X / 2 - LEDGE_W); z_in = sz * (BOARD_Z / 2 - LEDGE_W)
             leg_x = box_xyz(x_wall, sx * (BOARD_X / 2 - LEDGE_L), LEDGE_Y, LEDGE_Y + LEDGE_T, z_wall, z_in)
-            leg_z = box_xyz(x_wall, x_in, LEDGE_Y, LEDGE_Y + LEDGE_T, z_wall, sz * (BOARD_Z / 2 - LEDGE_L))
+            leg_zl = LEDGE_L_ANT if sx < 0 else LEDGE_L
+            leg_z = box_xyz(x_wall, x_in, LEDGE_Y, LEDGE_Y + LEDGE_T, z_wall, sz * (BOARD_Z / 2 - leg_zl))
             tray = tray.fuse(leg_x).fuse(leg_z)
     tray = tray.removeSplitter()
 
