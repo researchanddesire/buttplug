@@ -17,12 +17,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import FreeCAD as App, Part
 from compass_datums import *
 
-HOUSING = (0.10, 0.10, 0.11)
-GOLD = (0.85, 0.68, 0.25)
-NICKEL = (0.70, 0.72, 0.75)
+HOUSING = ATTEND_COLOURS['housing']
 FR4 = (0.12, 0.42, 0.22)
-GOLD_R = 0.95          # faces whose centre lies within this of a pin axis: target, pin, collar, tail
-MAGNET_R = 1.75        # faces whose centre lies within this of a magnet axis: the magnet (its face in the flange and its Ø3.3 back)
 
 name = 'MagneticReceptacle'
 if os.path.exists(BUILD + '/' + name + '.log'):
@@ -32,19 +28,10 @@ try:
     rec = receptacle_shape()
     assert rec.isValid() and len(rec.Solids) == 1
     obj = doc.addObject('Part::Feature', name)
-    obj.Shape = rec
+    obj.Shape = Part.Compound([rec])     # the compound keeps the vendor solid's rigid location in the STEP (a bare located shape lost it)
     obj.Label = 'ATTEND 303C-C4115-30-04 receptacle'
     doc.recompute()
-    colours, counts = [], {'gold': 0, 'magnet': 0, 'housing': 0}
-    for f in obj.Shape.Faces:
-        c = f.CenterOfMass
-        span = max(f.BoundBox.XLength, f.BoundBox.ZLength)
-        if span < 2.0 and any(math.hypot(c.x - x, c.z - z) < GOLD_R for x, z in RECEPT_PINS.values()):
-            colours.append(GOLD); counts['gold'] += 1
-        elif span < 3.4 and any(math.hypot(c.x - x, c.z - z) < MAGNET_R for x, z in RECEPT_MAGNETS.values()):
-            colours.append(NICKEL); counts['magnet'] += 1
-        else:
-            colours.append(HOUSING); counts['housing'] += 1
+    colours, counts = attend_face_colours(obj.Shape)
     if obj.ViewObject is not None:
         obj.ViewObject.ShapeColor = HOUSING
         obj.ViewObject.DiffuseColor = colours
@@ -54,6 +41,8 @@ try:
         ImportGui.export([obj], MECH + '/' + name + '.step')
     except ImportError:
         obj.Shape.exportStep(MECH + '/' + name + '.step')
+    back = Part.Shape(); back.read(MECH + '/' + name + '.step')
+    assert abs(back.BoundBox.YMin - rec.BoundBox.YMin) < 1e-3 and abs(back.Volume - rec.Volume) < 1e-3, 'STEP lost the placement'
     b = rec.optimalBoundingBox()
     log(name, 'placed bbox', [round(v, 3) for v in (b.XMin, b.YMin, b.ZMin, b.XMax, b.YMax, b.ZMax)], 'face colours', counts)
 

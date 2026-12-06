@@ -1,1658 +1,249 @@
 {
-  "sources": {
-    "device_sha256": "904bf6eaad86e9f939ad5dfd509e225641a48a4611c4d31b417ad7ec357ff9e5",
-    "section_sha256": "99bfecc24108b97131a69f435d5538622c8984c4a32df1e34dbdd27feaf6f2de",
-    "section_fit_sha256": "1645a07bdd1b5e41f7fa0779aae98aa774e14871dd082e9c5984bcc145c1a52a",
-    "dock_sha256": "b69118d1e60b734a7f84188429bd73049b4b7622a0da13e662f9d8f7c4e80b58",
-    "dock_fit_sha256": "e82907d6ed6e9439491f7c1af665f67ab04d5b8ab8a68af593a028bcbcd115fa"
+  "cable": {
+    "mpn": "ATTEND US-4P4P-2148002",
+    "head_connector": "ATTEND 303C-321018-30-04",
+    "plug": "USB 2.0 Type-A",
+    "length_mm": 760,
+    "pinout": {
+      "1": "VBUS",
+      "2": "D-",
+      "3": "D+",
+      "4": "GND"
+    }
   },
-  "head_size_xyz_mm_excluding_cable": [
-    72.0,
-    11.5,
-    21.45
-  ],
-  "contact_pitch_mm": 6.0,
-  "pad_diameter_mm": 3.175,
-  "nominal_pogo_compression_mm": 0.4,
-  "seated_pin_gap_mm": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-  ],
-  "proposed_cable_length_mm": 1000,
-  "modeled_cable_stub_mm": 35.0,
-  "button_access_gauge_diameter_mm": 10.0,
-  "seated_cable_head_interference_with_compact_dock_mm3": 4101.29746,
-  "keeper_proposal": {
-    "center_xz_mm": [
-      [
-        -8.0,
-        -9.0
-      ],
-      [
-        22.0,
-        -3.0
+  "sources": {
+    "pogo_block_step": "vendor/attend/303C-321018-30-04_C_1.step",
+    "receptacle": "MagneticReceptacle.step",
+    "skin": "FlangeSkin.step",
+    "interface": "magnetic-interface.json"
+  },
+  "head_model": {
+    "face_mm": [
+      21.994,
+      5.886
+    ],
+    "face_is": "the pogo block flange (vendor geometry)",
+    "depth_mm": 5.8,
+    "back_edge_r_mm": 1.0,
+    "strain_relief": {
+      "from": "middle of the long side facing -Z when mated",
+      "length_mm": 5.0,
+      "diameters_mm": [
+        4.0,
+        2.5
       ]
-    ],
-    "previous_left_keeper_center_xz_mm": [
-      -3.0,
-      -7.5
-    ],
-    "passive_disk_diameter_mm": 3.4,
-    "disk_thickness_mm": 0.5,
-    "checked_cover_web_mm": 1.0,
-    "magnet_to_keeper_nominal_gap_mm": [
-      3.2,
-      3.2
+    },
+    "flat_cable_mm": {
+      "width_x": 3.2,
+      "thickness_y": 1.3,
+      "modelled_stub": 35.0
+    },
+    "approximate": [
+      "depth_mm (drawing 5.8)",
+      "back_edge_r_mm",
+      "strain_relief length and diameters",
+      "flat_cable_mm",
+      "overmold outline = block face outline"
     ]
   },
-  "aligned_approach": [
-    {
-      "retreat_mm": 10,
-      "housing_overlap_mm3": 0.0
-    },
-    {
-      "retreat_mm": 6,
-      "housing_overlap_mm3": 0.0
-    },
-    {
-      "retreat_mm": 3,
-      "housing_overlap_mm3": 0.0
-    },
-    {
-      "retreat_mm": 1,
-      "housing_overlap_mm3": 0.0
-    },
-    {
-      "retreat_mm": 0.4,
-      "housing_overlap_mm3": 0.0
-    },
-    {
-      "retreat_mm": 0,
-      "housing_overlap_mm3": 0.0
-    }
-  ],
-  "wrong_pin_alignment_sample_count": 89,
-  "wrong_pin_alignment_cases_without_guide_interference": [
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        9,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 0.0,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "5 V"
-        ]
+  "mated": {
+    "head_vs_skin_overlap_mm3": 0.0,
+    "head_vs_receptacle_overlap_mm3": 0.0,
+    "head_vs_cover_overlap_mm3": 0.0,
+    "head_face_to_receptacle_face_gap_mm": 0.0002,
+    "head_to_arrow_mm": 12.009,
+    "head_to_button_domes_mm": [
+      12.843,
+      5.888
+    ],
+    "strain_relief_and_cable_to_button_domes_mm": [
+      22.445,
+      15.38
+    ],
+    "strain_relief_to_skin_mm": 0.9,
+    "pins": {
+      "free_protrusion_model_mm": 0.55,
+      "free_protrusion_drawing_mm": 0.55,
+      "compression_when_faces_touch_mm": 0.55,
+      "full_stroke_mm": 0.6,
+      "stroke_left_mm": 0.05,
+      "force_gf_at_0p4": [
+        20,
+        60
       ]
     }
-  ],
-  "wrong_pin_alignment_cases": [
+  },
+  "approach_aligned": [
     {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -18,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 14.3104,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "GND"
-        ]
-      ]
+      "retreat_mm": 10.0,
+      "housing_vs_skin_mm3": 0.0,
+      "block_body_vs_receptacle_mm3": 0.0,
+      "pins_pressed_mm": 0.0,
+      "free_pins_to_targets_gap_mm": 9.45
     },
     {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -18,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 12.062276,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "GND"
-        ]
-      ]
+      "retreat_mm": 5.0,
+      "housing_vs_skin_mm3": 0.0,
+      "block_body_vs_receptacle_mm3": 0.0,
+      "pins_pressed_mm": 0.0,
+      "free_pins_to_targets_gap_mm": 4.45
     },
     {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -18,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 26.725398,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "GND"
-        ]
-      ]
+      "retreat_mm": 2.0,
+      "housing_vs_skin_mm3": 0.0,
+      "block_body_vs_receptacle_mm3": 0.0,
+      "pins_pressed_mm": 0.0,
+      "free_pins_to_targets_gap_mm": 1.45
     },
     {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -12,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 14.3104,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "GND"
-        ],
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
+      "retreat_mm": 1.0,
+      "housing_vs_skin_mm3": 0.0,
+      "block_body_vs_receptacle_mm3": 0.0,
+      "pins_pressed_mm": 0.0,
+      "free_pins_to_targets_gap_mm": 0.45
     },
     {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -12,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 12.062276,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "GND"
-        ],
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
+      "retreat_mm": 0.6,
+      "housing_vs_skin_mm3": 0.0,
+      "block_body_vs_receptacle_mm3": 0.0,
+      "pins_pressed_mm": 0.0,
+      "free_pins_to_targets_gap_mm": 0.05
     },
     {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -12,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 34.455075,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "GND"
-        ],
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
+      "retreat_mm": 0.55,
+      "housing_vs_skin_mm3": 0.0,
+      "block_body_vs_receptacle_mm3": 0.0,
+      "pins_pressed_mm": 0.0,
+      "free_pins_to_targets_gap_mm": 0.0
     },
     {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -6,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 18.607534,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "GND"
-        ],
-        [
-          "USB D+",
-          "USB D\u2212"
-        ],
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
+      "retreat_mm": 0.3,
+      "housing_vs_skin_mm3": 0.0,
+      "block_body_vs_receptacle_mm3": 0.0,
+      "pins_pressed_mm": 0.25,
+      "free_pins_to_targets_gap_mm": 0.0
     },
     {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -6,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 15.591843,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "GND"
-        ],
-        [
-          "USB D+",
-          "USB D\u2212"
-        ],
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -6,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 44.560849,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "GND"
-        ],
-        [
-          "USB D+",
-          "USB D\u2212"
-        ],
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        -4,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 20.122101,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "GND"
-        ],
-        [
-          "USB D+",
-          "USB D\u2212"
-        ],
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        4,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 20.1221,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ],
-        [
-          "USB D\u2212",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        6,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 18.607533,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ],
-        [
-          "USB D\u2212",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        6,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 15.591842,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ],
-        [
-          "USB D\u2212",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        6,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 44.555007,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ],
-        [
-          "USB D\u2212",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        12,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 14.3104,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ],
-        [
-          "USB D\u2212",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        12,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 14.3104,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ],
-        [
-          "USB D\u2212",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        12,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 38.974677,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ],
-        [
-          "USB D\u2212",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        18,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 14.3104,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        18,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 14.3104,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 0,
-      "offset_xz_mm": [
-        18,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 31.244999,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -9,
-        -3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 58.923386,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -9,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 58.923395,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -9,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 59.126285,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -9,
-        3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 61.931774,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -9,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 67.702948,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -4,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 63.960698,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -4,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 59.212612,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -4,
-        3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 62.018183,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -4,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 67.746379,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -3,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 63.728066,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -3,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 58.99396,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -3,
-        3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 61.799492,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        -3,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 67.643832,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        3,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 61.085624,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        3,
-        -3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 57.383019,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        3,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 57.383019,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        3,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 68.641826,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        4,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 57.081764,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        4,
-        -3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 53.379158,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        4,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 53.379158,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        4,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 68.641825,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        9,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 61.085624,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        9,
-        -3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 56.135019,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        9,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 56.135019,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        9,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 57.949784,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 90,
-      "offset_xz_mm": [
-        9,
-        3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 61.313247,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        -12,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 72.6154,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ],
-        [
-          "USB D\u2212",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        -12,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 71.407334,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ],
-        [
-          "USB D\u2212",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        -12,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 73.47046,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ],
-        [
-          "USB D\u2212",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        -6,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 72.863962,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        -6,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 71.492272,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        -6,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 72.014964,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        -4,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 73.547498,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        0,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 66.435186,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "5 V"
-        ],
-        [
-          "USB D\u2212",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "USB D\u2212"
-        ],
-        [
-          "5 V",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        0,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 65.177352,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "5 V"
-        ],
-        [
-          "USB D\u2212",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "USB D\u2212"
-        ],
-        [
-          "5 V",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        0,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 65.207191,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "5 V"
-        ],
-        [
-          "USB D\u2212",
-          "USB D+"
-        ],
-        [
-          "USB D+",
-          "USB D\u2212"
-        ],
-        [
-          "5 V",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        4,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 54.861616,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "5 V"
-        ],
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        6,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 51.22519,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "5 V"
-        ],
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        6,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 49.791616,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "5 V"
-        ],
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        6,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 49.670999,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "5 V"
-        ],
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        12,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 28.919031,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "5 V"
-        ],
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        12,
-        0
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 33.767068,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "5 V"
-        ],
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 180,
-      "offset_xz_mm": [
-        12,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 35.978234,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "5 V"
-        ],
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -9,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 30.47075,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -9,
-        -3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 47.280735,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -9,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 48.517796,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -9,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 56.632876,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -9,
-        3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 65.87535,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "GND"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -4,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 28.930859,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -4,
-        -3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 44.095163,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -4,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 44.786226,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -4,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 54.096866,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -3,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 27.853705,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -3,
-        -3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 43.194444,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -3,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 45.171507,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        -3,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 57.134051,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D\u2212"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        3,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 14.3104,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        3,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 47.544502,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        3,
-        3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 57.969772,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        3,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 58.820649,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        4,
-        -9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 14.3104,
-      "candidate_wrong_pairs": [
-        [
-          "5 V",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        4,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 30.646463,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        4,
-        3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 39.527096,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        4,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 31.258972,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "USB D+"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        9,
-        -3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 13.818244,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        9,
-        -2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 13.998534,
-      "candidate_wrong_pairs": [
-        [
-          "USB D+",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        9,
-        2
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 20.104653,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        9,
-        3
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 23.115578,
-      "candidate_wrong_pairs": [
-        [
-          "USB D\u2212",
-          "5 V"
-        ]
-      ]
-    },
-    {
-      "angle_deg": 270,
-      "offset_xz_mm": [
-        9,
-        9
-      ],
-      "guide_overlap_at_first_metal_plane_mm3": 0.0,
-      "candidate_wrong_pairs": [
-        [
-          "GND",
-          "5 V"
-        ]
-      ]
+      "retreat_mm": 0.0,
+      "housing_vs_skin_mm3": 0.0,
+      "block_body_vs_receptacle_mm3": 0.0,
+      "pins_pressed_mm": 0.55,
+      "free_pins_to_targets_gap_mm": 0.0
     }
   ],
-  "peel_poses": [
-    {
-      "angle_deg": 0,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 0.0,
-        "USB D\u2212": 0.0,
-        "USB D+": 0.0,
-        "5 V": 0.0
+  "peel_poses": {
+    "pivot": "top edge of the face (Z -4.607), lower edge leaving first",
+    "poses": [
+      {
+        "angle_deg": 0,
+        "housing_vs_skin_mm3": 0.0,
+        "housing_vs_receptacle_mm3": 0.0,
+        "free_pin_to_own_target_gap_mm": {
+          "1_VBUS": 0.0,
+          "2_DM": 0.0,
+          "3_DP": 0.0,
+          "4_GND": 0.0
+        }
+      },
+      {
+        "angle_deg": 1,
+        "housing_vs_skin_mm3": 0.0,
+        "housing_vs_receptacle_mm3": 0.0,
+        "free_pin_to_own_target_gap_mm": {
+          "1_VBUS": 0.0,
+          "2_DM": 0.0,
+          "3_DP": 0.0,
+          "4_GND": 0.0
+        }
+      },
+      {
+        "angle_deg": 2,
+        "housing_vs_skin_mm3": 0.0,
+        "housing_vs_receptacle_mm3": 0.0,
+        "free_pin_to_own_target_gap_mm": {
+          "1_VBUS": 0.0,
+          "2_DM": 0.0,
+          "3_DP": 0.0,
+          "4_GND": 0.0
+        }
+      },
+      {
+        "angle_deg": 5,
+        "housing_vs_skin_mm3": 0.0,
+        "housing_vs_receptacle_mm3": 0.0,
+        "free_pin_to_own_target_gap_mm": {
+          "1_VBUS": 0.0,
+          "2_DM": 0.0,
+          "3_DP": 0.0,
+          "4_GND": 0.0
+        }
+      },
+      {
+        "angle_deg": 10,
+        "housing_vs_skin_mm3": 0.0,
+        "housing_vs_receptacle_mm3": 0.0,
+        "free_pin_to_own_target_gap_mm": {
+          "1_VBUS": 0.0,
+          "2_DM": 0.0,
+          "3_DP": 0.0,
+          "4_GND": 0.0
+        }
+      },
+      {
+        "angle_deg": 15,
+        "housing_vs_skin_mm3": 0.0,
+        "housing_vs_receptacle_mm3": 0.0,
+        "free_pin_to_own_target_gap_mm": {
+          "1_VBUS": 0.182,
+          "2_DM": 0.182,
+          "3_DP": 0.182,
+          "4_GND": 0.182
+        }
+      },
+      {
+        "angle_deg": 20,
+        "housing_vs_skin_mm3": 0.0,
+        "housing_vs_receptacle_mm3": 0.0,
+        "free_pin_to_own_target_gap_mm": {
+          "1_VBUS": 0.417,
+          "2_DM": 0.417,
+          "3_DP": 0.417,
+          "4_GND": 0.417
+        }
+      },
+      {
+        "angle_deg": 25,
+        "housing_vs_skin_mm3": 0.0,
+        "housing_vs_receptacle_mm3": 0.0,
+        "free_pin_to_own_target_gap_mm": {
+          "1_VBUS": 0.645,
+          "2_DM": 0.645,
+          "3_DP": 0.645,
+          "4_GND": 0.645
+        }
+      },
+      {
+        "angle_deg": 30,
+        "housing_vs_skin_mm3": 0.0,
+        "housing_vs_receptacle_mm3": 0.0,
+        "free_pin_to_own_target_gap_mm": {
+          "1_VBUS": 0.871,
+          "2_DM": 0.871,
+          "3_DP": 0.871,
+          "4_GND": 0.871
+        }
       }
-    },
-    {
-      "angle_deg": 0.25,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 0.0,
-        "USB D\u2212": 0.0,
-        "USB D+": 0.0,
-        "5 V": 0.0
-      }
-    },
-    {
-      "angle_deg": 0.5,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 0.0,
-        "USB D\u2212": 0.0,
-        "USB D+": 0.0,
-        "5 V": 0.030886
-      }
-    },
-    {
-      "angle_deg": 0.6,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 0.0,
-        "USB D\u2212": 0.0,
-        "USB D+": 0.054201,
-        "5 V": 0.117031
-      }
-    },
-    {
-      "angle_deg": 0.75,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 0.010617,
-        "USB D\u2212": 0.089154,
-        "USB D+": 0.167692,
-        "5 V": 0.24623
-      }
-    },
-    {
-      "angle_deg": 1,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 0.147359,
-        "USB D\u2212": 0.252073,
-        "USB D+": 0.356788,
-        "5 V": 0.461502
-      }
-    },
-    {
-      "angle_deg": 3,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 1.238577,
-        "USB D\u2212": 1.552593,
-        "USB D+": 1.866609,
-        "5 V": 2.180624
-      }
-    },
-    {
-      "angle_deg": 5,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 2.324022,
-        "USB D\u2212": 2.846957,
-        "USB D+": 3.369891,
-        "5 V": 3.892826
-      }
-    },
-    {
-      "angle_deg": 10,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 5.00372,
-        "USB D\u2212": 6.046001,
-        "USB D+": 7.089304,
-        "5 V": 8.133266
-      }
-    },
-    {
-      "angle_deg": 15,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 7.664258,
-        "USB D\u2212": 9.230263,
-        "USB D+": 10.796358,
-        "5 V": 12.362508
-      }
-    },
-    {
-      "angle_deg": 20,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 10.328298,
-        "USB D\u2212": 12.41195,
-        "USB D+": 14.495639,
-        "5 V": 16.57935
-      }
-    },
-    {
-      "angle_deg": 25,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 12.97966,
-        "USB D\u2212": 15.575825,
-        "USB D+": 18.172308,
-        "5 V": 20.768989
-      }
-    },
-    {
-      "angle_deg": 30,
-      "housing_overlap_mm3": 0.0,
-      "free_pin_to_own_pad_gap_mm": {
-        "GND": 15.609741,
-        "USB D\u2212": 18.712918,
-        "USB D+": 21.81685,
-        "5 V": 24.921254
-      }
-    }
-  ],
-  "scope": "Rigid housing and nominal axial approaches on the sampled grid. Magnetic capture, compliance, electrical sequencing, USB and wet use require bench checks. The wire is a short visual stub. PCB, protection, USB-C end and production cable stack are outside this CAD.",
-  "native_sha256": "c175b29e3f5c4dd055d4cae63c2eab4d3d5f4f6677c2f3239982aac5635167c2",
-  "step_sha256": "56a2c2ef396f078fb11e9a7ab636ff9f2a36ebc1158b7b8396618c6e5114ee1f",
-  "peel_step_sha256": "1b4105c6ddec236097d34fc0dc5593879d1112c938b80fcede248263e81f563b",
-  "peel_preview_deg": 25
+    ]
+  },
+  "reversed_head": {
+    "what_meets_what": "turned 180 deg the head lands its N magnet on the receptacle N (X 17.0) and S on S (X 1.0): like poles face to face, the head is pushed off; its pin 1 (VBUS) would sit on receptacle pin 4 (GND) and pin 2 (D-) on pin 3 (D+)",
+    "mechanical_key": "none: both faces are flat stadia, so the reversed head fits geometrically (housing vs skin overlap 0.0000 mm3); polarity relies on the magnets repelling. The board must survive VBUS on GND/D+ momentarily if a user forces it.",
+    "cable_exit_when_reversed": "toward +Z, across the arrow"
+  },
+  "scope": "Nominal rigid geometry. Magnetic pull, pin force, contact resistance, wear and wet use need bench checks; the overmold is an envelope from the drawing.",
+  "outputs": [
+    "CompassMagneticCable.FCStd",
+    "CompassMagneticCable.step (mated)",
+    "CompassMagneticCablePeel.step (25 deg)"
+  ]
 }

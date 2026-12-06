@@ -147,27 +147,48 @@ def receptacle_shape():
     s.Placement = receptacle_placement()
     return s
 
-def _xz_face(wire, y):
-    """A planar wire in the XZ plane at y -> face; helper for offsets."""
-    import Part
-    return Part.Face(wire)
+def widest_outline(shape, y0, y1, step=0.02):
+    """Outer section wire of `shape` with the largest area among planes Y = y0 .. y1 (device XZ) and its Y."""
+    import FreeCAD as App, Part
+    best = None
+    n = max(1, int(round(abs(y1 - y0) / step)))
+    for i in range(n + 1):
+        y = y0 + (y1 - y0) * i / n
+        wires = shape.slice(App.Vector(0, 1, 0), y)
+        if not wires:
+            continue
+        outer = max(wires, key=lambda w: w.BoundBox.XLength * w.BoundBox.ZLength)
+        area = abs(Part.Face(outer).Area)
+        if best is None or area > best[2] + 1e-6:
+            best = (outer, y, area)
+    return best[0], best[1]
 
 def receptacle_outlines():
-    """(flange outline wire at its widest, body outline wire at its widest between the flange and the back plane),
-    both as planar wires in device XZ, plus the Y each was taken at."""
+    """((flange outline wire at its widest, Y), (body outline wire at its widest between the flange and the
+    back plane, Y)) in device XZ."""
     rec = receptacle_shape()
-    best = {}
-    ys = [RECEPT_FACE_Y + 0.002 + i * 0.02 for i in range(int((RECEPT_FLANGE_T - 0.004) / 0.02) + 1)]
-    yb = [RECEPT_FLANGE_UNDER_Y + 0.01 + i * 0.02 for i in range(int((RECEPT_BACK_Y - RECEPT_FLANGE_UNDER_Y - 0.02) / 0.02) + 1)]
-    for key, rng in (('flange', ys), ('body', yb)):
-        for y in rng:
-            import FreeCAD as App
-            wires = rec.slice(App.Vector(0, 1, 0), y)
-            outer = max(wires, key=lambda w: w.BoundBox.XLength * w.BoundBox.ZLength)
-            area = abs(_xz_face(outer, y).Area)
-            if key not in best or area > best[key][2] + 1e-6:
-                best[key] = (outer, y, area)
-    return best['flange'][:2], best['body'][:2]
+    flange = widest_outline(rec, RECEPT_FACE_Y + 0.002, RECEPT_FLANGE_UNDER_Y - 0.002)
+    body = widest_outline(rec, RECEPT_FLANGE_UNDER_Y + 0.01, RECEPT_BACK_Y - 0.01)
+    return flange, body
+
+ATTEND_COLOURS = {'housing': (0.10, 0.10, 0.11), 'gold': (0.85, 0.68, 0.25), 'magnet': (0.70, 0.72, 0.75)}
+
+def attend_face_colours(shape):
+    """Per-face colours for a placed ATTEND receptacle or pogo block (one vendor solid): small faces round a pin
+    axis gold, round a magnet axis nickel, the rest the black housing. Returns (colours, counts)."""
+    import math
+    colours, counts = [], {k: 0 for k in ATTEND_COLOURS}
+    for f in shape.Faces:
+        c = f.CenterOfMass
+        span = max(f.BoundBox.XLength, f.BoundBox.ZLength)
+        if span < 2.0 and any(math.hypot(c.x - x, c.z - z) < 0.95 for x, z in RECEPT_PINS.values()):
+            k = 'gold'
+        elif span < 3.4 and any(math.hypot(c.x - x, c.z - z) < 1.75 for x, z in RECEPT_MAGNETS.values()):
+            k = 'magnet'
+        else:
+            k = 'housing'
+        colours.append(ATTEND_COLOURS[k]); counts[k] += 1
+    return colours, counts
 
 def receptacle_land_and_window():
     """Land (flange outline + LAND_MARGIN, Y COVER_OUT_Y .. RECEPT_FLANGE_UNDER_Y) and window cutter
@@ -175,7 +196,7 @@ def receptacle_land_and_window():
     import FreeCAD as App, Part
     (fw, fy), (bw, by) = receptacle_outlines()
     def prism(wire, off, y0, y1):
-        f = Part.Face(wire).makeOffset2D(off, join=0)
+        f = Part.Face(wire).makeOffset2D(off, join=0) if off else Part.Face(wire)
         f.translate(App.Vector(0, y0 - f.BoundBox.YMin, 0))
         return f.extrude(App.Vector(0, y1 - y0, 0))
     land = prism(fw, LAND_MARGIN, RECEPT_FLANGE_UNDER_Y, COVER_OUT_Y)
