@@ -121,7 +121,7 @@ try:
             out = []
             for f in sh.Faces:
                 b = f.BoundBox
-                if b.YLength < 1e-6 and abs(b.YMin - y) < 1e-3 and f.Surface.__class__.__name__ == 'Plane':
+                if b.YLength < 1e-6 and abs(b.YMin - y) < 0.01 and f.Surface.__class__.__name__ == 'Plane':
                     n = f.normalAt(*f.Surface.parameter(f.CenterOfMass))
                     if n.y * normal_sign > 0.99:
                         out.append(f)
@@ -133,7 +133,9 @@ try:
         # Land under the flange: contact area between the cover's land top and the flange underside, and the gap.
         land_top = plane_faces(cov, RECEPT_FLANGE_UNDER_Y, -1)
         flange_under = plane_faces(rec, RECEPT_FLANGE_UNDER_Y, +1)
-        bearing = sum(a.common(b).Area for a in land_top for b in flange_under)
+        def onto(f, y):                      # the vendor flange underside sits 0.0016 off the nominal plane: compare in one plane
+            g = f.copy(); g.translate(App.Vector(0, y - f.BoundBox.YMin, 0)); return g
+        bearing = sum(a.common(onto(b, a.BoundBox.YMin)).Area for a in land_top for b in flange_under)
         flange_area = sum(f.Area for f in flange_under)
         walls = json.load(open(BUILD + '/RearCover-walls.json'))
         # Springs: the board's solids under the carrier footprint above F.Cu.
@@ -214,7 +216,7 @@ try:
                 'drift_20K_at_-0.12pct_per_K_uT': round(b_rec_mag * 0.0012 * 20, 2),
                 'drift_20K_cable_mated_uT': round(b_both_mag * 0.0012 * 20, 2),
                 'earth_field_for_scale_uT': '25..65',
-                'scope': 'Far-field estimate (the magnets are 25..39 mm away, about 10x their size); the board's own steel and the cable magnets only while charging are not in it.'},
+                'scope': 'Far-field estimate (the magnets are 25..39 mm away, about 10x their size); steel parts on the board are not in it; the cable magnets add only while it is mated.'},
         }
 
     def common_volume(a, b):

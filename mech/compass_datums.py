@@ -191,19 +191,32 @@ def attend_face_colours(shape):
     return colours, counts
 
 def receptacle_land_and_window():
-    """Land (flange outline + LAND_MARGIN, Y COVER_OUT_Y .. RECEPT_FLANGE_UNDER_Y) and window cutter
-    (widest body section + WINDOW_CLEAR, through the cover and land)."""
+    """Land (flange outline + LAND_MARGIN, Y COVER_OUT_Y .. RECEPT_FLANGE_UNDER_Y) and window cutter (the widest
+    body section + WINDOW_CLEAR, through the cover and land). Both are analytic rounded rectangles (lines and arcs)
+    fitted round the measured sections: offsets of the sliced vendor wires do not survive a STEP round trip."""
     import FreeCAD as App, Part
     (fw, fy), (bw, by) = receptacle_outlines()
-    def prism(wire, off, y0, y1):
-        f = Part.Face(wire).makeOffset2D(off, join=0) if off else Part.Face(wire)
-        f.translate(App.Vector(0, y0 - f.BoundBox.YMin, 0))
-        return f.extrude(App.Vector(0, y1 - y0, 0))
-    land = prism(fw, LAND_MARGIN, RECEPT_FLANGE_UNDER_Y, COVER_OUT_Y)
-    window = prism(bw, WINDOW_CLEAR, RECEPT_FLANGE_UNDER_Y - 0.2, COVER_IN_Y + 0.2)
+    def fitted(wire, clear, y0, y1):
+        b = wire.BoundBox
+        hx, hz = b.XLength / 2 + clear, b.ZLength / 2 + clear
+        sec = Part.Face(wire)
+        r = hz
+        while r > 0.2:                          # largest corner radius whose outline still holds the section
+            rr = Part.Face(rr_wire(hx - 1e-4, hz - 1e-4, r - 1e-4, b.Center.y))
+            rr.translate(App.Vector(b.Center.x, 0, b.Center.z))
+            if sec.cut(rr).Area < 1e-6:
+                break
+            r -= 0.05
+        w = rr_wire(hx, hz, r, 0.0)
+        w.translate(App.Vector(b.Center.x, min(y0, y1), b.Center.z))
+        return Part.Face(w).extrude(App.Vector(0, abs(y1 - y0), 0)), dict(size=[round(2 * hx, 3), round(2 * hz, 3)], corner_r=round(r, 3),
+                                                                         centre_xz=[round(b.Center.x, 3), round(b.Center.z, 3)])
+    land, li = fitted(fw, LAND_MARGIN, RECEPT_FLANGE_UNDER_Y, COVER_OUT_Y)
+    window, wi = fitted(bw, WINDOW_CLEAR, RECEPT_FLANGE_UNDER_Y - 0.2, COVER_IN_Y + 0.2)
     return land, window, dict(flange_section_y=round(fy, 3), body_section_y=round(by, 3),
                               flange_bbox=[round(v, 3) for v in (fw.BoundBox.XMin, fw.BoundBox.XMax, fw.BoundBox.ZMin, fw.BoundBox.ZMax)],
-                              body_bbox=[round(v, 3) for v in (bw.BoundBox.XMin, bw.BoundBox.XMax, bw.BoundBox.ZMin, bw.BoundBox.ZMax)])
+                              body_bbox=[round(v, 3) for v in (bw.BoundBox.XMin, bw.BoundBox.XMax, bw.BoundBox.ZMin, bw.BoundBox.ZMax)],
+                              land=li, window=wi)
 
 # --- Buttons: rigid plungers that slide in the cover and are pressed through the silicone ---
 # Each plunger is inserted from the cover's inner side: its flange seats in a counterbore on the
@@ -351,7 +364,8 @@ def rr_wire(hx, hz, r, y):
            ((hx, -hz + r), (hx, hz - r), None), ((hx, hz - r), (hx - r, hz), (hx - r + r * q, hz - r + r * q)),
            ((hx - r, hz), (-hx + r, hz), None), ((-hx + r, hz), (-hx, hz - r), (-hx + r - r * q, hz - r + r * q)),
            ((-hx, hz - r), (-hx, -hz + r), None), ((-hx, -hz + r), (-hx + r, -hz), (-hx + r - r * q, -hz + r - r * q))]
-    es = [Part.makeLine(V(*a), V(*b)) if m is None else Part.Arc(V(*a), V(*m), V(*b)).toShape() for a, b, m in seq]
+    es = [Part.makeLine(V(*a), V(*b)) if m is None else Part.Arc(V(*a), V(*m), V(*b)).toShape() for a, b, m in seq
+          if m is not None or math.hypot(b[0] - a[0], b[1] - a[1]) > 1e-7]      # r = hz (a stadium) drops the end lines
     return Part.Wire(es)
 
 def cyl_y(r, y0, y1, x=0.0, z=0.0):

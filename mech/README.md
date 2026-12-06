@@ -7,7 +7,8 @@ plane, hole positions, KiCad-to-device mapping) are in `compass_datums.py`.
 | Part | Script | Origin |
 | --- | --- | --- |
 | `FlangeTray` | `flange_tray.py` | New, 56 x 32 mm around the compact board, plan corners R 8; body-side edge rounded over R 10 on the ends, blending to R 1.6 on the long sides, dock-side edge R 3 on the ends (continuing across the cover); shallow bowl cavity (floor at Y -16, walls vertical only down to the board's B.Cu face, then a 4 mm quarter-round into the floor) with a capsule-shaped trough along the +Z wall for the J3/J5 tails |
-| `RearCover` | `rear_cover.py` | New, dock-side cover carrying the end of the flange's dock-side round-over; bores, counterbores and an inner guide boss for the button plungers |
+| `RearCover` | `rear_cover.py` | New, dock-side cover carrying the end of the flange's dock-side round-over; bores, counterbores and an inner guide boss for the button plungers; the magnetic receptacle's window (widest body section + 0.15) and the 0.3 mm land its face flange is bonded on |
+| `MagneticReceptacle`, `ContactCarrier` | `magnetic_receptacle.py` | ATTEND 303C-C4115-30-04 vendor model placed rigidly (face flush with the dock face, Y -25.9), magnets and contacts coloured; envelope of the 0.8 mm FR4 carrier soldered to its tails (the KiCad carrier STEP replaces it later) |
 | `ButtonPlunger` | `button_plunger.py` | New, rigid button sliding in the cover under the silicone, onto the B3U-1000P switches (one part, two per device; modelled at SW1, the assembly places the second at SW2) |
 | `FlangeSkin` | `flange_skin.py` | New, silicone skin reference: straight walls from the dock face, then one lofted hull whose long sides and ends turn through two tangent arcs into the neck (no flat body-side face), dock-side edge rounded over R 4.3 on the ends and R 5 on the long sides, two low domes over the buttons and a raised arrow on the dock face pointing -X for magnetometer calibration and a recessed R+D icon in the lower corner (not ordered) |
 | `InternalCradle` | `internal_cradle.py` | Open lower frame for the 21 x 33 x 6.3 mm pack, narrow shelf, side rails, soft-band slots and motor rear stop; 1.0 mm design wall minimum, MJF PA12 candidate, not ordered |
@@ -69,7 +70,7 @@ outside but the head, so the cast silicone can only wick into the 0.2 mm bore ga
 bond to PA12 without primer, so keep primer off the cover within 2 mm of the bores). The 0.2 mm
 radial clearance is for MJF; ream the bore if a plunger binds.
 
-Rebuild (order matters: body, seal, tray, cover, plunger, skin, cradle, guide, internals, assembly):
+Rebuild (order matters: body, seal, tray, cover, plunger, receptacle, skin, cradle, guide, internals, cable, assembly; see the magnetic cable section for the receptacle, skin and cable commands):
 
 ```
 QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/metal_body.py
@@ -77,7 +78,8 @@ QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/
 QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/flange_tray.py
 QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/rear_cover.py
 QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/button_plunger.py
-QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/flange_skin.py
+QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/magnetic_receptacle.py
+QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/flange_skin.py   # or freecadcmd + color_skin.py, below
 QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/internal_cradle.py
 QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/cradle_wire_guide.py
 QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/internals.py
@@ -138,7 +140,7 @@ smooth face within 0.004 mm of the two-arc profile. The R+D icon step crashes Fr
 so build the skin with the console FreeCAD, then colour its STEP:
 
 ```
-/home/lucy/.backplane/hub/freecad/1.1.4/usr/bin/freecadcmd -c "exec(open('mech/flange_skin.py').read())"
+/home/lucy/.backplane/hub/freecad/1.1.4/usr/bin/freecadcmd mech/flange_skin.py
 QT_QPA_PLATFORM=offscreen /home/lucy/.backplane/hub/freecad/1.1.4/usr/bin/freecad mech/color_skin.py
 ```
 
@@ -148,27 +150,35 @@ against the metal, tray and board, and wire crossings. Re-export the board STEP 
 
 The nose face seal sits between Y 63.22 and 64.00 in the unchanged metal gland (ID 31.6 / OD 34.8). The nominal 32 x 1 mm ring is shown at 22% axial squeeze with its free volume preserved; the elliptical installed section is a geometry reference. `cap-seal-fit.json` records the saved ring geometry, and `device-fit.json` checks that it touches both metal pieces without solid overlap. Rubber grade, purchased tolerances, surface finish, final closure and leak testing remain open. A focused section is exported to `sections/cap-seal-joint-section.step`.
 
-## Magnetic cable head
+## Magnetic cable (2026-12-06)
 
-`compass_magnetic_cable.py` builds `CompassMagneticCable.FCStd`, its STEP and the
-25° peel pose (`CompassMagneticCablePeel.step`), and writes
-`compass-magnetic-cable-fit.json`. It reads `compass-device.FCStd`, the
-flush-contact section (`CompactFlushContactSection.FCStd`, built by
-`compact_flush_contact_section.py`, with `compact-flush-contact-fit.json`) and
-the saved compact dock (`CompactMagneticDock.FCStd` with
-`compact-magnetic-dock-fit.json`), which only checks that a mated cable blocks
-docking. The dock is deferred: its generator and UV boards are in Git history,
-and these two files are kept as frozen inputs.
+The device charges and updates through the catalog cable ATTEND US-4P4P-2148002 (USB-A to a 4-pin
+magnetic pogo head). `magnetic-interface.json` is the contract (cable, receptacle, carrier, springs);
+`compass_datums.py` reads it. Vendor models and their measured features: `vendor/attend/README.md`.
+
+- `MagneticReceptacle` (ATTEND 303C-C4115-30-04) goes in from outside through a body-size window in the
+  cover; its 1.0 mm face flange sits on a 0.3 mm land raised on the cover face and is bonded there. The
+  skin is cast round flange and land; the receptacle face stays bare, flush with the dock face.
+- `ContactCarrier` (0.8 mm FR4) is hand-soldered to the four tails before the receptacle goes in; the
+  four BW0041BG springs (CT1-CT4) on F.Cu press on its pads at 0.948 mm working height. Never reflow the
+  receptacle (N48 magnets).
+- `compass_magnetic_cable.py` builds the cable head: the vendor pogo block (303C-321018-30-04) in an
+  overmold envelope after the cable drawing (approximate), strain relief and flat cable toward -Z. It
+  writes `CompassMagneticCable.FCStd/.step` (mated, pins pressed 0.55), `CompassMagneticCablePeel.step`
+  (25° peel about the face's top edge) and `compass-magnetic-cable-fit.json`.
+- `device-fit.json` → `magnetic_interface`: flushness, cover walls, land bearing, spring gaps, clearances
+  to F.Cu parts, the mated head, and a dipole estimate of the magnets' field at the magnetometer (U81).
+
+Rebuild after any change to the interface (after `rear_cover.py`; then the skin and the assembly):
 
 ```
 F=/home/lucy/.backplane/hub/freecad/1.1.4/usr/bin
-export COMPASS_CABLE_MECH=$PWD/mech COMPASS_FLUSH_MECH=$PWD/mech
-# optional: rebuild the section first
-COMPASS_FLUSH_PREPARE=1 $F/freecadcmd mech/compact_flush_contact_section.py
-QT_QPA_PLATFORM=offscreen $F/freecad mech/compact_flush_contact_section.py
-# the cable
-COMPASS_CABLE_PREPARE=1 $F/freecadcmd mech/compass_magnetic_cable.py
+unset DISPLAY WAYLAND_DISPLAY
+QT_QPA_PLATFORM=offscreen $F/freecad mech/rear_cover.py
+QT_QPA_PLATFORM=offscreen $F/freecad mech/magnetic_receptacle.py
+$F/freecadcmd mech/flange_skin.py && QT_QPA_PLATFORM=offscreen $F/freecad mech/color_skin.py
 QT_QPA_PLATFORM=offscreen $F/freecad mech/compass_magnetic_cable.py
+QT_QPA_PLATFORM=offscreen $F/freecad mech/device_assembly.py
 ```
 
-Each step writes `run.log` under `build/mech/` (ignored by Git).
+Logs go to `build/mech/` (ignored by Git). Unset `DISPLAY`: with it set, the offscreen GUI can hang in `ImportGui.insert`.

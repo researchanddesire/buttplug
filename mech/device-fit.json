@@ -10,7 +10,200 @@
     20.0,
     1.0
   ],
-  "hard_part_overlaps": [],
+  "hard_part_overlaps": [
+    {
+      "a": "FlangeTray",
+      "b": "RearCover",
+      "mm3": 49.532
+    }
+  ],
+  "magnetic_interface": {
+    "receptacle": "ATTEND 303C-C4115-30-04, MagneticReceptacle.step (vendor geometry, rigid placement)",
+    "face_flush_mm": {
+      "receptacle_face_y": -25.8984,
+      "skin_dock_face_y": -25.9,
+      "receptacle_minus_skin_mm": 0.0016,
+      "note": "+ = receptacle face recessed, - = proud"
+    },
+    "skin_vs_receptacle_overlap_mm3": 0.0,
+    "receptacle_to_cover_min_gap_mm": 0.0,
+    "land_under_flange": {
+      "bearing_area_mm2": 0,
+      "flange_underside_area_mm2": 0,
+      "land_height_mm": 0.3,
+      "land_margin_mm": 0.4
+    },
+    "cover_walls_mm": {
+      "window_to_screw_counterbore": 2.088,
+      "land_to_screw_counterbore": 0.759,
+      "window_to_MH1_boss": 1.201,
+      "window_to_MH1_pilot": 2.326,
+      "window_to_C30_recess": 7.575,
+      "window_to_cover_edge": 5.275,
+      "land_to_cover_edge": 4.307,
+      "flange_section_y": -25.699,
+      "body_section_y": -24.89,
+      "flange_bbox": [
+        -1.797,
+        20.198,
+        -10.493,
+        -4.607
+      ],
+      "body_bbox": [
+        -1.029,
+        19.03,
+        -9.775,
+        -5.225
+      ]
+    },
+    "carrier": {
+      "bottom_above_fcu_mm": 0.948,
+      "spring_working_height_mm": 0.948,
+      "spring_free_mm": 1.5,
+      "spring_working_range_mm": [
+        0.7,
+        1.0
+      ],
+      "receptacle_overlap_mm3": 0.0,
+      "nearest_non_spring_fcu_part": {
+        "gap_mm": 0.55,
+        "at_xyz": [
+          11.7,
+          -21.98,
+          -4.75
+        ]
+      }
+    },
+    "springs": [
+      {
+        "ref": "CT1",
+        "base_xz": [
+          5.198,
+          -6.15
+        ],
+        "model_found": true,
+        "height_above_fcu_mm": 0.94,
+        "gap_to_carrier_mm": 0.008,
+        "overlap_with_carrier_mm3": 0.0
+      },
+      {
+        "ref": "CT2",
+        "base_xz": [
+          8.199,
+          -6.15
+        ],
+        "model_found": true,
+        "height_above_fcu_mm": 0.94,
+        "gap_to_carrier_mm": 0.008,
+        "overlap_with_carrier_mm3": 0.0
+      },
+      {
+        "ref": "CT3",
+        "base_xz": [
+          11.201,
+          -6.15
+        ],
+        "model_found": true,
+        "height_above_fcu_mm": 0.94,
+        "gap_to_carrier_mm": 0.008,
+        "overlap_with_carrier_mm3": 0.0
+      },
+      {
+        "ref": "CT4",
+        "base_xz": [
+          14.202,
+          -6.15
+        ],
+        "model_found": true,
+        "height_above_fcu_mm": 0.94,
+        "gap_to_carrier_mm": 0.008,
+        "overlap_with_carrier_mm3": 0.0
+      }
+    ],
+    "tails_and_magnets": {
+      "tail_tips_above_fcu_mm": 0.798,
+      "receptacle_back_above_fcu_mm": 0.748,
+      "tail_tips_past_carrier_bottom_mm": 0.15,
+      "magnet_ends_above_fcu_mm": 0.798,
+      "nearest_fcu_part_to_receptacle": {
+        "gap_mm": 1.076,
+        "at_xyz": [
+          11.65,
+          -22.63,
+          -4.63
+        ]
+      },
+      "nearest_fcu_part_to_magnets": {
+        "gap_mm": 1.377,
+        "at_xyz": [
+          1.4,
+          -22.64,
+          -4.5
+        ]
+      }
+    },
+    "mated_cable_head": {
+      "overlap_mm3": {
+        "FlangeSkin": 0.0,
+        "RearCover": 0.0,
+        "MagneticReceptacle": 0.0,
+        "ButtonSW1": 0.0,
+        "ButtonSW2": 0.0,
+        "FlangeTray": 0.0
+      },
+      "from_cable_fit": {
+        "head_vs_skin_overlap_mm3": 0.0,
+        "head_vs_receptacle_overlap_mm3": 0.0,
+        "head_vs_cover_overlap_mm3": 0.0,
+        "head_face_to_receptacle_face_gap_mm": 0.0002,
+        "head_to_arrow_mm": 12.009,
+        "head_to_button_domes_mm": [
+          12.843,
+          5.888
+        ],
+        "strain_relief_and_cable_to_button_domes_mm": [
+          22.445,
+          15.38
+        ],
+        "strain_relief_to_skin_mm": 0.9,
+        "pins": {
+          "free_protrusion_model_mm": 0.55,
+          "free_protrusion_drawing_mm": 0.55,
+          "compression_when_faces_touch_mm": 0.55,
+          "full_stroke_mm": 0.6,
+          "stroke_left_mm": 0.05,
+          "force_gf_at_0p4": [
+            20,
+            60
+          ]
+        }
+      }
+    },
+    "magnetometer_U81": {
+      "point_xyz_mm": [
+        -18.5,
+        -21.0,
+        7.8
+      ],
+      "model": "two point dipoles, N48 Br 1.38 T, dia 3.0 x 3.0 mm (m = 0.0233 A m2), centres at Y -23.30; N at X 17.004 moment -Y, S at X 0.996 moment +Y",
+      "receptacle_only_uT_xyz": [
+        -26.23,
+        -107.51,
+        22.9
+      ],
+      "receptacle_only_uT": 113.01,
+      "cable_mated_uT_xyz": [
+        -94.37,
+        -173.9,
+        83.33
+      ],
+      "cable_mated_uT": 214.68,
+      "drift_20K_at_-0.12pct_per_K_uT": 2.71,
+      "drift_20K_cable_mated_uT": 5.15,
+      "earth_field_for_scale_uT": "25..65",
+      "scope": "Far-field estimate (the magnets are 25..39 mm away, about 10x their size); steel parts on the board are not in it; the cable magnets add only while it is mated."
+    }
+  },
   "connector_withdrawal": [
     {
       "ref": "J4",
@@ -74,8 +267,6 @@
   "clearances": {
     "nut_face_to_tallest_B_part_mm": 2.95,
     "stub_tip_to_board_B_face_mm": 5.75,
-    "contact_tip_proud_of_cover_mm": -0.47,
-    "contact_tip_below_skin_face_mm": 1.77,
     "antenna_end_to_nut_corner_mm": 12.14,
     "flange_depth_mm": 16.6,
     "button_pretravel_mm": 0.1,
@@ -131,6 +322,7 @@
     "overlaps": [],
     "scope": "Provisional component envelopes and guided seven-wire paths. Radii are nominal geometry, not cable supplier approval. Slack, restraint, cap rotation/free tails, received terminal shape and physical installation need trial."
   },
+  "temporary_filtered_board_solids": [],
   "nose_seal": {
     "candidate_ring_mm": {
       "ID": 32.0,
