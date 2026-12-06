@@ -8,8 +8,8 @@ Compass is a smart plug. The device is a turned stainless steel body and nose
 cap with a cast silicone flange. One 52 × 20 mm board in the flange carries the
 ESP32-C3, charger, motor driver, temperature sensing, compass and an RGB status
 light. A protected LiPo and the vibration motor sit in the bulb. It charges and
-talks USB through four flush contacts on the flange, using a finished USB-C
-magnetic cable.
+updates over USB through a 4-pin magnetic receptacle set flush in the flange's
+silicone, using an off-the-shelf magnetic cable (ATTEND US-4P4P-2148002).
 
 ![Compass device](developer-docs/docs/assets/device/device-hero.jpg)
 
@@ -32,7 +32,8 @@ assembly and bench commissioning. See [Project status](developer-docs/docs/statu
 | Folder | What it holds |
 | --- | --- |
 | `boards/compass-one-board/` | Device PCB (KiCad), with its own footprint libraries and 3D models |
-| `boards/compass-cable-head/` | Magnetic cable head reference board (not ordered) |
+| `boards/compass-contact-carrier/` | Small carrier for the magnetic receptacle; the main board's spring contacts press on it |
+| `boards/compass-cable-head/` | Custom cable head reference from before the catalog cable was chosen (not ordered) |
 | `mech/` | Device mechanical parts: FreeCAD scripts, natives and STEP, plus the magnetic cable model and its inputs |
 | `cables/` | WireViz harness sources |
 | `extra/` | Designed here but never ordered (the inert print mockup) |

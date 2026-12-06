@@ -17,8 +17,9 @@ pio run -d firmware -e evt1-one-board
 
 ## Flash
 
-The device is programmed over its own USB, through the flange contacts and the
-magnetic USB-C cable (or the J4 bench service cable). Flash the images from `firmware/.pio/build/evt1-one-board/` with esptool,
+The device is programmed over its own USB, through the flush magnetic receptacle
+and the off-the-shelf magnetic cable (ATTEND US-4P4P-2148002, USB-A), or the J4
+bench service cable. Flash the images from `firmware/.pio/build/evt1-one-board/` with esptool,
 using the offsets in `flasher_args.json`. If the firmware is not responding,
 enter the ROM bootloader: hold **Mode** while holding **Power** for 7.5 s to
 reset.
@@ -30,7 +31,11 @@ reset.
 - **Sensors:** tip temperature about once a second, motion about 10 times a
   second. Each reading carries its age, so stale data is reported as stale.
 - **Compass:** heading uses the factory calibration and tilt compensation. It
-  is suppressed while the motor runs and when the data is not valid.
+  is suppressed while the motor runs and when the data is not valid. The
+  charging receptacle's two magnets sit in the flange for good, so calibrate
+  on the finished device: they add a fixed hard-iron offset that drifts with
+  temperature (about −0.12 %/K). Readings taken with the cable attached are
+  meaningless.
 - **USB:** attaches once dock power has been stable for 100 ms. The console
   works over USB Serial/JTAG.
 - **History:** keeps the last 64 temperature readings and 16 dock power-loss

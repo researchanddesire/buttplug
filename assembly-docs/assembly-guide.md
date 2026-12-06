@@ -17,7 +17,9 @@ Click an illustration for the full-size CAD view. Part numbers match the
 | --- | --- |
 | Two-jaw driver for the 24 AF thin nut | Tightening the rear nut (step 1) |
 | Screwdrivers for M1.4 and M2 screws | Board, guide and cover screws |
-| Soldering iron, fine tip | Contact targets, wire splices |
+| Soldering iron, fine tip | Receptacle tails on the contact carrier, wire splices |
+| Magnetic cable (ATTEND US-4P4P-2148002) | Checking the receptacle orientation, charging and USB |
+| Adhesive for the receptacle flange and potting for its back (not yet chosen) | Step 6 |
 | JST SH crimp tool | Motor and tip-sensor plugs |
 | Multimeter | Checking every plug before it is connected |
 | Ø5.4 mm reamer | Only if a button plunger binds in its bore |
@@ -32,9 +34,17 @@ Click an illustration for the full-size CAD view. Part numbers match the
   O-ring groove, the two closure faces and the Ø19.5 mm bond land clean.
 - **Printed parts:** remove powder from the tray, cover, plungers, cradle and
   guide. Check that each plunger slides freely in its cover bore.
-- **Board:** check the fab fitted every SMT part, then solder the four contact
-  targets CT1 to CT4 with their shoulders flat on the board and no flux on
-  their faces. Leave JP1 open for now (charging disabled).
+- **Board:** check the fab fitted every SMT part, including the four spring
+  contacts CT1 to CT4 under the receptacle area. Keep their tops clean. Leave
+  JP1 open for now (charging disabled).
+- **Receptacle on its carrier:** set the ATTEND 303C-C4115-30-04 receptacle
+  onto the contact carrier. It only seats one way: its locating peg must hang
+  past the carrier's end next to the "1" mark. Solder the four tails from the
+  carrier's back, quickly, one at a time (the magnets lose strength above about
+  80 °C; never put this assembly through reflow). Keep solder off the four gold
+  pads. Then snap the cable onto the receptacle and check with the meter that
+  the cable's VBUS reaches the carrier pad at the "1" end and GND the pad at the
+  other end.
 - **Pigtails:** crimp the motor pigtail (2 × 28 AWG) and the tip-sensor pigtail
   (2 × 32 AWG) into JST SHR-02V-S housings and splice them to the parts' leads.
   Recipes are in `cables/`.
@@ -122,13 +132,18 @@ and cap thermistor. Record the sequence that works with the actual harness.
 **You need:** rear cover (12), two button plungers (11), the board (13), two
 M1.4 × 4 screws (14).
 
-1. Lay the cover outer face down. Drop a plunger into each bore from the
-   inside, flange down into its counterbore.
-2. Lower the board onto the cover's two bosses, back side up (ESP32 module
-   and plugs facing you). The contact targets go through the four square
-   openings, and the switches sit on the plungers.
-3. Fit the two M1.4 × 4 screws through the board into the bosses.
-4. Press each plunger from outside: you should feel a click from each switch.
+1. With the cover outer face up, push the receptacle with its carrier through
+   the window from the outside, pin 1 toward the cover's screw corner, until
+   its face flange sits on the raised land. Bond the flange to the land and pot
+   the back of the receptacle and carrier (materials not yet chosen).
+2. Turn the cover over. Drop a plunger into each bore from the inside, flange
+   down into its counterbore.
+3. Lower the board onto the cover's two bosses, back side up (ESP32 module
+   and plugs facing you). The four spring contacts land on the carrier's gold
+   pads and the switches sit on the plungers.
+4. Fit the two M1.4 × 4 screws through the board into the bosses.
+5. Press each plunger from outside: you should feel a click from each switch.
+   With the meter, check each receptacle pad against its net on the board.
 
 ### Step 7: Connect the plugs
 
@@ -152,32 +167,34 @@ M1.4 × 4 screws (14).
 1. Fold the wires into the rounded trough along the tray's long side.
 2. Lower the cover onto the tray. Check that no wire is caught at the edge.
 3. Trial the two M2 × 6 screws and check engagement. They close the flange halves.
-4. Press both buttons and check the four contacts are clean and sit just
-   below the cover face.
+4. Press both buttons and check that the receptacle face is clean and stands
+   1.3 mm above the cover face, where the skin will finish.
 
 ### Step 9: Cast the skin
 
 [![Cast the skin — CAD illustration](assets/assembly/step09-skin.jpg)](assets/assembly/step09-skin.jpg)
 
-**You need:** silicone, primer, the skin mould, a mask for the contacts.
+**You need:** silicone, primer, the skin mould (its dock face closes on the
+receptacle face).
 
 1. Finish open-flange electrical checks on the separate bench build before
    committing to casting. Check the tip sensor and USB, then verify charge
    permission and TS behavior with a simulator. The shared pack NTC requires
    new firmware before its reading can be used.
-2. On an inert assembly, trial neck bond preparation and contact-face masking.
-   Keep primer clear of the button bores and inspect for silicone intrusion.
+2. On an inert assembly, trial neck bond preparation and the mould shut-off on
+   the receptacle face. Prime the receptacle's flange edge, keep primer clear
+   of the button bores and inspect for silicone on the pads.
 3. Close both halves, then trial one continuous casting over the flange and
    neck root. After demolding, inspect flash, button movement and the bond.
 
 !!! note "Not yet developed"
-    The silicone grade, primer, mould and contact mask for this device are not
-    chosen. Develop the casting on an inert assembly first. Opening a finished
+    The silicone grade, primer and mould for this device are not chosen. Develop the casting on an inert assembly first. Opening a finished
     device later means cutting the skin off and casting a new one.
 
 ### Inspect the trial build
 
 Check both buttons through the skin, then inspect the neck bond and seals.
-Use the bench service cable or a magnetic USB-C cable for enumeration and
-recovery. Use the [firmware and calibration instructions](../developer-docs/docs/firmware.md)
+Use the bench service cable or the magnetic cable (ATTEND US-4P4P-2148002) for
+enumeration, firmware updates and recovery. Check that the cable snaps on
+only one way and that the device enumerates. Use the [firmware and calibration instructions](../developer-docs/docs/firmware.md)
 on the powered bench build.

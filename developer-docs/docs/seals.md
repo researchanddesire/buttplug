@@ -20,7 +20,7 @@ electronics, and it has to be easy to clean. The design uses two barriers:
 | 3 | Continuous skin | Cast in one shot over the closed flange; no parting line through the shell | Designed; casting tool not yet made |
 | 4 | Button domes | The plungers stay under 0.9 mm of silicone; nothing of the button opens to the outside | Designed |
 | 5 | Blind sensor hole | The tip sensor sits in a hole drilled from inside the cap, so there is no hole through the metal | Designed |
-| 6 | Contact window | The four contact targets face the dock through a window in the skin | **Open:** the openings around the targets need a seal |
+| 6 | Charging receptacle | The receptacle's face is flush with the skin; its flange is bonded to a land on the cover and the skin is cast around it | Designed; bond, mould shut-off and the receptacle's own pin seal need trials |
 
 ## 1. Nose O-ring
 
@@ -42,8 +42,8 @@ dry and keep the groove and both faces free of burrs and polishing compound.
 The skin wraps the whole flange: 1.3 mm over the dock face, 1.6 mm over the ends
 and 4 mm on the long sides, where it ramps into the neck. Under it are the
 tray-to-cover joint, the cover screws, the nut and the flange's keyed joint to
-the body. Water has to get past the silicone-to-steel bond on the neck, or in
-through the contact window (seal 6), to reach any of them.
+the body. Water has to get past the silicone-to-steel bond on the neck, or around
+the charging receptacle (seal 6), to reach any of them.
 
 The bond runs from the Ø19.5 mm land behind the Ø21 mm ring up the neck to the
 top of the ramp. That steel must be clean and unpolished. On the flange the
@@ -71,21 +71,32 @@ hole drilled from inside the nose cap, beside the motor pocket with a 1 mm wall
 between them. The hole stops inside the dome and never reaches the outer
 surface, so the cap's steel is unbroken.
 
-## 6. Contact window
+## 6. Charging receptacle
 
-[![Dock face with the contact window](assets/device/device-dockface.jpg)](assets/device/device-dockface.jpg)
+[![Dock face with the charging receptacle](assets/device/device-dockface.jpg)](assets/device/device-dockface.jpg)
 
-The four Mill-Max targets stand on the board and reach up through 3.8 mm
-square openings in the cover. The skin has a window around them so the dock's
-spring pins can touch them. In the current CAD there is a 0.3 mm gap around
-each target where it passes through the cover, and nothing fills it. This is
-an open path into the flange.
+The device charges and updates through an off-the-shelf magnetic receptacle,
+ATTEND 303C-C4115-30-04. Its face, four gold pads between two magnets, is flush
+with the silicone dock face. It goes into a window in the rear cover from the
+outside, and its 1.0 mm face flange is bonded onto a 0.3 mm land raised on the
+cover's outer face. The skin is then cast around the flange and the land, with
+the mould closing on the receptacle face so no silicone covers the pads.
 
-[![Section of the four proposed flush contacts with target stems, cover and seals](assets/seals/flush-contact-section.png)](assets/seals/flush-contact-section.png)
+There are three paths to close:
 
-**Flush-contact concept.** Each contact face moves 1.77 mm outward to the skin
-surface, keeping the 6 mm pitch. The head bears on the cover and an individual
-1.8 × 0.4 mm ring sits in a 0.30 mm deep face gland for 25% nominal squeeze.
-An inside clip locates the stem. Check mold flash, clip retention, unmated wash
-sealing, wet bridging and USB before adopting it. See
-`mech/compact-flush-contact-fit.json`.
+- **Around the receptacle:** the bond between the flange and the land, and the
+  silicone cast against the flange's edge. Prime the HTN housing and test
+  silicone adhesion on it.
+- **Through the receptacle:** ATTEND does not rate this part as sealed. Its
+  machine pins pass through the housing and its magnets are glued in. Pot the
+  back of the receptacle and the carrier before the board goes on.
+- **Mould flash:** the face has to sit within about 0.05 mm of the mould
+  surface, or silicone flashes over the pads. Qualify the shut-off on an inert
+  flange first.
+
+The receptacle's magnets are nickel-plated NdFeB and its faces are exposed on
+the dock face. Review nickel release for skin contact before release; ask
+ATTEND for a coated or covered-magnet variant if needed.
+
+The numbers are in `mech/magnetic-interface.json` and the fit checks in
+`mech/device-fit.json`.

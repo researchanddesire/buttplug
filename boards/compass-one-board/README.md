@@ -2,7 +2,7 @@
 
 The compact, four-layer device PCB is 52 × 20 × 1 mm and populated on
 both sides. Open [the KiCad project](compass-one-board.kicad_pro) to view the
-charger, motor driver, ESP32-C3, sensors, buttons, RGB status light and four flush charging contacts.
+charger, motor driver, ESP32-C3, sensors, buttons, RGB status light and the four spring contacts for the magnetic charging receptacle.
 The [FreeCAD assembly](../../mech/compass-device.FCStd) puts the PCB in a
 56 × 32 mm rigid flange and the pack in a removable cradle in the bulb.
 Keep the linked parts in the [mechanical source directory](../../mech/README.md).
@@ -13,7 +13,7 @@ Keep the linked parts in the [mechanical source directory](../../mech/README.md)
 | J3 | Motor pair, side-entry JST SH |
 | J4 | Bench service and recovery, JST SH |
 | J5 | Tip NTC pair, side-entry JST SH |
-| CT1–CT4 | Charging contacts GND, D−, D+ and 5 V, mated by a USB-C magnetic cable |
+| CT1–CT4 | SMT spring contacts (BAT WIRELESS BW0041BG) for GND, D−, D+ and 5 V; they press on the [contact carrier](../compass-contact-carrier/README.md) under the flush ATTEND magnetic receptacle |
 
 The [BC-PACK-EVT1-002 request](PACK-RFQ.md) calls for one internal 10 kΩ B3435
 NTC returned to P−. It feeds the BQ24074 charge-temperature cutoff and U7 AIN2.

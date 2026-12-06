@@ -27,8 +27,9 @@ wrapped in one piece of cast silicone.
 | 16 | Skin | Silicone, cast over the closed flange | 1 |
 
 Not numbered: the tip temperature sensor (TDK B57540G1103F000) potted in the
-nose cap, the four contact targets on the board, two soft pads under the battery,
-and seven wires. The [Bill of materials](https://github.com/researchanddesire/buttplug/blob/main/assembly-docs/bom.md)
+nose cap, the magnetic charging receptacle (ATTEND 303C-C4115-30-04) on its
+contact carrier, the four spring contacts on the board, two soft pads under the
+battery, and seven wires. The [Bill of materials](https://github.com/researchanddesire/buttplug/blob/main/assembly-docs/bom.md)
 lives with the assembly docs.
 
 ## Inside
@@ -53,8 +54,8 @@ end in JST SH plugs on the back of the board.
 
 **All of the electronics are in the flange.** One board carries the charger,
 the regulators, the motor driver, the ESP32-C3, the ADC and the compass. Its
-front faces the dock: the two buttons and the four contact targets are on that
-side. The board is screwed to the rear cover, and the cover closes onto the tray.
+front faces the dock face: the two buttons and the four spring contacts that
+touch the receptacle's carrier are on that side. The board is screwed to the rear cover, and the cover closes onto the tray.
 
 ## The two joints
 
@@ -72,11 +73,16 @@ the flange cannot rotate on the body. A thin nut on the stub clamps the tray's
 
 [![The dock face of the flange](assets/device/device-dockface.jpg)](assets/device/device-dockface.jpg)
 
-The flange's outer face carries the charging contacts. The four contact
-targets (GND, D−, D+, 5 V at 6 mm pitch) mate with a finished USB-C magnetic
-cable head; their positions and the keepers may move to suit the cable chosen.
-The 6 mm pitch describes the custom cable reference. The deferred dock would
-use the same face.
+The flange's outer face carries the charging and update port: an
+off-the-shelf magnetic USB cable (ATTEND US-4P4P-2148002) snaps onto a matched
+4-pin receptacle (ATTEND 303C-C4115-30-04) whose face is flush with the
+silicone. Its four gold pads (VBUS, D−, D+, GND at 3.0 mm pitch) sit between two
+magnets of opposite pole 16 mm apart, so the cable only attaches the right way
+round; turned over, the magnets push it off. The cable leaves toward the
+nearer long edge of the flange. Inside, the receptacle is soldered to a small
+carrier board, and four spring contacts on the main board press on the carrier
+when the board is screwed to the cover. The cable's other end is a USB-A plug
+(5 V only, no PD).
 The two buttons are rigid plungers under the silicone: you press the skin, the
 plunger slides in the cover and clicks the switch on the board. The raised
 arrow points to the button end and marks "up" for compass calibration.
@@ -92,10 +98,11 @@ arrow points to the button end and marks "up" for compass calibration.
   steel; only the flange is plastic, and it is covered by silicone.
 - **The shoulder carries the body load.** The motor sits on a steel stop,
   the flange clamps to the body shoulder, and the cover screws close the
-  plastic. The proposed flush contacts bear on the cover to carry pin loads.
+  plastic. The receptacle's flange rests on a land on the cover, so pressing
+  the cable or the face pushes on the cover, not on the springs.
 - **One continuous skin.** Casting over the closed flange covers the plastic
-  seam and screw heads. The bond to the steel neck and the four contact
-  feedthroughs still need sealing trials.
+  seam and screw heads. The bond to the steel neck and the seal around the
+  receptacle still need trials.
 
 Detailed part descriptions are in [Mechanical design](mechanical.md); dimensions
 of the metal parts are in [Engineering drawings](drawings.md).

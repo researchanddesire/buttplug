@@ -64,7 +64,8 @@ edge is rounded R10 on the ends for comfort.
 ![Rear cover with the button plungers](assets/device/part-cover.jpg)
 
 The **rear cover** is the dock-side half. It carries the board on two bosses
-(M1.4 screws), has four square openings for the contact targets, two bores for
+(M1.4 screws), a window with a 0.3 mm land for the magnetic charging
+receptacle, two bores for
 the button plungers and a shallow recess over the tallest capacitor (C30). Two
 M2 × 6 screws pull it onto the tray.
 
@@ -99,8 +100,9 @@ The skin is cast in one piece over the closed flange and bonds to the steel
 from the Ø19.5 mm land up the neck. It is 1.3 mm thick over the dock face,
 1.6 mm over the ends and 4 mm on the long sides, where it ramps smoothly into
 the neck. On the dock face it has two button domes, a raised arrow pointing to
-the button end (the compass "up"), a recessed R+D logo, and a window over the
-four contacts. See [Seals](seals.md).
+the button end (the compass "up"), a recessed R+D logo, and the face of the
+magnetic charging receptacle, cast flush with the surrounding silicone. See
+[Seals](seals.md).
 
 ## Rear joint parts
 

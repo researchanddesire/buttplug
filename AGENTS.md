@@ -99,12 +99,16 @@ without the owner's OK; earlier directions live in Git history, not here.
   record new owner choices there. Status and open questions:
   `developer-docs/docs/status.md`. The published site (`developer-docs/`,
   `assembly-docs/`) describes the device as built.
-- **Goal (2026-11-30):** the compact Compass charges from a finished USB-C
-  magnetic cable bought from a catalog or cable maker, at about 2,000 devices
-  a year. Adapt the device to the chosen cable and keep the exposed contacts
-  flush with the silicone. One shine-through addressable RGB LED (D91) shows
-  status. The cable head must not carry a PD trigger that could ask for more
-  than 5 V. The dock is deferred.
+- **Goal (2026-11-30, cable chosen 2026-12-06):** the compact Compass charges
+  and updates over an off-the-shelf 4-wire MagSafe-style magnetic cable, at
+  about 2,000 devices a year: ATTEND US-4P4P-2148002 (USB-A, 3.0 mm pitch,
+  N/S-keyed magnets). Its matched receptacle ATTEND 303C-C4115-30-04 sits in
+  the rear cover with its face flush with the silicone, on a hand-soldered
+  carrier (`boards/compass-contact-carrier/`) that the main board's spring
+  contacts CT1–CT4 press on. Shared datums: `mech/magnetic-interface.json`.
+  One shine-through addressable RGB LED (D91) shows status. The cable head
+  must not carry a PD trigger that could ask for more than 5 V. The dock is
+  deferred.
 - **Board:** `boards/compass-one-board/compass-one-board.kicad_pro`, 52 × 20 mm,
   4 layers, two-sided assembly, 0.1 mm track/clearance and 0.45/0.2 mm vias.
   Edit it in KiCad. `compact_layout.py` and `build/pipeline.sh` are retired:

@@ -6,8 +6,8 @@ All of the device electronics are on one board: 52 × 20 mm, four layers,
 
 [![Board, front side](assets/pcb/pcb-front.jpg)](assets/pcb/pcb-front.jpg)
 
-*Front (F.Cu). This side faces the dock, behind the rear cover. The buttons and
-contact targets come through the cover.*
+*Front (F.Cu). This side faces the dock face, behind the rear cover. The
+buttons and the four spring contacts for the magnetic receptacle are on it.*
 
 [![Board, back side](assets/pcb/pcb-back.jpg)](assets/pcb/pcb-back.jpg)
 
@@ -20,7 +20,8 @@ tip sensor connect here, along the edge nearest the wire trough.*
 
 ![Device electronics block diagram](assets/device/device-blocks.svg)
 
-**Charging.** Dock 5 V comes in through contact CT4, a 500 mA PTC fuse (F1) and
+**Charging.** Cable 5 V comes in through the magnetic receptacle, its carrier and
+spring contact CT4, then a 500 mA PTC fuse (F1) and
 a Schottky diode (D1) to the BQ24074 charger (U1). The charger's power path
 feeds the system rail (SYS) from the dock when it is present and from the
 battery otherwise. Charge current is set to about 100 mA (R1 = 8.87 kΩ) and
@@ -41,9 +42,13 @@ through a three-input AND gate (U4): PWM from the MCU, the arm signal, and
 "not on the dock" from the charger. The motor cannot run on the dock, whatever
 the firmware does.
 
-**USB.** The dock contacts carry USB D− and D+ straight to the ESP32-C3's
-native USB port, through a USBLC6 ESD clamp (U75). The magnetic USB-C cable
-connects them to a computer or charger.
+**USB.** The receptacle carries USB D− and D+ (springs CT2 and CT3) straight to
+the ESP32-C3's native USB port, through a USBLC6 ESD clamp (U75). The magnetic
+cable (ATTEND US-4P4P-2148002, USB-A) connects them to a computer or charger,
+so firmware updates and the console run over the same cable that charges.
+The firmware keeps the USB pull-up off until cable power has been present for
+100 ms, so the exposed pads carry no data-line voltage while the device is
+worn.
 
 **Sensing.** An ADS1115 16-bit ADC (U7) reads the tip thermistor (on AIN0,
 through a 10 kΩ 0.1 % divider) and the battery thermistor (on AIN2). An
@@ -58,13 +63,15 @@ selects the ESP32-C3 ROM bootloader for USB recovery.
 
 | Ref | Part | Pin 1 | Pin 2 | Pin 3 | Pin 4 | Pin 5 | Pin 6 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| CT1–CT4 | Mill-Max 1946 targets (dock) | GND | D− | D+ | 5 V | | |
+| CT1–CT4 | BAT WIRELESS BW0041BG spring contacts to the receptacle carrier | GND | D− | D+ | 5 V | | |
 | J2 | JST SM03B-SRSS-TB (battery) | P+ | P− (GND) | NTC | | | |
 | J3 | JST SM02B-SRSS-TB (motor) | Motor + | Motor − | | | | |
 | J5 | JST SM02B-SRSS-TB (tip sensor) | NTC | GND | | | | |
 | J4 | JST SM06B-SRSS-TB (bench service) | GND | D− | D+ | EN | BOOT | UART TX |
 
-CT1 to CT4 are listed left to right as seen from the dock, 6 mm apart. J4 is
+CT1 to CT4 sit left to right (+X) as seen from the dock face, 3.0 mm apart, under
+the contact carrier, which crosses D− and D+ to the receptacle's pin order
+(pin 1 VBUS at +X, then D−, D+, GND). J4 is
 for bench work with the flange open; it carries no power.
 
 !!! warning "Check every battery plug before you connect it"
@@ -86,7 +93,8 @@ for bench work with the flange open; it carries no power.
 | U9 | TI TPS3808 | Charge-permission supervisor |
 | U75 | ST USBLC6-2 | USB ESD protection |
 | SW1, SW2 | Omron B3U-1000P | Buttons, under the plungers |
-| CT1–CT4 | Mill-Max 1946-0-00-15-00-00-03-0 | Dock contact targets, hand-soldered after SMT |
+| CT1–CT4 | BAT WIRELESS BW0041BG-L2.5W1.0H1.5 | Spring contacts (gold, 60–80 gf) pressing on the receptacle carrier; fitted by the fab |
+| (carrier) J1 | ATTEND 303C-C4115-30-04 | Magnetic USB receptacle on `boards/compass-contact-carrier/`, hand-soldered |
 
 The ESP32-C3 antenna sits at the end of the board, about 7 mm clear of the nut
 in the CAD. Verify the module’s full antenna clearance after resolving the U6
@@ -95,9 +103,13 @@ library-footprint mismatch. See [Project status](status.md#device).
 ## Ordering the board
 
 The fab file is `compass-one-board.fab.json` (4 layers, 1.0 mm, ENIG, green,
-1 oz). All SMT parts, J2 included, are fitted by the fab. CT1 to CT4 are
-soldered by hand afterwards with their shoulders seated flat. JP1 stays open,
-and C12, C22, U8 and R43 to R45 are not fitted.
+1 oz). All SMT parts, J2 and the spring contacts CT1 to CT4 included, are
+fitted by the fab. JP1 stays open, and C12, C22, U8 and R43 to R45 are not
+fitted.
+
+The contact carrier (`boards/compass-contact-carrier/`, 11.95 × 4.4 mm, 2
+layers, 0.8 mm, ENIG) is ordered bare. Its only part, the ATTEND receptacle,
+is soldered by hand: its magnets must never go through reflow.
 
 ## Cables
 
