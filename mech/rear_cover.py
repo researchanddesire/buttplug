@@ -76,10 +76,10 @@ try:
     walls['window_to_MH1_pilot'] = window.distToShape(cyl_y(MOUNT_PILOT_D / 2, PLATE_IN_Y, BOSS_TOP_Y - MOUNT_PILOT_DEPTH, x, z))[0]
     r = C30_RECESS
     walls['window_to_C30_recess'] = window.distToShape(box_xyz(r['x'][0], r['x'][1], PLATE_IN_Y, PLATE_IN_Y - r['depth'], r['z'][0], r['z'][1]))[0]
-    edge = Part.Compound([f for f in shell.Faces if f.BoundBox.YMax < PLATE_IN_Y + 1 and f.BoundBox.YLength > 1e-3])
-    plate_band = box_xyz(-OUT_HX - 1, OUT_HX + 1, PLATE_OUT_Y, PLATE_IN_Y, -OUT_HZ - 1, OUT_HZ + 1)
-    walls['window_to_cover_edge'] = window.common(plate_band).distToShape(edge)[0]
-    walls['land_to_cover_edge'] = land.distToShape(edge)[0]
+    # Cover edge: the plan outline (straight there; the R 8 corners are far away), less the dock-side round-over on the long side.
+    edge_gap = lambda b: min(OUT_HX - max(abs(b.XMin), abs(b.XMax)), OUT_HZ - max(abs(b.ZMin), abs(b.ZMax)) - DOCK_SIDE_R)
+    walls['window_to_cover_edge'] = edge_gap(window.BoundBox)
+    walls['land_to_cover_edge'] = edge_gap(land.BoundBox)
     walls = {k: round(v, 3) for k, v in walls.items()}
     log(name, 'receptacle walls', walls)
     import json

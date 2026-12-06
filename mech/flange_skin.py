@@ -6,10 +6,11 @@ in the datums), so there is no flat body-side face; its dock-side edge is rounde
 over R 4.3 on the ends and R 5 on the long sides. A raised arrow on the dock face points -X (toward the button end)
 for magnetometer calibration. Two low domes mark the buttons; the
 plunger heads sit in it 0.9 mm under the face. Bonded to the metal from the O19.5 land up the
-neck to RAMP_TOP_Y. Not an ordered part. Has a window over the dock contacts and a shallow recessed R+D icon in the lower corner of the dock face.
+neck to RAMP_TOP_Y. Not an ordered part. The magnetic cable receptacle's face flange sits in it, its face flush and bare,
+the silicone cast round the flange and its land on the cover; a shallow recessed R+D icon sits in the lower corner of the dock face.
 
 Run:  QT_QPA_PLATFORM=offscreen /Applications/FreeCAD.app/Contents/MacOS/FreeCAD mech/flange_skin.py
-Needs mech/FlangeTray.step, mech/RearCover.step, mech/ButtonPlunger.step, mech/MetalBody.step. Writes mech/FlangeSkin.FCStd/.step.
+Needs mech/FlangeTray.step, mech/RearCover.step, mech/ButtonPlunger.step, mech/MetalBody.step and the vendor receptacle STEP. Writes mech/FlangeSkin.FCStd/.step.
 """
 import sys, os, math, json, hashlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -25,7 +26,6 @@ NECK_R = 7.5                                                       # metal neck 
 RAMP_TOP_Y = SKIN_NECK_Y                                           # 8: the hull meets the neck here (r 8.1, 0.6 lip over the metal)
 N_SECTIONS = 48                                                    # spaced by profile arc length (2026-11-20)
 SECTION_POINTS = 192                                               # rays per section: one periodic B-spline each
-WINDOW_MARGIN = 1.5                                                # around the contact row
 # Icon reads upright with the arrow/button end at the top, as in the owner's view.
 ICON_SIZE = 6.5                                                    # longest side of the original icon
 ICON_DEPTH = 0.25                                                  # 1.05 mm silicone remains over the cover
@@ -296,20 +296,20 @@ try:
     skin = skin.cut(cyl_y(NECK_R - 1.0, SHOULDER_Y - 0.5, RAMP_TOP_Y + 0.5))   # nothing inside the body's O12 wire bore
     skin = skin.removeSplitter()
     beyond = lambda sh, y: sh.common(box_xyz(-40, 40, y - 5, y, -25, 25)).Volume   # STEP-read lofted faces have loose boxes: test by volume
-    assert beyond(tray, COVER_IN_Y - 0.02) < 1e-3 and beyond(cover, COVER_OUT_Y - 0.02) < 1e-3, 'flange parts stick out of the envelope'
+    land, _, _ = receptacle_land_and_window()                                   # the receptacle land is the cover's only outside feature
+    assert beyond(tray, COVER_IN_Y - 0.02) < 1e-3 and beyond(cover.cut(land), COVER_OUT_Y - 0.02) < 1e-3, 'flange parts stick out of the envelope'
     plunger = Part.Shape(); plunger.read(MECH + '/ButtonPlunger.step')
     for (x, z) in SWITCHES:
         inst = plunger.copy(); inst.translate(App.Vector(x - SWITCHES[0][0], 0, z - SWITCHES[0][1]))
         skin = skin.cut(inst)
-    xs = [c[0] for c in CONTACTS]; zs = [c[1] for c in CONTACTS]
-    window = box_xyz(min(xs) - CONTACT_SQ / 2 - WINDOW_MARGIN, max(xs) + CONTACT_SQ / 2 + WINDOW_MARGIN,
-                     COVER_OUT_Y + 0.1, REAR_Y - 0.1, min(zs) - CONTACT_SQ / 2 - WINDOW_MARGIN, max(zs) + CONTACT_SQ / 2 + WINDOW_MARGIN)
-    skin = skin.cut(window).removeSplitter()
+    # The magnetic receptacle's face flange and the cover's land under it are cut out of the skin: silicone runs
+    # round the flange edge, the receptacle face stays bare and flush with the dock face (RECEPT_FACE_Y = REAR_Y).
+    receptacle = receptacle_shape()
+    skin = skin.cut(receptacle).cut(land).removeSplitter()
     stamp_icon(doc, skin, envelope)
-    wb = window.BoundBox
     log(name, 'skin outer', [2 * HX, 2 * HZ], 'Y', HULL_Y0, '..', round(REAR_Y, 2), 'then the hull to r', SKIN_NECK_R, 'at Y', RAMP_TOP_Y,
         '; side (Z) half size at Y -8', round(hz_at(-8.0), 2), 'at Y -3', round(hz_at(-3.0), 2), '; end (X) at Y -8', round(hx_at(-8.0), 2),
-        'contact window X', [round(wb.XMin, 1), round(wb.XMax, 1)], 'Z', [round(wb.ZMin, 1), round(wb.ZMax, 1)])
+        '; receptacle face Y', RECEPT_FACE_Y, 'dock face Y', round(REAR_Y, 3))
     log(name, 'button domes', SKIN_DOME_H, 'high over', [list(map(round, sw)) for sw in SWITCHES], 'silicone over plunger heads', round(BUTTON_HEAD_TOP_Y - REAR_Y, 2), 'flat +', SKIN_DOME_H, 'dome')
     # Skin thickness over the tray's body side (its rounded ends, flat front and long-side edges): sample the
     # tray's surface above Y -14 against the skin's outer hull faces.
