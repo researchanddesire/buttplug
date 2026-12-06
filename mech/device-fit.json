@@ -12,9 +12,9 @@
   ],
   "hard_part_overlaps": [
     {
-      "a": "FlangeTray",
-      "b": "RearCover",
-      "mm3": 49.532
+      "a": "RearCover",
+      "b": "MagneticReceptacle",
+      "mm3": 0.041
     }
   ],
   "magnetic_interface": {
@@ -27,17 +27,18 @@
     },
     "skin_vs_receptacle_overlap_mm3": 0.0,
     "receptacle_to_cover_min_gap_mm": 0.0,
+    "receptacle_cover_overlap_note": "the vendor model puts the housing face and flange 0.0016 behind the gold targets, which the contract places on the dock plane; the flange therefore sits 0.0016 into the land (about 0.04 mm3 over the bearing area). Nominal contact, not a clash.",
     "land_under_flange": {
-      "bearing_area_mm2": 0,
-      "flange_underside_area_mm2": 0,
+      "bearing_area_mm2": 26.23,
+      "flange_underside_area_mm2": 41.77,
       "land_height_mm": 0.3,
       "land_margin_mm": 0.4
     },
     "cover_walls_mm": {
-      "window_to_screw_counterbore": 2.088,
+      "window_to_screw_counterbore": 1.961,
       "land_to_screw_counterbore": 0.759,
-      "window_to_MH1_boss": 1.201,
-      "window_to_MH1_pilot": 2.326,
+      "window_to_MH1_boss": 1.197,
+      "window_to_MH1_pilot": 2.322,
       "window_to_C30_recess": 7.575,
       "window_to_cover_edge": 5.275,
       "land_to_cover_edge": 4.307,
@@ -54,7 +55,29 @@
         19.03,
         -9.775,
         -5.225
-      ]
+      ],
+      "land": {
+        "size": [
+          22.794,
+          6.686
+        ],
+        "corner_r": 3.343,
+        "centre_xz": [
+          9.2,
+          -7.55
+        ]
+      },
+      "window": {
+        "size": [
+          20.359,
+          4.85
+        ],
+        "corner_r": 2.425,
+        "centre_xz": [
+          9.0,
+          -7.5
+        ]
+      }
     },
     "carrier": {
       "bottom_above_fcu_mm": 0.948,
@@ -165,7 +188,7 @@
           22.445,
           15.38
         ],
-        "strain_relief_to_skin_mm": 0.9,
+        "strain_relief_to_skin_mm": 0.948,
         "pins": {
           "free_protrusion_model_mm": 0.55,
           "free_protrusion_drawing_mm": 0.55,
@@ -322,7 +345,6 @@
     "overlaps": [],
     "scope": "Provisional component envelopes and guided seven-wire paths. Radii are nominal geometry, not cable supplier approval. Slack, restraint, cap rotation/free tails, received terminal shape and physical installation need trial."
   },
-  "temporary_filtered_board_solids": [],
   "nose_seal": {
     "candidate_ring_mm": {
       "ID": 32.0,

@@ -305,7 +305,15 @@ try:
     # The magnetic receptacle's face flange and the cover's land under it are cut out of the skin: silicone runs
     # round the flange edge, the receptacle face stays bare and flush with the dock face (RECEPT_FACE_Y = REAR_Y).
     receptacle = receptacle_shape()
-    skin = skin.cut(receptacle).cut(land).removeSplitter()
+    # The vendor housing face sits 0.0016 behind its gold targets (which are exactly on the dock plane): clear the
+    # film that would leave by cutting the face outline (sliced just behind the housing face) out to past the dock face.
+    face_wire = max(receptacle.slice(App.Vector(0, 1, 0), RECEPT_FACE_Y + 0.003), key=lambda w: w.BoundBox.XLength * w.BoundBox.ZLength)
+    film = Part.Face(face_wire).extrude(App.Vector(0, -0.2, 0))
+    skin = skin.cut(receptacle).cut(land).cut(film).removeSplitter()
+    if len(skin.Solids) > 1:                       # slivers between the housing face and its edge round are not silicone
+        bits = sorted(skin.Solids, key=lambda so: -so.Volume)
+        log(name, 'dropped slivers at the receptacle face', [round(so.Volume, 6) for so in bits[1:]])
+        skin = bits[0]
     stamp_icon(doc, skin, envelope)
     log(name, 'skin outer', [2 * HX, 2 * HZ], 'Y', HULL_Y0, '..', round(REAR_Y, 2), 'then the hull to r', SKIN_NECK_R, 'at Y', RAMP_TOP_Y,
         '; side (Z) half size at Y -8', round(hz_at(-8.0), 2), 'at Y -3', round(hz_at(-3.0), 2), '; end (X) at Y -8', round(hx_at(-8.0), 2),

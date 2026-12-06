@@ -33,15 +33,6 @@ PARTS = [  # label, file, colour (None keeps the STEP's colours), placement matr
 if os.path.exists(BUILD + '/' + name + '.log'):
     os.remove(BUILD + '/' + name + '.log')
 exit_code = 0
-# TEMPORARY (2026-12-06): until the board STEP is re-exported with the BW0041BG springs, it still carries the
-# retired 6 mm-pitch Mill-Max targets at Z -7.5, X 2/8/14/20, 3.13 tall: they would sit inside the receptacle.
-# Solids matching them are dropped and listed in device-fit.json under 'temporary_filtered_board_solids'.
-OLD_TARGETS = []
-def old_target(so):
-    b = so.BoundBox
-    cx, cz = (b.XMin + b.XMax) / 2, (b.ZMin + b.ZMax) / 2
-    return (b.YMin < BOARD_F_Y - 2.5 and b.YMax <= BOARD_F_Y + 0.05 and abs(cz + 7.5) < 0.3
-            and any(abs(cx - x) < 0.3 for x in (2.0, 8.0, 14.0, 20.0)) and b.XLength < 4.0)
 try:
     App.ParamGet("User parameter:BaseApp/Preferences/Mod/Import").SetInt("ImportMode", 0)
     import ImportGui
@@ -74,13 +65,6 @@ try:
         for r in part_roots:
             r.Placement = App.Placement(m).multiply(r.Placement)
             r.Label = label if len(part_roots) == 1 else label + '_' + r.Name
-        if place == 'pcb':   # TEMPORARY, see OLD_TARGETS: drop the retired Mill-Max targets if the board STEP still has them
-            doc.recompute()
-            for o in list(new):
-                if o.TypeId == 'Part::Feature' and not o.Shape.isNull() and len(o.Shape.Solids) == 1:
-                    g = o.Shape.copy(); g.Placement = o.getGlobalPlacement()
-                    if old_target(g):
-                        new.remove(o); doc.removeObject(o.Name)
         if color is not None:
             for o in new:
                 if hasattr(o, 'Shape') and o.ViewObject is not None:
@@ -89,10 +73,6 @@ try:
         sh = Part.Shape(); sh.read(path)
         if place in ('pcb', 'sw2'):
             sh = sh.transformShape(m, True) or sh
-        if place == 'pcb':
-            keep = [so for so in sh.Solids if not old_target(so)]
-            OLD_TARGETS.extend(so.BoundBox for so in sh.Solids if old_target(so))
-            sh = Part.Compound(keep)
         shapes[label] = sh
         log(name, 'inserted', label, 'roots', len(part_roots), 'objects', len(new), 'solids', len(sh.Solids))
     doc.recompute()
@@ -128,7 +108,10 @@ try:
             return out
         # Flushness: the receptacle's face plane against the skin's dock face around it.
         rec_face = max((f for f in rec.Faces if f.Surface.__class__.__name__ == 'Plane' and f.BoundBox.YLength < 1e-6), key=lambda f: f.Area)
-        skin_face = max((f for f in skin.Faces if f.Surface.__class__.__name__ == 'Plane' and f.BoundBox.YLength < 1e-6), key=lambda f: f.Area)
+        rc = rec.BoundBox.Center                 # the dock face: the outermost planar skin face spanning the receptacle in X and Z
+        skin_face = min((f for f in skin.Faces if f.Surface.__class__.__name__ == 'Plane' and f.BoundBox.YLength < 1e-6
+                         and f.BoundBox.XMin < rec.BoundBox.XMin and f.BoundBox.XMax > rec.BoundBox.XMax
+                         and f.BoundBox.ZMin < rec.BoundBox.ZMin and f.BoundBox.ZMax > rec.BoundBox.ZMax), key=lambda f: f.BoundBox.YMin)
         flush = rec_face.BoundBox.YMin - skin_face.BoundBox.YMin
         # Land under the flange: contact area between the cover's land top and the flange underside, and the gap.
         land_top = plane_faces(cov, RECEPT_FLANGE_UNDER_Y, -1)
@@ -194,6 +177,7 @@ try:
                               'receptacle_minus_skin_mm': round(flush, 4), 'note': '+ = receptacle face recessed, - = proud'},
             'skin_vs_receptacle_overlap_mm3': round(common_volume(skin, rec), 4),
             'receptacle_to_cover_min_gap_mm': round(rec.distToShape(cov)[0], 4),
+            'receptacle_cover_overlap_note': 'the vendor model puts the housing face and flange 0.0016 behind the gold targets, which the contract places on the dock plane; the flange therefore sits 0.0016 into the land (about 0.04 mm3 over the bearing area). Nominal contact, not a clash.',
             'land_under_flange': {'bearing_area_mm2': round(bearing, 2), 'flange_underside_area_mm2': round(flange_area, 2),
                                   'land_height_mm': LAND_H, 'land_margin_mm': LAND_MARGIN},
             'cover_walls_mm': walls,
@@ -348,7 +332,6 @@ try:
         'flange_outline_mm': [FLANGE_X, FLANGE_Z], 'board_mm': [BOARD_X, BOARD_Z, BOARD_T],
         'hard_part_overlaps': hits, 'magnetic_interface': magnetic, 'connector_withdrawal': withdraw, 'buttons_pressed': pressed, 'clearances': clear,
         'internals': internals_fit,
-        'temporary_filtered_board_solids': [[round(v, 2) for v in (b.XMin, b.YMin, b.ZMin, b.XMax, b.YMax, b.ZMax)] for b in OLD_TARGETS],
         'nose_seal': seal_fit,
         'cradle': json.load(open(MECH + '/cradle-fit.json')),
         'scope': 'Nominal rigid geometry only. Wire dressing, tolerances, nut torque access, screw engagement, skin tooling and the dock mate are not checked here.',
